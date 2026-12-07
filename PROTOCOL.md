@@ -25,6 +25,8 @@ Yang perlu diketahui tentang lapis pertama:
 - `CHECKED` — satu baris di atas `DATA`, format `7 Desember 2026`.
 - Repo `jackyjeky/kalender-beasiswa`, branch `main`, GitHub Pages otomatis.
 
+Jangan commit `watch/snapshot.json` dari laptop — berkas itu milik workflow dan akan ditulis ulang tiap pemeriksaan. Kalau `watch.py` dijalankan lokal untuk menguji, jalankan `git checkout -- watch/snapshot.json` sebelum commit.
+
 ## Fase 1 — verifikasi 7 program yang sudah ada
 
 | id | Program | Sumber utama |
