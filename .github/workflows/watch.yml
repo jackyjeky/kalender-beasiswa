@@ -1,0 +1,60 @@
+name: Pantau beasiswa
+
+# Jalan di server GitHub. Laptop mati, OpenCode tutup, tetap jalan.
+# Senin & Kamis 19.00 WIB (12.00 UTC).
+on:
+  schedule:
+    - cron: "0 12 * * 1,4"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: pantau-beasiswa
+  cancel-in-progress: false
+
+jobs:
+  cek:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Jalankan pengawas
+        id: watch
+        run: |
+          set +e
+          python watch.py
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+          exit 0
+
+      - name: Simpan sidik jari minggu ini
+        run: |
+          git config user.name "watcher[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add watch/snapshot.json watch/laporan.md
+          git diff --staged --quiet || git commit -m "watch: sidik jari $(date -u +%F)"
+          git pull --rebase --autostash origin main
+          git push
+
+      - name: Arsipkan laporan
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: laporan-${{ github.run_number }}
+          path: watch/laporan.md
+          if-no-files-found: ignore
+
+      - name: Buka issue kalau ada perubahan
+        if: steps.watch.outputs.code == '10'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --title "Beasiswa berubah — $(date -u '+%d %b %Y')" \
+            --body-file watch/laporan.md

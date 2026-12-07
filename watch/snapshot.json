@@ -1,0 +1,1223 @@
+{
+ "generated": "2026-12-07T11:56:27+00:00",
+ "sources": {
+  "astra": {
+   "chars": 12,
+   "dates": [],
+   "hash": "b9c62daf8fe3954ddd44498373c8343ef5dcd8b683f5b28de2b2a5a3f5e0b9e5",
+   "status": 200
+  },
+  "bu": {
+   "chars": 3704,
+   "dates": [
+    "24 Agustus 2026"
+   ],
+   "hash": "f0f8a26eb8a316becb02f578015906f1f2c1c3b04caaedf2faa7638c549980aa",
+   "status": 200
+  },
+  "codira": {
+   "chars": 46791,
+   "count": 12,
+   "dates": [
+    "12 November 2026",
+    "13 November 2026",
+    "21 April 2026",
+    "22 November 2026",
+    "30 April 2025",
+    "4 April 2025"
+   ],
+   "hash": "489fecd52b17d0d26e33298f4837965fa500c7a294ce3a8f036f8df625514ab1",
+   "items": {
+    "beasiswa-adik": "ADik",
+    "beasiswa-bank-indonesia": "Beasiswa Bank Indonesia",
+    "beasiswa-baznas": "Beasiswa BAZNAS",
+    "beasiswa-bib": "Beasiswa Indonesia Bangkit (BIB)",
+    "beasiswa-bpi": "Beasiswa Pendidikan Indonesia (BPI)",
+    "beasiswa-bsi": "BSI Scholarship",
+    "beasiswa-djarum": "Djarum Beasiswa Plus",
+    "beasiswa-gratispol": "Gratispol",
+    "beasiswa-kjmu": "KJMU",
+    "beasiswa-kse": "Beasiswa KSE",
+    "beasiswa-pertamina": "Beasiswa Pertamina Sobat Bumi",
+    "beasiswa-unggulan": "Beasiswa Unggulan"
+   },
+   "status": 200
+  },
+  "djarum": {
+   "chars": 271,
+   "dates": [],
+   "hash": "4d833125a1e5eed8503f0ffe2076d667d4cd4cfc4b32fb6045314f58d762a8be",
+   "status": 200
+  },
+  "genbi": {
+   "chars": 2811,
+   "dates": [],
+   "hash": "9687b84884b9361366896e6531e0dcac28a9000a90bd02867cacb7b751db8028",
+   "status": 200
+  },
+  "iisma": {
+   "error": "URLError"
+  },
+  "kse": {
+   "chars": 7783,
+   "dates": [],
+   "hash": "e100e94ece0ef40760f023a6a0810ce398cea1b4d2a0658abd472ebf47ef5ece",
+   "status": 200
+  },
+  "news-buka": {
+   "count": 70,
+   "hash": "28bff364dbdc0dbbde74037d04946e02bd432d2c652f810e76ecbf7361b1b4d5",
+   "items": {
+    "10 bidang prioritas beasiswa garuda 2027 bagaimana cara pilihnya": {
+     "t": "10 Bidang Prioritas Beasiswa Garuda 2027, Bagaimana Cara Pilihnya? - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPekNZUEY0am1NdV9sb2R3V1JrZm0xRHRpRVgzT0FNcnVqTE9na0tNdnJ1eVFlMF8tOGJ5V2pRUVhGMXpRMVV6STI5OG1jaFdFVUJtOExpZzRteWh4ZEdWRFdMbm1URWNSay1HeF9IYXpqcnA5Vk1iUmJKQ0VlQ3lOWE5CMU1OdFNGN3hpdmN5MFBhazJJdHVRWTIyb2Q2RG8tM09xbzFDbUVySUZQeWfSAbMBQVVfeXFMUERodElBcEt"
+    },
+    "10 bidang studi prioritas beasiswa garuda pendaftaran segera dibuka": {
+     "t": "10 Bidang Studi Prioritas Beasiswa Garuda, Pendaftaran Segera Dibuka! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcmktSExQQktWdllHZFRmUG5WUkpqZGZfVlhIOF8zYTV3LWw4LWdzOFRxUkV3cThQNDlzSXAwTjZaYnZpT1lZUjllX1dwZ19tazlIbmJJeVFQRnFfeWZOZ1lEVmt1Z240dlFCc0NYTlRJd2xPQm1wcFVDWkNjc0RMcnAtZnpyMXJqN3RrMFpsYk1vSHQxcWJPRG5VQ3d0WmQybF9SdzhLQmhlS0pKalo0SGln0gG3AUFVX3lxTE0zOWF"
+    },
+    "4 skema beasiswa garuda 2027 jalur s1 luar negeri dibuka cek jadwalnya": {
+     "t": "4 Skema Beasiswa Garuda 2027 Jalur S1 Luar Negeri Dibuka, Cek Jadwalnya - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORE02ZG5STzJJRmJPZkhpQ19xaldWbFlNWmFkTlpzUGQ0UzFQazVucXVZeldMa3hoLVFxWWU3aTl5cUR2WXlZOXlvekNNbVpERkZJSUVwbUtlRjhtdW10cVR0SWZvZjVqQWJoQWJ3cHdmdFYtMHhuR2VwanVWMjFzOWlqTjVUc3dacFlfM3I2OTF1RVlPZEk0a1U5NnFsbkVLRzhHenJJb3BoSENnVHpfOTNJcjctQdIBuwFBVV95cUx"
+    },
+    "5 beasiswa kuliah gratis 2026 2027 di luar negeri cek syarat dan jadwalnya": {
+     "t": "5 Beasiswa Kuliah Gratis 2026-2027 di Luar Negeri, Cek Syarat dan Jadwalnya - Harian Jogja",
+     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRVEtOWUyVWZkeXdoOURLTDVtX0pUWEVXMXpEMGdfbUR2QnZrc3p4V0Z6YzdqSDBCcjBIVUgyWlpScFNvdTJxY010UGFHUTNjcUx2VDV1UFVfRHM1U0JMUVZ1WTBoREhGenM5VENVNVFGbXNFeXZxRWQ0ZEpURzJLVWdTclhkUEpVeEFpWks2elFGZENYV1pTeHFxU3B1dC1YSDN3MU1GSU1GV0x5Qm5vTktCemFzRXBKbkM0?oc=5"
+    },
+    "baznas buka pendaftaran mdj scholarship 2027": {
+     "t": "BAZNAS Buka Pendaftaran MDJ Scholarship 2027 - bsinews.id",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KYWJmZlNuUTBrOTNfWjNyOGh3amtyc0dwR3hfRG5LYlRyYnZYcnBfUURvYVMza1V4Qk53QTdETTl5OVlrZ2l3ZGpoeDVXQU02QjR2d21qNHlwbklWX2R6cw?oc=5"
+    },
+    "baznas semarang buka beasiswa bespro 2027 untuk 100 mahasiswa": {
+     "t": "Baznas Semarang Buka Beasiswa Bespro 2027 untuk 100 Mahasiswa - suaralandak.co.id",
+     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5NFVjc0ZpX0gtLXVTTVh6MUtvSTkweWZLNEdyVUhDbXVZaHR0WmdSZzNLLWN2cTBfWXpBMGlQaDhyR0xIcnlhM0k1WjRwRWtiejIyY0FuNmYwZm5CQWVhdm1nVDJJUzJRVDdlV2o1Mnoza2NL?oc=5"
+    },
+    "bca buka pendaftaran beasiswa ppbp dan ppti 2027 ditutup 20 oktober": {
+     "t": "BCA Buka Pendaftaran Beasiswa PPBP dan PPTI 2027, Ditutup 20 Oktober - Koma.id",
+     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV1NaSzdCY3k4dVlnbFFWUjZ3OFdoSkk5TFpTV1N4d29nY1ZNN3Z4UDFEa0h4RVhsR0thTm5XaHhYcVZwWXh1M3FULU9MUFF3TTlhODd2Z01YRlJtMnlFaFBpSlJDak5JQWhHdWtYZXBmOThicTN1ODRiRDMwSTRGeDZzMGRoRnhmUW94aw?oc=5"
+    },
+    "beasiswa 1000 anak negeri 2026 2027 dibuka ada jalur santri tahfidz ketua osis hingga atlet": {
+     "t": "Beasiswa 1000 Anak Negeri 2026/2027 Dibuka, Ada Jalur Santri, Tahfidz, Ketua OSIS hingga Atlet - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQm5jVHRYdk9VOGtKSXlFNTU4RjBGTnNjVWc2RUhIbmRaMkZ5WDBKLXVYN1ZBSnpYYWRnZ1NIdlF2b0Rzdjdra3JPN2FrUTQ4clRXS2djSjRrM2E1NURYaEZoM19Ybjl1bUE0TUhIeFJBSE54Vk82aW5HODdZaEVHSHlhUHB3YUJtTnlPeWU4WVAxVkItTS15eXlxTTM5ZkhPNVA5Sm1EbmN4Mmhzd21mSG9GeXh5Zw?oc=5"
+    },
+    "beasiswa doktor ke austria 2027 dibuka cek syarat dan batas usianya": {
+     "t": "Beasiswa Doktor ke Austria 2027 Dibuka, Cek Syarat dan Batas Usianya! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZWY0MTNHMWlKYjE4VzJUWnNNaldYSDlTOWNZZlU0MW5zX2JWVURpdDAzUDMxS2VQYVZ0V0V3aHJRN1laazAxWlVIQlFDa1dNTHhVOHIzaU5KQWp6UU41YTVWVF9fUThsUldkelJadGdveUwzWFhtLS1UOF9PODd1Zkxrdm4wWkdvQ1phOVNZeW9wd3lMZjVubnNOUTFGeUQyOWlkWGpmY1h2UGNvYVUtNUFn0gG3AUFVX3lxTE9XT3B"
+    },
+    "beasiswa dsarea batch 6 tanpa minimal ipk dibuka untuk mahasiswa dan fresh graduate": {
+     "t": "Beasiswa DSAREA Batch 6 Tanpa Minimal IPK Dibuka untuk Mahasiswa dan Fresh Graduate - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUWJLc0pIWTA0TXBnRDhOY2ZpQS1wYzNBbTAwbHZveVJidlhXeXNqYlBrY1RWVmcxYWNHWmFRNnRyangwZ0ZrM3dRS3FaX0UzN0JCdFhScXJubGhyRV9XU1NvdkQ0SG5mNjIxR0FnRW51aldmVXJLeHhsa2hLNkZWZmlTaTF2X0h3U0VnODgxZlNTN3JBTndDSHliSl9CaFdUbmlBaEtXU2RaUHM?oc=5"
+    },
+    "beasiswa full s1 di korea selatan 2027 jadwal syarat dan cara daftar": {
+     "t": "Beasiswa Full S1 di Korea Selatan 2027: Jadwal, Syarat, dan Cara Daftar - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVzhtbEJGNHVqczNfRDFwVzFyVi1YRnRNTTZTN0t6MmI0Y2dDUjltc2FRVUtVRGdCa0pfbVphTVZ1LXNCamlIcDZvbnUwYmQ3RHZKLXowc1JzQWpNNDhVT0pSaDFKcjRZTDE1a1AzSGtrNEZ2SjBVemUxVTJ1UnFsWWlmTTRyNl9rZV9GdE1OY0Zoem1RMy12cHJ2VGI5dkhKRVV2c3pKU3dSZEFjaUkweDRtb9IBuAFBVV95cUxNMTl"
+    },
+    "beasiswa garuda 2027 buka pendaftaran hingga 4 januari": {
+     "t": "Beasiswa Garuda 2027 Buka Pendaftaran hingga 4 Januari - Demokratis.co.id",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1aXEtMzNPb2Q2d3NwUnVGdEtKNEoxZndGdnphZnJiMFRJVUMyY24xczhxcktQeUE0bFYwbERzdko5TkpkeVFsek9oNlduNXRfSDhjMEZLbDctMmwwUmF2NnBra0FidGhB?oc=5"
+    },
+    "beasiswa garuda 2027 buka pendaftaran hingga januari": {
+     "t": "Beasiswa Garuda 2027 Buka Pendaftaran hingga Januari - bsinews.id",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85VGlpVnBxcEsyalVkNUd4YzFBNXU2eGVJcDVGS0YzdW5PWjZKZElRa29Od2lvVzhQVnVpd2h5RUFNdldCTEtLY0FEVThIb21PaDI3bXozY3RoSmdJdXpkaQ?oc=5"
+    },
+    "beasiswa garuda 2027 buka untuk siswa kelas xii ini syarat lengkapnya": {
+     "t": "Beasiswa Garuda 2027 Buka untuk Siswa Kelas XII, Ini Syarat Lengkapnya - Bewara",
+     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORVZGS0Z6ZWNXdjBPTWRGOTI0VVJ5YUpMdTMxQUVtUXFQOVYzZTQ1eFZkZm1FeTFPamtvQXRpdUZUZlN5TWtnamx0d283M0poMl9tUFFldkU5MEduRVVkdjNJT3l6d2RUcjB3Q2U4QmlMa1JxbG5xekdHY3VIXzdtY201aGVZaEZBc2twTW90MkdxdlBZ?oc=5"
+    },
+    "beasiswa garuda 2027 dibuka kesempatan kuliah s1 di kampus dunia dengan pembiayaan penuh pendaftaran hingga 4 januari": {
+     "t": "BEASISWA GARUDA 2027 DIBUKA: Kesempatan Kuliah S1 di Kampus Dunia dengan Pembiayaan Penuh, Pendaftaran hingga 4 Januari - Inipasti",
+     "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN1ZzWWlHdmJPRlBKM24ydU16WWFHaFBQZXpxSG83N2dsS003VjI1ak50ZjZlMlJ0SmRSRjZUTEhTeG5HbmJGRXRQd2lUSlF2UzV6SzFYaGNLN29wLXZ3SEJUNTYyUGNDdkpTZnlXSEVpRGhYQVlIMWJoRnBJQThDZUcwX0VBYzk3R2hfRzQtMExKeUR3LThYWDNqRHNFWWV3bVZlclRwRWVLY0tMa2drN0UtbmVCbEpYQzgyclc0TzB"
+    },
+    "beasiswa garuda 2027 dibuka pendaftaran tidak wajib sertakan loa": {
+     "t": "Beasiswa Garuda 2027 dibuka, pendaftaran tidak wajib sertakan LoA - ANTARA News Sultra",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZUhFT3JfQ05wNzVjcURXWlZTUU9QVDRCQ3FsUWVxV2dXNm4xcVlHTURuR3YtUWZsX1A5N19RZDJDdWF6amtkZFlmV2N5Z09qS2lSZmg4a2NvRXlGNFFLemRJazlyY3RZTDlXZUtrMzhhdlNJaXlRdjRqeFloRE5kWUU3NEhTdlFRQVNoOHRfUUZYN2JVN2ZidzQtaGdScmhSWkoyWlVOUFZJWDBL?oc=5"
+    },
+    "beasiswa garuda 2027 resmi dibuka catat jadwal dan syaratnya": {
+     "t": "Beasiswa Garuda 2027 Resmi Dibuka, Catat Jadwal dan Syaratnya - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1hDX0kyNmJxX3pvR0ltS1pBbnZOYzVPWW5DTkNuaGJyejE2a25UVXJkSnhOam5TVk5QcGYzRGJvUWl4a2s5WGhCaVdDczlWTTVULTIzYnRTeFZuYnNKV2RHZkM1WDU0cVkzRWd1eW1jcFktOFVWaGJJMUJvZUF3Qm54UkhUcmhBa1c1Q1FWODN2bzN5RW5MSXV6VTNaYlJKa1lPMlYyX3bSAa4BQVVfeXFMTnl3V2psUTg3N2FtdFA"
+    },
+    "beasiswa garuda 2027 segera buka pendaftaran ini syaratnya": {
+     "t": "Beasiswa Garuda 2027 Segera Buka Pendaftaran Ini Syaratnya - bsinews.id",
+     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSFQ1RUY5MVRQbVZqRWx3YWxwVTB3Y0owRXFpRm5odEpFNVBnQjFfaFRCVXV6Z290OU1IWEMwcFAxUWpXRXJLaTd6SkRDNEJFQ1JjYzJUVWljQ3ItTHp3ZkFneFJ1Z3BubHBXdEw3UVRtTko4SVlzaUF5SGhERzJUdkxOWQ?oc=5"
+    },
+    "beasiswa garuda 2027 segera dibuka persiapkan syaratnya dari sekarang": {
+     "t": "Beasiswa Garuda 2027 Segera Dibuka, Persiapkan Syaratnya dari Sekarang! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWJ3cFh1aGpfOFlHT0R2X2x4M21EeFpXdklsR0xuZWFtYmQ4ZUJqS2tqc3ZSNzJkNE5nbHBVTTVRM3JMd3RVcXo2c2JKMl83bzhSYkNySmw5T2h3NFFxd0lZeGEyMnAza3IxZFdWWjNoTThEOVRZVU5qa1QyNl9HRG5rYkxpeDNGUjNIbmJWYnBQMEFJNlZ0aFZTUEZjbmZ1c3dGOVFwQkJiUGdHdVBlVHVSbGbSAboBQVVfeXFMTXB"
+    },
+    "beasiswa garuda buka persiapan seleksi kuliah luar negeri 2027": {
+     "t": "Beasiswa Garuda Buka Persiapan Seleksi Kuliah Luar Negeri 2027 - bsinews.id",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vTFRjcHM2MmNSQTROa05WY1pfcWlESldEYmNqZ3NDLW9xSUd6T1VLTS1Ra082V1NaQXRfeWRyNW1jdGdFT21hTkJ2UXhHSVh3dXkyYURtRy1aR0twa19OMFFjRjA3SEtfcWdPeTZR?oc=5"
+    },
+    "beasiswa garuda dibuka ini panduan untuk calon pendaftar": {
+     "t": "Beasiswa Garuda Dibuka, Ini Panduan untuk Calon Pendaftar - Chanelmuslim.com",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcWZSckJIaDF3d0hOMUVKMnhXeXkzWVZRZ2ZFNXUyRnRYMnpGWWFxQkwyUkhqQzFTSThBVDRmcDJ0anRBWHFDV0lVNmJnM1BjdXQ4MTV2RzdKbFAxZWllWEUxWlI0UXFHRTNMSVNGSmF6Q0Nuc3R5YUZUR05ZNF9sdDRyb0FUT0NJazBSNzN6anRFcXNySG5B?oc=5"
+    },
+    "beasiswa garuda s1 luar negeri bidang pilihan syarat dan cara daftar": {
+     "t": "Beasiswa Garuda S1 Luar Negeri: Bidang Pilihan, Syarat dan Cara Daftar - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOWFuNlY1MlZ6UlpjTXBpVWhDcHQ4c0Rhb0l5SThYYk00UFBZUjBGZDlnRDFUaUJHSFJHQjVqMHcwUVhPVDJfRU1wRlRsd2hSZkMzbkNQbGNqU0ZJMU00Y1pwN2Z6ajRvLWpBQTlBRFRwaUdqSmJHSzRoVDBTYk93OXE5MzFYbU9kbHU2c3Q2bTE3dURRdm02QzBtNkc5cVZVTGowS1pSdzVtMHBaTEhnUU5xZ9IBuAFBVV95cUxOcWt"
+    },
+    "beasiswa gks u 2027 buka pendaftaran kuliah s1 d3 gratis di korea selatan": {
+     "t": "Beasiswa GKS-U 2027 Buka Pendaftaran, Kuliah S1/D3 Gratis di Korea Selatan - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZXN4M2EwZkRDS05PMVVwRlZMZUlWMVRSWGV4NmpjV1A0cWN4ckFQSld5X1pKNDhXLWVobG5LQXI5alNxZW93cTlwNnI2VXM4WUpNWjVfVnBGMmZYcDlIOEdJRnMwOGJnQVBxMzJ0X1EwZTg5QWc2ZGN4NDRtQWplUFhIbnNKUTU4cUtvU1pEU2pEb0dFOHloYXZ2Qlh6LWVzVTVvOENidXJSejY1SU51YUFaVENyaTI2RVHSAb8BQVV"
+    },
+    "beasiswa gks u 2027 dibuka kesempatan kuliah gratis s1 dan d3 di korea selatan": {
+     "t": "Beasiswa GKS-U 2027 Dibuka, Kesempatan Kuliah Gratis S1 dan D3 di Korea Selatan - Jabarprov",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOazRkWWpxLVhFZW4tYmZfZGRwTDU4RlF2WjhmQ3hZN3FlbzdDTnR3cGxmczBCZmE1N1ptWHdzRURsZkNxazZOWjZmVG95ODc5RlZkS2NxOGlIdk41UTdjSW9WendjeFdadXZtY0RPVXl2TEtZWXo4TDJLLWt6WllWZDVCQ24yYlVCLWZJczVJWFljbE0yUjg1Q1hoZDMxeUVnVHhHa2RkX3gwUXFMelZZcGhncGppd3RfeUFQdFFEbFR"
+    },
+    "beasiswa kaist 2027 dibuka kuliah gratis dan tunjangan rp159 juta": {
+     "t": "Beasiswa KAIST 2027 Dibuka, Kuliah Gratis dan Tunjangan Rp159 Juta - Chanelmuslim.com",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRy15amRwOHFCUHc0NW5yOWVGZzBYN3ZWekQyTkJjSV9odUtWOVBXcjBoRUtacEs4SE9acUNSX3hxNElZRXk0Z1NrNFI3RDZld1A3SkpfRzc1YW5pOWRVdGRPa2J4aW9CZ0hhcDRMVExiUXU4QmcwdTZVazN2aGUyQ2N5N3ZzM0k4OVBLOWk5WjZwZWpraHhJZkxwYkNkWG5iR2RF?oc=5"
+    },
+    "beasiswa kukar idaman terbaik 2026 tersalurkan pendaftaran 2027 dimulai februari": {
+     "t": "Beasiswa Kukar Idaman Terbaik 2026 Tersalurkan, Pendaftaran 2027 Dimulai Februari - PusaranMedia.com",
+     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT3ZoeVJPMVRGWHM3ckFqZ01SUHhFSEgxZjluRVg1ZktYYWdWcHdEZ2xhUkNPLThrTHdZOUJnczcwQzIySHZfQzg2SFhmSmQxMVlGNzJPcS1XY0RFeXR4WmdTRTlWNndrUzVKSVpyNGFBMHJzakNNa21LN3VUWGJyYVNHaGR0MGJod2lwbWZvdks5SkNqLUllbGdKZ3JreDBfU1cxaHBRcVZBN3I5STRhVThZd2VvbHc?oc=5"
+    },
+    "beasiswa lpdp 2027 masih fokus ke stem peminat manajemen hukum bagaimana": {
+     "t": "Beasiswa LPDP 2027 Masih Fokus ke STEM, Peminat Manajemen-Hukum Bagaimana? - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTVJ5S3l2VlpRWXp5NmxpZUNhUlIwbkttZ2ZNZGJRS1JMS3FYSHN4akRJLVFvbUxQQ0FKTHRod2RmZFNZSTJheUlDRnBIb29Qb3J1T3NzcDI4LVNTSUhYa0xKQkItTWlnRmJKWVMyOXZRcGJsRnBfb3hfX09hbjBCNkdDSnBmSklWR2NOVlRwTG5VcFRaOElVQ2g3b2tGemtlMlB4TERFQ3hKQ1dhQVg5bHRzU1g4Wndo0gG-AUFVX3l"
+    },
+    "beasiswa lpdp jakarta bidik universitas korea selatan pendaftaran 2027": {
+     "t": "Beasiswa LPDP Jakarta bidik Universitas Korea Selatan, pendaftaran 2027 - CNA.id",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOVYwXzlGenluSjNEZmRhZmRpeGF1SVItM3hfNnRfd3hsMnBLNGU4RmRIYWF6VFhsUGtpUldWbVNCcGxoUE9XVmphX2d4WmpXWEZHeTJMbEI3VURkTFlNYmVVUXZPX1ZUOTcwLUFoX3VDR1hXWVBybFg2X0NiUXdrNA?oc=5"
+    },
+    "beasiswa masa depan jakarta baznas 2027 dibuka mahasiswa d3 s1 daftar": {
+     "t": "Beasiswa Masa Depan Jakarta BAZNAS 2027 Dibuka, Mahasiswa D3-S1 Daftar! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVlpfX3VHNDdmbElib2sxbFl6LXhkd2pVWUJWOWtKQWV1NWJiNERqeWlRZGJCZkpfS0hkZWRmS2xlTVdYZ25BaEUtYzlRbTczSThFTDl4NDAtMkdmdXA2dnotbjNvcGZLb2lzZ3U4ZkxrUUI4aWltRVhOX1kwQjZvMEQ0dFpEX25Vcy1yQ3RxSVg5X1l2SjlicXhTQ051ZDNWWTRLajVFdEFlTW1wVUNyYklHWDXSAboBQVVfeXFMUGg"
+    },
+    "beasiswa mdj 2027 baznas dki jakarta resmi dibuka simak syarat dan alur seleksinya": {
+     "t": "Beasiswa MDJ 2027 BAZNAS DKI Jakarta Resmi Dibuka, Simak Syarat dan Alur Seleksinya - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON2xkYWpPLWwwQkUxRkNCbE93S1JoZy1SeEwwdVpRal8td2N3SW5Kb3RmemV0NDMtdTFwVGtLU2puNWxpZGsxN0hPVEVVTThQZGhzbjduQjRmNWhoOGlaUFFfUmlIZC11OExmeWhkUHpaUzlKaF92Q0UtSDBPUHFraWF6NDN0TDNxNkltZmd6TWZJRzhiZ2tPNkhsdGk0SjVacnkxeTlYRkFEZw?oc=5"
+    },
+    "beasiswa pemerintah rusia buka pendaftaran 15 november 2026": {
+     "t": "Beasiswa Pemerintah Rusia Buka Pendaftaran 15 November 2026 - Demokratis.co.id",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OdGh6N3lFRU9ickJHQTIybWJ4VWtLNXZkXzhrYkhVazByV3NTYUs1VkZoRmxBbGZkSXBUVHNzS2I3RTdaS3FDeVZhNWRrQnFVV2RvdFVIZ2tCZ3ZtSUdVQy1pcXY1UQ?oc=5"
+    },
+    "beasiswa sang surya 2027 lazismu umbandung dibuka sampai 26 desember": {
+     "t": "Beasiswa Sang Surya 2027 Lazismu UMBandung Dibuka sampai 26 Desember - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzJYZnZ4elZnbGFxRklWYUFsZW9ObTZDNXFBSkhHbUtSUkJNdURwMHdoMjF6cUdPZDMzWEFETFFDU2I2WUZzZHhXM3lmaVpERWUzY21CWTNVN3RDRHlmZHFob2cxOTZvUEdjZ2VSbElIMlA3WFdBbW9hR3JpMkpMM3kwRmVWYVFycXJOYUJfbWRPQ2E4RDVN?oc=5"
+    },
+    "beasiswa searca 2027 dibuka kesempatan emas kuliah di universitas asia tenggara": {
+     "t": "Beasiswa SEARCA 2027 Dibuka, Kesempatan Emas Kuliah di Universitas Asia Tenggara! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaFp3anc3LVNmQTBRUWNCUUpJZkwxdjBMRDNzaWRYdTlLekVxdFVadV83RWhsa21kNTVURTFpel9FTlRyOUo2QXhPdERZeTY0SWZLRlh0QmtkaDFSZEpiM1huamFlSHlCbVJEVS1UOEVyNGNkNlZlTzFSeXdwbFlTa1BxcXJJZGphaWN2Zjg3a3FFSVplV1ppRU9GYVIybF9sdXI5QXU4eUg1ZFZwc0wzWFZTRGVoNkZMZ0xCZnZzcFl"
+    },
+    "berita pemkab abdya buka kembali beasiswa hafiz dan hafizah tahun 2027": {
+     "t": "Berita Pemkab Abdya Buka Kembali Beasiswa Hafiz dan Hafizah Tahun 2027 - pemerintah Kabupaten Aceh Barat Daya",
+     "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaTRrMFFmb0R6Q1hDNzl0TXNGakVrVVVlSm5zZGJHdXhQLXVCS0JIMGRwbEZEU21NYk5lTFU2RTh5eG5kdGNYZ3p5b3h1WXJXaUlqbzdrTGJVNmFHWGpWai0tVmQ1SnZ1ckRJVi1ZMF80T0hIeXEwZGYtOHlXbm1tc0hUV1dLYkk3MEpxTlVPSlVFMUpKVDNDckJISU5hR3ZoTTV6M1UwR0k1eDhoU1pmMW5wYjBZMlRDdmxLUGtJOFB"
+    },
+    "fitur baru aplikasi beasiswa garuda 2027 bisa lihat perbandingan kampus": {
+     "t": "Fitur Baru Aplikasi Beasiswa Garuda 2027, Bisa Lihat Perbandingan Kampus! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSGdNdFE2LTczNU5sa1JsSGRnUFBabjdDNjQ3TjhsUHpleHNGQjJHUFlfTU93d2o0QnJBZVM2b0c1cXoxUkZjY1B5NEZTbVlNbHdYc2FkT0E2U1NKemVCS19NNEFudFd5b2k5TDBKWEtONktfQm1yQm55WGZjaF9zX3VaU0d3Mk11ODBJTzZXQ01mNERZYjhlLXFTWC1kZzY4VVBIRUtzS0UxNWtheTJlSndFYUJXcDjSAbwBQVVfeXF"
+    },
+    "jangan tunggu pendaftaran dibuka persiapkan dokumen beasiswa sdm sawit 2027 dari sekarang": {
+     "t": "Jangan Tunggu Pendaftaran Dibuka, Persiapkan Dokumen Beasiswa SDM Sawit 2027 dari Sekarang - sawitsetara.co",
+     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOczQ3UExwaUZyTWZwWjcwVVFsMEZ6SWJqLTk0eVFMeHctRGJYZXdYMnpBLWl3ZldvNnFtbEJkYVBqcy1ZV0lOY3ZJX1ByTk92TTVlRTVhRWFuMDFoMF9NMUhvNjVadzNJWm5KY0VtaUx1SVVGT09PMFp3Q2dSRW40ak52STBaeng1MkVOSE9pZFZ5ajRhTE9uSDRJeU1jNFY5S1U0RVhUWTZQcjdweUMtUU96SndJVXZnWEZSc0RpS09"
+    },
+    "kapan hasil seleksi beasiswa lpdp gelombang 2 2026 diumumkan dan persiapan masuk 2027": {
+     "t": "Kapan Hasil Seleksi Beasiswa LPDP Gelombang 2 2026 Diumumkan dan Persiapan Masuk 2027 - Jabarprov",
+     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbzZPYUgzdDZNS2toYmQ1bF9Ga3FWQmFrUmpwSVV5T2ZWYmhuX1FjNUsxc3BkWWZtNlBSdXA4X194ZWNLYWZEdEtHVGZmamdzSlpRRF84UFRLeDBnUkRyTV9aTTdoV1ZWYnE2TWNhUjlUMXdyTjM2TEt2RnlBRXUwVXJ2VXBaWW1qVER5ZVluV1BfcDlOSzZPU2ItUzV3ZEt4ZmpmYngtTlNvVHEyb3UxaXJ1YXFKdWxxVF9IcXlLaGl"
+    },
+    "kemdiktisaintek perluas empat skema beasiswa garuda 2027": {
+     "t": "Kemdiktisaintek Perluas Empat Skema Beasiswa Garuda 2027 - Demokratis.co.id",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5IRDNGMDJDeG9ZVlduejdoZXV1Vm1ITlV3T3pUTklwcDlwVEVWSk13R2dhZmg2Qml0WVVLbDNTdEhUVmdwWHd2VTQzX19wUUdibEVDLTBaN19YRlFKdlZoNnNXVWk2dkZldGlDMklB?oc=5"
+    },
+    "ku leuven buka tiga beasiswa magister bagi mahasiswa asean": {
+     "t": "KU Leuven Buka Tiga Beasiswa Magister bagi Mahasiswa ASEAN - Demokratis.co.id",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBS3JCRGZRcjBfNnRzOVkySjR5ZE45MG5JbTRnTjVNS0FPQ3k4NTZUcHFxZ3ZhbURCQkdXZEE4UWhRQXBfbUpITS1kSkNubzJ4eFFza3JKc2I4WUhKdHc?oc=5"
+    },
+    "mendikti ajak siswa ri daftar beasiswa garuda minta sekolah berikan pendampingan": {
+     "t": "Mendikti Ajak Siswa RI Daftar Beasiswa Garuda, Minta Sekolah Berikan Pendampingan - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSThaVkJrZmxGdjdZdDVVX2hMYk5YY0FDeVJGNE1iSmVRUG1nM1VWRXk2VjVueHNpdGRCd0w4bWFISEk4Y014MlphS18zLUNkWWdfOUFwVHZFTDdRSl9CdHhtaThSc2dVUGNOTWxqSWxYVHdwTF9jV2xBQXJVcE5lMEZaa2NyNFRCY25ER0JZMk9DZjlUVHgwZTFlLUplQl9vdU1IYjVnNVYzNWJ5SDdHY2hzT1c2RzFZcDg1cEI3UUN"
+    },
+    "pemerintah abdya kembali buka pendaftaran beasiswa hafiz dan hafizah 2027 ini syaratnya puskesmas tangan tangan": {
+     "t": "Pemerintah Abdya Kembali Buka Pendaftaran Beasiswa Hafiz dan Hafizah 2027, Ini Syaratnya - PUSKESMAS TANGAN-TANGAN",
+     "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQV19PWXl0NU14dWhOeGFYbzZ2Z3czSE1Gd0ZwX25PREF0cjlrNHp3MVRiMGZOd1dLY2tNbWc0bUNYMnJodG1QcGthN0F0eHk4YlVsVDF3RGhTTnZZUVU3Qk5xeG1zRlJoZkdXRmVrdjlVMWRZLWZhaG91ZUo3NlktT3pWSG0zNmxCb1RIdExIQlZrMmxxS3U4WG1KdU5NRy1TWmdHVm9RQTMxaUtOMmJZVEQ0RVJzd0RVeE1kbjNxM0Q"
+    },
+    "pemerintah china buka beasiswa 2027 2028 untuk 20 mahasiswa": {
+     "t": "Pemerintah China Buka Beasiswa 2027/2028 untuk 20 Mahasiswa - bsinews.id",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJdjZpUk4zd19CekRwUXliWnBoUTJCTEMyUHNyZE51bHNaNDJnSkxPVVhWUS03bDltcWFCc1VuNmx5X0dKZy1HNHlZekJUcmtBLUdUcktOWkRPdFJzd0FUWThzakE?oc=5"
+    },
+    "pendaftaran arryman scholarship 2027 ke inggris masih dibuka ini syaratnya": {
+     "t": "Pendaftaran Arryman Scholarship 2027 ke Inggris Masih Dibuka, Ini Syaratnya - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa2RWU1I1bndtNUdob3RDUG5FVXM0YlQxcnhOT3VCeGMxVFVadDM0WkRGUW14WDBzUkdtdTg0TFNvSC1wRTM4Y0lpSl95aGo5ZmJORkI3dzlCYjlNblJSM05GRkMyUFFSMnUzc3VRX2lBSm9zckMxU0thdElDVm1zVnJFNjN5RkZJR2RENkM5ejc1TDVxV3JYeHhZRDNLeVkwZmUwVVR4MzdIYjF6RnMzQlQ5MFVSLWllbURV0gHAAUF"
+    },
+    "pendaftaran beasiswa garuda 2027 dibuka ini syaratnya": {
+     "t": "Pendaftaran Beasiswa Garuda 2027 Dibuka Ini Syaratnya - Demokratis.co.id",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lbXdyaWRYbFpUVDZFM01seWVWU3NTem11QWNKMEtUVTd4OXExeEI0NEMxanpOdWI1WldGMk11LXZodVMyNDAyOUc3ZHd4OXAyUmxTSTduWTlJTUF2WUNVSlFiWFpuOWl6?oc=5"
+    },
+    "pendaftaran beasiswa garuda 2027 resmi dibuka": {
+     "t": "Pendaftaran Beasiswa Garuda 2027 resmi dibuka - ANTARA News Kepri",
+     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOW5Ia1ZoSGR0RHg1cWlERFJ3WU1vRVRBclhWUTJDYlRodUVlNlgwWkpPQXl6VDZmRGhSTlRoODBGZ1dkb2gxLXhrVE1iNUFaSWtHeElKN19VZHk2OW9mQ3lWRHg3b1NORnBaMDd3Rlc0QlBfVENGcFlHQ094b0RwQmk4ZUZWZi1jdVJMRTFqZkhuUQ?oc=5"
+    },
+    "pendaftaran beasiswa garuda 2027 resmi dibuka simak syarat dan alur seleksinya": {
+     "t": "Pendaftaran Beasiswa Garuda 2027 Resmi Dibuka, Simak Syarat dan Alur Seleksinya - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT3VIWE0yQzhBQWVVemN3c0JLVlFob0U0SGZnRmVaUFQteTBkOGlXNTYwVG5wRzdtWmp3bld0ZklXbGJ1VVBoYnI0TWxEZXlRVEE4RU1uNExMYzVCTjdoWlRqWUJla0w3TkxFcDltQUdNSzVoSEIxMVpXRC12X0tzLVUxaXA0NzBLeWdhNjBXaVRqNkRfQlNGcXphNHBaSXV5RFpzOQ?oc=5"
+    },
+    "pendaftaran beasiswa garuda luar negeri 2027 dibuka": {
+     "t": "Pendaftaran Beasiswa Garuda Luar Negeri 2027 Dibuka - Validnews",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMnFBTUdwbVcxYnA5QUx6ZU9zWUVHN3VuZnNQcU9fV1I1YmpOWjVhRzNWQWtqYm1wbklSN2MyYi1tVnd3d0N3bTJyS294alo5ZjF1UXBHWDlBN3ZDVGxBbGd2NWZwTFBzQmRJaF9CbVRDSnZ5SUIySDYyYUMwRFEzREM5RTVXMGUzejlQOVBkbkJXUmxSVXhySE9VNk5TR2ZOU3ZCQg?oc=5"
+    },
+    "pendaftaran beasiswa garuda s1 luar negeri 2027 dibuka bisa daftar tanpa loa": {
+     "t": "Pendaftaran Beasiswa Garuda S1 Luar Negeri 2027 Dibuka, Bisa Daftar Tanpa LoA - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNjBkbVdkby00OUZQVW9RV19tbHUtd1ZPVkFPckpJU01wNEpFSGpLZjNzY3pKMHMya3N6cG95NjBWa25JSEwwZlNpTVlPWFZudU1mRDJmSS0yREs3OGk4amY1UFJSZmhTUTNyelNiMGpQNG43LTM5ZDNpYVgycmw3Xy1QSUdSclczaHhIVmZkeWNaVzNOM09CazVfdFR0QkNTRHV6OEdOYnpfbDJNQ3ZmLXhreTEtM21lSWxaYW930gH"
+    },
+    "pendaftaran beasiswa gks u 2027 dibuka kuliah gratis di korsel": {
+     "t": "Pendaftaran Beasiswa GKS-U 2027 Dibuka, Kuliah Gratis di Korsel - Kompas.com",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQnY3cTdGcnNIYnN5SXBhQV9vLUUzMW9zSDdoTklKWVJNRXRKblRJemVxVEVHLWluajZVNVFPSzU3TDhNTDZEX2RRRm5ocVpya2t2VGZ2OXBWUWwtaWZ6U0RCVkJYZ2h2a0ExZ0huTjkzZUtIalBqSWhlaDlHNE9WTVdBblZocUg1Si1QU0ZGaHBxNmljR0xnOGtJVTEwNTYtOXlPZndJTk5WWjJkTjdRQVRfemhlQQ?oc=5"
+    },
+    "pendaftaran beasiswa pemapan 2027 resmi dibuka hingga 22 november 2026": {
+     "t": "Pendaftaran Beasiswa PEMAPAN 2027 Resmi Dibuka Hingga 22 November 2026 - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQzY4QkdzQVVVeDFfclVnbm1EMUdRV05yWE15SG5rcE90RjlhbXhfMnZmUTZVSjZvUEJHd0lsTlZpSDRXbmdsN0paZXNIQkRIWXJUVG42cklvejhHQTJlVHRGZU8tZ2hncXVNR0RrQ05QcXNGamlnOW91dEVhZmQ0dWIyZk0yLUVOTjI1SkpwSVVDWUJxVHRGNUVR?oc=5"
+    },
+    "pendaftaran beasiswa tahun 2027 bakal dibuka pemko pekanbaru siapkan rp10 miliar": {
+     "t": "Pendaftaran Beasiswa Tahun 2027 Bakal Dibuka, Pemko Pekanbaru Siapkan Rp10 Miliar - pekanbaru.go.id",
+     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT19NMm1ZdHBQOXpYZTExb0lLOXdleGJNX0hTWGNKTGpjR1p6enRsVE1BZzVnMWtOalF5anQta0U3VXBtSjdlYUdveDN2OVRNTXVGMm1jSGhiLVgwMjdCa2IwXzctSXV6QUMxaGZ6TXhvMUMyMmt3bFFrNnBlUkJ3LTZLSWUwY3VPSUNjSlpDVlBOeC03NFhsOWVhQ3kwSnZTcmJ2T0t1dHFFNG1scHIxRElJX29xTFVDeHZIYUNIdjB"
+    },
+    "pendaftaran beasiswa yurbi 2027 untuk pelajar dan mahasiswa bekasi dibuka hingga 30 november": {
+     "t": "Pendaftaran Beasiswa YURBI 2027 untuk Pelajar dan Mahasiswa Bekasi Dibuka hingga 30 November - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZnRnVVp0aGdMano4Vl9oVGNVOVlmczU4YmY3VzdPQlVTcVA0SnhpWHAzazc3Y0RlTUtwN3RqMEpnY04zXzBnamE1YXBqNnZvWk1yV3FLTTVJLVROT2tjOWpBaEF5Wms3Q05mSlRZSHNzMmcwbXM0ZXFScEhwZU0wcGJTclZjRzlfNUR0SWpQYURRUkF0QlNYZTI5Nk5hVzFkNGUzNzZ6bThqZHdqS2tmWUM5SGVvTWc?oc=5"
+    },
+    "pendaftaran masih dibuka yuk daftar beasiswa produktif baznas kota semarang ini syaratnya": {
+     "t": "Pendaftaran Masih Dibuka! Yuk Daftar Beasiswa Produktif BAZNAS Kota Semarang, Ini Syaratnya - BAZNAS Kota Semarang",
+     "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObUMxU3RoQVMxN3VXR3VZbkhpWjIyRk5TbkRSeHpsd1RCUmVhbE5qUkpjeDdrWEp5M29KQkNmQ3Q3OV9VUWJfbl9tcVZoNjZOQ1JrRVRKcEFyNTR1SWlYQ3RPaXMwUkUzbkZUM25nYmVrZnM3WFQ3UGpnSzlzZTBTWnR2ejdHYWM5aG1MRWNnSkpsQXRPNnJGcWhtaUEyTjVHTEZlWG94Rzg3QVBLdUs4dWEtTU43SWVUTUZ0UlYzaU9"
+    },
+    "pendaftaran mdj scholarship tutup 6 desember mahasiswa d3 s1 bisa ikutan": {
+     "t": "Pendaftaran MDJ Scholarship Tutup 6 Desember, Mahasiswa D3-S1 Bisa Ikutan - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMThWeDE5R2Fxa0JqNk1VZFcwZGpScDRNNndxcG5IWXN6S3dtazk4dElCeHZDdjZ0TEJpcGt0cGJxbjNPYTZHSDhIeHRETmxKLWJCNXRYdVpHb21vNFJyZ3VrOG15U0w3ZTBsNGFXQXlhME92V2lOakV6TGM3UzVMYTExSlBIa1Z0bWRQZkRFcl9kUE84ZFlEeWRySWRndEFGQ2lQWlNkampGNDhwX0Y0eXMzcHpIOHBU0gG-AUFVX3l"
+    },
+    "pmb ums 2027 2028 dibuka tawarkan beragam jalur seleksi dan beasiswa": {
+     "t": "PMB UMS 2027/2028 Dibuka, Tawarkan Beragam Jalur Seleksi dan Beasiswa - News UMS",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeWh3RVcyNWR6NnVfMk9uRzVHN2dkTDlFMUc4VGl6ZDlUN3JHRnNnajBDMnRZVGZuSkp5WEVGV2xNMjNXS2RXNWxQVkNxS0I4YUFndFU2RzRyNXVUWTRoRFREZi1VMVVjejduLWN4RENWVEc5Y3RFRFB5N3dKU09SOUNaS2YtVGZweXc0a3BIU0F1QWk0SWhkT3pHRXhjeGZuTE5WYw?oc=5"
+    },
+    "pmb ums 2027 2028 resmi dibuka serbuan pendaftar tembus 732 orang seminggu pertama cek jalur dan beasiswanya": {
+     "t": "PMB UMS 2027/2028 Resmi Dibuka: Serbuan Pendaftar Tembus 732 Orang Seminggu Pertama, Cek Jalur dan Beasiswanya! - PWM Jateng",
+     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONk1Xb2NxVHhlWFoweDk1dmEyeTFrRVJHWGtySHJoNWRiOUp1WmxZUUxwMnFQZ05TeDU2WXFNWFhfeHRsVWt4Ny1ZM1JnUFBpSHJ5RHlVdW1VcVNFQ0JMT3F0YXdsdmY3TkZrWlNTMllobVgtMS1BdGhUTHZYTFZEU1QxbzN0ZEZy?oc=5"
+    },
+    "politeknik astra buka beasiswa kuliah gratis 2027": {
+     "t": "Politeknik Astra Buka Beasiswa Kuliah Gratis 2027 - Demokratis.co.id",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iVnRTR0I3RDNNQnVyazVQWE9RTFNJUk1XQk1RRjQtSUV0OUxqQjB2elg3aWJIMk1ybjJQM3hJYUVmbl9xUXlzSjFDS0drbjFVOC1fcWc0TnlnaGt6XzhFMi0wazNkUQ?oc=5"
+    },
+    "raih tablet gratis hingga beasiswa prestasi spmb smp ump 2027 2028 resmi buka pendaftaran": {
+     "t": "Raih Tablet Gratis Hingga Beasiswa Prestasi, SPMB SMP UMP 2027/2028 Resmi Buka Pendaftaran - PWM Jateng",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KN1VSaXdxcTdZYnhHVzRvUDI2cnFQXy1nRm5qaVltd1VlZkVBWnFsSTJHRzEyNElKTm5HVEVaN0RzbzhSbFIxcm5DX0g4UUd3SFJJdDJfaGFVeDVBUHZaVDNLeWRQeUZ1N1ZnaFE4Ukl3bnczTTlF?oc=5"
+    },
+    "rusia tunda pendaftaran beasiswa pemerintah 2027": {
+     "t": "Rusia Tunda Pendaftaran Beasiswa Pemerintah 2027 - infotoday.id",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0TFpBWVdPUkEzQ1oyZkx3SjZqSXc5U1B1dFpCX0hicGF4bXo4RmpJckhnMkVJZ191Y3VudWFuX21JZEpYa1F0aVUxaEJnczdWeGQtOVNHS0lQS1FGSTlibTBDZUJUWGFuRDB2UVRn?oc=5"
+    },
+    "siap siap beasiswa lpdp jakarta target buka september 2027 50 penerima": {
+     "t": "Siap-siap Beasiswa LPDP Jakarta: Target Buka September 2027, 50 Penerima - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcU0tRlB2RXV4V01HTC1zNTNmOEhXUUJob3Z2M0ZXTXhMTURwX3NuVmdod0tjNVBjamtLNG1hanptck9CM1BGS2NSUGtlbnI5RWt5N2FvQ0VmWng5cXJYMDhvWUJZSUVuQ21TXzNvYjNyMWwtMldvejhGM0tEM1dTakhpS2FqdW1ldXRZZEZPM2JrNHozYlZnWW81ZzZwVzhubFI2ZjFocWs5ZnZVVlJIYmk0V0djQdIBuwFBVV95cUx"
+    },
+    "syarat dan cara daftar beasiswa karawang cerdas 2026 lengkap dengan timeline seleksinya": {
+     "t": "Syarat dan Cara Daftar Beasiswa Karawang Cerdas 2026 Lengkap dengan Timeline Seleksinya - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM1dZekFFODlNOHhwalhwWFF5S19abTR3bG1SeUx6ZFBHbUVMU1lKbXV3R2hMMGJzZkdlOF9Fbk90VUoybzVGSlFzcWEtODVXTlVPZzlQNDVJZFF6RXpKampNd1Y4ZVZWbVV5Y0F4eHg5bWtMVzE3cUR1Q3hJdFIwbl9QY2YyOHhTdC1QZnBQRGZpUDY1V3pUOW9CcXJZZDhIMmtnU0RYeHBucEZBNy16SA?oc=5"
+    },
+    "telkom university buka beasiswa prestasi 2027 dengan dua skema": {
+     "t": "Telkom University Buka Beasiswa Prestasi 2027 dengan Dua Skema - شبكة تواصل الإخبارية",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sWVVIeExjTVdtSEt2eU8zV0QwQW11U1lYcC1XVXFMdkk1NjhNYUUzY2E3UExnUEJUeVA3Y0tYdDhiNzkxNzNZUWdyX19OUkwtNVkw?oc=5"
+    },
+    "telkom university buka beasiswa prestasi pendaftaran sampai januari 2027": {
+     "t": "Telkom University Buka Beasiswa Prestasi, Pendaftaran Sampai Januari 2027 - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSzBRNWtDT1FkcVF1NlJKS211ajlTQlVjelZ5V2FZTzRpX0JSRVIxTUJZMk9Va2hwVVZnaU44NXdKR0gybnF2OWJ2dXRFbDRiU1hkc3phajJUUEpEYWVwQWtCX1JETUUzQmVyZ1dIdWdmUFhhYnotUUtoc3F4RC04eWJSNDNEaV81NmxRZk5OeGF0bGtRaUc2ZnE3dmtPeHN3eE1EYTA1M05MbVNZOWhFc1dDQWdyaElw0gG-AUFVX3l"
+    },
+    "telkom university buka beasiswa prestasi smb 2027": {
+     "t": "Telkom University Buka Beasiswa Prestasi SMB 2027 - www.suaralandak.co.id",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLSlB4UU1GWC0tUlhBTU4tRWt6UFhjUnd6WmNGRnFBalMyWkdmUTVUWDd2ZDNpQklsdFphdDh0YmRDbWpfQy1GRE1sTUhSa3hoLWk2OGN6blJHbDRzNHJIbkZ6Xy1aaXdBMmF1Q2RVdmlwVEU?oc=5"
+    },
+    "umby resmi buka pmb ta 2027 2028 sediakan beasiswa total rp1 miliar": {
+     "t": "UMBY Resmi Buka PMB TA 2027/2028, Sediakan Beasiswa Total Rp1 Miliar - LLDIKTI Wilayah V",
+     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN1g0T0M0MDZWTlgtRmRRLWxnUkd0bHBpeFFSbTNWa2x4TnlTb1BQN0R6VVI3TG1lWlQ4WmpRWkR3WXRidFlQZWJtMlZMUGtUWTJ4Y0xVSnRjdjNrd0xLXzVEWnFuYjh2bDFaVE5wbEQ3YmtlTzhCYjhzbkFqMC1xVlVmN3RpRHN6R0RHeWRvejBXWWt4RG5lbzRveEk5Ukp6ZVlQMjVoTFpqVXdfMzVmS25EZ2k0UW5ZdGMtOWl3?oc"
+    },
+    "umku buka pmb 2027 2028 gelombang spesial milad ada beasiswa ukt hingga 25 persen": {
+     "t": "UMKU Buka PMB 2027/2028 Gelombang Spesial Milad, Ada Beasiswa UKT Hingga 25 Persen - Universitas Muhammadiyah Kudus",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYndtemNJLWF6aEd2bzBRVXZEa3ZNcWFRMWdIRndnUmFaRGpHWXlJZXp1NkpwVENzVVBZUU5HejkxNXpwYUdBQXQyTHp1U1l6X3lPZ0RWaUZUTVNkejFaOTc3WUM2bmpIcm5nZTdOZk05SmloYkF0bm83WXdtZkl1bGZ4b3dxRzFqcEJ4RTRWb3JSZXp2UWhiZUhSc19TUFJXeS1UNjFKbWI?oc=5"
+    },
+    "umsida buka pmb 2027 siapkan banyak beasiswa untuk calon mahasiswa": {
+     "t": "Umsida Buka PMB 2027, Siapkan Banyak Beasiswa untuk Calon Mahasiswa - Universitas Muhammadiyah Sidoarjo",
+     "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zUzE5Z3RCalVQcXJWMUdhckVxWk52OWk1N2pIX2o3UUNnWkJUOUVtMjZabFJhWnRSaFNkR01oTUwtemVxcnJta1Nxd3k2T3J5TS0wM1M1aDI0WHVPTDVDcXVYY0V2U2JTUG9mOEpiRFpQZGg3YXhNSEpvRjk?oc=5"
+    },
+    "umsida buka pmb 2027 tawarkan beasiswa tahfidz hingga kip kuliah": {
+     "t": "Umsida Buka PMB 2027, Tawarkan Beasiswa Tahfidz hingga KIP Kuliah - PWMU.CO",
+     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc1dvTzYwMU1TUVFoRVk2QUxhMTlCTlZkdDg0eXMzNlhMR1dYMDN1d0FYMko1SzQzUWpHN3hmUVNBd3Nld3NZRGx1MThVSkxnUUFJMkJtaUhiVDRYUHBqTXh1MVhCWGowUjNfSXBTNFJMWW9sajZDUUc1ZXFleUpVRy1ITXJLWW1E?oc=5"
+    },
+    "umsura buka 15 program beasiswa 2027 2028 ada beasiswa peduli bencana": {
+     "t": "Umsura Buka 15 Program Beasiswa 2027/2028, Ada Beasiswa Peduli Bencana - PWMU.CO",
+     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTzAtN0REUzF2dUJOLXN4OUhpem1TZC1LYm10dFFLSmFTNmpYQ2gtWjM3aXF0N0Zab1p3a0N3N3N0S2ZEMzJBZFhFVDE4dGNHajlELVRNQWRxY29wOEg3aVctZkVFbDRWeW5sX055WHhEOEdoZE4xdTZ1d0JSeGw0QWx6Rk0waFU5OS1TZURTNA?oc=5"
+    },
+    "umsura tambah skema beasiswa baru peduli bencana jadi 15 program unggulan beasiswa di tahun ajaran 2027 2028": {
+     "t": "Umsura Tambah Skema Beasiswa Baru Peduli Bencana, Jadi 15 Program Unggulan Beasiswa di Tahun Ajaran 2027/2028 - Universitas Muhammadiyah Surabaya",
+     "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbGQ4dFpscnFwU2pha1dJM3BLR2piZjBPemxqRWluTEgzdWpibFVDTDU0czdZWHJQeGF0VEd6QlRhVjFkRXh5ZklSRUVfYVh2UUhrM1dENGNfVmtWSWZVcU9LdXFvenhrVkZacEIyYnA3Y3p0Z2cwQVowYXFMbDdqN2dSMllCYXZGaWx4MUJ4QWJSU2pUWnFROVN1QndkVk5jX1BNcVVWNUcwQ3I0YnZEa0lGZEUxS0lkSGFVX0w0c1h"
+    }
+   },
+   "status": 200
+  },
+  "news-bulan": {
+   "count": 74,
+   "hash": "21a6d5438491bda351cb10bf447d05dce7104da9f3101c5ba5392a9b735af595",
+   "items": {
+    "25 syarat daftar beasiswa lpdp 2026 apa sanksi bagi penerima yang melanggar": {
+     "t": "25 Syarat Daftar Beasiswa LPDP 2026, Apa Sanksi bagi Penerima yang Melanggar? - Kompas.com",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRlZiakZsanZ2Q0Nvcy0taVJNMU9PYTVUWHlNOFBOc0hsSGhNams4T1lIZlVMZGZYY1A5cjJ4aEFPWFpmdEUtNjFQUlB1MTI1eGFfNmZwR2JjNndKLUNGalZxT0JMdFdkcUJJbzI4UzItdVF0NDhJNXhvRzJSZXRZbGM3LW9PaWVubzhIV2xYMzJVdXJLSTJlWTd0TVFyXy1fZGM3MUVMRlNsWEdLVzNjU1JRTmFFVVhMek9HZ0NETHp"
+    },
+    "7 program beasiswa lpdp co funding 2026 artikel blog": {
+     "t": "7 Program Beasiswa LPDP Co-Funding 2026 – Artikel BLOG - Universitas Muhammadiyah Sumatera Utara",
+     "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoWHAzTTZHdmVZZFhzR05vZG9hWFdPeVFhRnJhNFZBbXRDOWJDRkJiWTdPSTB3X3NtU3EyLWFMRmxlM2pKUlV4T1AwV0RFQXRnOXBmLXFsYWpHRURYN3ZjWi0tQUZ4OWtURFAwSjlWeU5RQVdLaWc?oc=5"
+    },
+    "7 program beasiswa lpdp co funding 2026 resmi dibuka pemburu beasiswa catat": {
+     "t": "7 Program Beasiswa LPDP Co-Funding 2026 Resmi Dibuka, Pemburu Beasiswa Catat! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR2luYm5ycWtENU13NTlQOHBGOGY4WkRUcjlQcmNMTzVJelpKb0hFVWpRUlhDeEI5dW9hakpQT1FNTmhNRktaWEJhd0llUFJrdWV4UWY0enA2WXVpVW5XODJwaktWNkIydkVlSmo5ZTgtdEtxZDBqZzJLbWZKbE43ZkhuaWVEV1RaTzRSTlJqQmJ5TnpFS3Fqdl9PWE1Bby03X3NwRGZ1ZTlOYUsxTlZOTFVlUW1jdWpyUUxEdtIBwgF"
+    },
+    "763 mahasiswa terima beasiswa juare prioritaskan kampus lokal dan banten": {
+     "t": "763 mahasiswa terima Beasiswa Juare, prioritaskan kampus lokal dan Banten - ANTARA News Banten",
+     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNODV6bFEzSFpKS0tjY2MwUExlNmxaTGJTTXF1eF9ENlZWS2VCakJfR3JKRkdNMk8zeDBwTmlkUzBHd3BtM3Z1RVhjX3lndXlEM1RDa2luTVdkTkM5T2tNV2FHZEkwa1VBa0JWcE81c1pvM2FjUEJnZTdNMV9vNlJzaWhHRGpYdmdZVTVuNTNqVEJiMG9GRV9lMmpwTTM1bkRZNW95aWNVOTNSRXVYTXhfQkVlUktTNEXSAbwBQVVfeXF"
+    },
+    "89 calon dokter asli papua daftar program beasiswa papua tengah": {
+     "t": "89 calon dokter asli Papua daftar program beasiswa Papua Tengah - ANTARA News Papua Tengah",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd2t5Ml9QMm9OQm51X3B1VGtvUTJWeGs5VEgxUmVocmF3U2ZOQUNtS0R5S3hNRVJHckVHZXpfdmlCc1UyM1l6QlZxQXlHMVE4aFV6dUo2RlFFR2FjbmJ2S1RNNV8ydm8zRE5xbDJSY2hPWk5TRmFGOTEycHRrNzdTcTk5aDE2QnF4emZoODZlMnRVUVlDSXRCWW5VZncxVE00RkIwWUlybkRQeDc5SmNuadIBtgFBVV95cUxNNGQ2b1l"
+    },
+    "beasiswa 1000 anak negeri 2026 2027 dibuka ada jalur santri tahfidz ketua osis hingga atlet": {
+     "t": "Beasiswa 1000 Anak Negeri 2026/2027 Dibuka, Ada Jalur Santri, Tahfidz, Ketua OSIS hingga Atlet - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQm5jVHRYdk9VOGtKSXlFNTU4RjBGTnNjVWc2RUhIbmRaMkZ5WDBKLXVYN1ZBSnpYYWRnZ1NIdlF2b0Rzdjdra3JPN2FrUTQ4clRXS2djSjRrM2E1NURYaEZoM19Ybjl1bUE0TUhIeFJBSE54Vk82aW5HODdZaEVHSHlhUHB3YUJtTnlPeWU4WVAxVkItTS15eXlxTTM5ZkhPNVA5Sm1EbmN4Mmhzd21mSG9GeXh5Zw?oc=5"
+    },
+    "beasiswa bakti bca 2027 resmi dibuka komitmen cetak talenta muda untuk sdm indonesia yang unggul": {
+     "t": "Beasiswa Bakti BCA 2027 Resmi Dibuka, Komitmen Cetak Talenta Muda untuk SDM Indonesia yang Unggul - BCA.co.id",
+     "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMWhDQk9aa3FEa1UxSFBZYmdkVnNWNVlqY3ZXOXpvOFpsblRGUjczelhlQlI2NjRJcXhtczhOaUZhOUl2WWUxbXdDcXZzcDJUNDg5Y0xDWDBvR3RSLUhoN19aajBCWE9GRzlEc1BKVWVBN09Gd0k5ZVBfSVNndjV6aVZRd0hHMWduWlhGYVpPTVJndmVBbW15VUhCMl9RYmZZQ0wzM2NpSGRiMG5qY0IzR291bE52WWl6a0lWWjh0UFV"
+    },
+    "beasiswa bukty dompet dhuafa dibuka untuk bantuan ukt mahasiswa yatim ptn": {
+     "t": "Beasiswa BUKTY Dompet Dhuafa Dibuka untuk Bantuan UKT Mahasiswa Yatim PTN - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVmZ2UDJFekhGSnQxbmhRMEJ4SGhZSHpRbzR4NmlCc3NNeWpSR2ZhbVFyYWdTWlZCQXhDcUdORDVicWV6WGhiV21sQzFEVHpPRHNBYkdlNS1BeFRTMFRqZzdLMV9XSHBfTnY2eFY4MmJNUTYzYlVHVjZvVF8yeVZ1NDIzRnl3YkxGZW9HYms2Mnk1RmZkelpuLWdRTHptZw?oc=5"
+    },
+    "beasiswa cahaya pintar telah dibuka": {
+     "t": "Beasiswa Cahaya Pintar Telah Dibuka - UIN Sunan Gunung Djati Bandung",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yM2c1YUFjbUFuN29OajRkLVNxRTdadXRIM2h3U1N5eXRHRjRwTTJiaVg1YlRkQW1CQ3dSRWtVYWxuSktCSWJIeHE5MFkwRnNfVHRxOHNIbnpGazdiX2g2elhBYzJlcGN1?oc=5"
+    },
+    "beasiswa dsarea batch 6 tanpa minimal ipk dibuka untuk mahasiswa dan fresh graduate": {
+     "t": "Beasiswa DSAREA Batch 6 Tanpa Minimal IPK Dibuka untuk Mahasiswa dan Fresh Graduate - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUWJLc0pIWTA0TXBnRDhOY2ZpQS1wYzNBbTAwbHZveVJidlhXeXNqYlBrY1RWVmcxYWNHWmFRNnRyangwZ0ZrM3dRS3FaX0UzN0JCdFhScXJubGhyRV9XU1NvdkQ0SG5mNjIxR0FnRW51aldmVXJLeHhsa2hLNkZWZmlTaTF2X0h3U0VnODgxZlNTN3JBTndDSHliSl9CaFdUbmlBaEtXU2RaUHM?oc=5"
+    },
+    "beasiswa gerak tumbuh buka pendaftaran tawarkan bantuan hingga rp20 juta": {
+     "t": "Beasiswa Gerak Tumbuh Buka Pendaftaran, Tawarkan Bantuan hingga Rp20 Juta - Profesi Online",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcGJiS0l5QUF6M0FQTTlVTUpPTzBkS2lCQkFOQmRDaWU0MUpaR3BVeTFGQzNyMUlLLUJFQy1Rb2JSX3Noa0t3al9uS1JNMk1iV0lWNmQ1dUM3X0Mwdk5qUVpObHVpcDRKZHEyR1NEMHEtQUtLNnN0bm5sOHdadW9TckpQWnU0M2lmaV9FVW00Y192Y2paRFVHSmh1TDRfUQ?oc=5"
+    },
+    "beasiswa gojek 2026 dibuka ada 150 kuota buat kuliah gratis": {
+     "t": "Beasiswa Gojek 2026 Dibuka, Ada 150 Kuota buat Kuliah Gratis - Kompas.com",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdTNXemxrb0xPYVNaMHlrQS02TzFKUHdINFNfYUFveGUtWTFRXzlLNjRndjVkSU1FcUFMWWtxNkNPMFdyZWlGOGQ4WDI0TWw3M0x0S3NVZ3lvRkZMQ0RrSW9WQjZhYjh5Q0sxNElWOWFfTlM0TV95X05ENkdKb2lXdWl5N0ZOVjVFZFVXb0pXU0p4d2owbnRITFdocktHT3hxT004cGpMa1BTSlcyQmdxcUhB?oc=5"
+    },
+    "beasiswa inovasi muda 2026 dibuka untuk mahasiswa s1 dan d4 simak syarat dan manfaatnya": {
+     "t": "Beasiswa Inovasi Muda 2026 Dibuka untuk Mahasiswa S1 dan D4, Simak Syarat dan Manfaatnya - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2JfUUI4MEw0RXB0cXlPVHJxMzQ4VU5rOWxSMXdhY1ZnN3ZBSTVfR045Yk5pU1BqTjVaWlE4aEhhWURQMFJnUXZsV0NEVlhqQUFuaXM2Smo2MEtMSG5tTlZuNnB6SVZXZlBpaktxZXBfbS1MdVdFbTMwM0dib29ibllNSDBoRnNjYVpESkhWeUZEeHZpX3FUazBta0djTE5DNjQyQTB4bE5EemVPOU5pcw?oc=5"
+    },
+    "beasiswa kuliah 2026 masih dibuka jangan sampai ketinggalan": {
+     "t": "Beasiswa Kuliah 2026 Masih Dibuka! Jangan Sampai Ketinggalan - Universitas Sains dan Teknologi Komputer",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcEw4ZTZjMkRSdnhkV0RqODZmRFpQRjVOMnVhajBSUWMwQUFsa1o0UTdJYk92TkdoeUZZMUNYc2ljenhYcjVqTTNPU0c3c2NLMkNva1loal85RnZVODBvYVR1SjNfaVhHMVR4ejd3aVFKQTJ4cWdheFFqV0prX2w4Y0x5ZlVWemdaNXRqTE1kTWJOOUo2TTgwZHVrUEdfRTBTcnBsT0Zn?oc=5"
+    },
+    "beasiswa kuliah gratis politeknik astra 2027 dibuka gap year bisa daftar": {
+     "t": "Beasiswa Kuliah Gratis Politeknik Astra 2027 Dibuka, Gap Year Bisa Daftar! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ25NcTFrWmNrcnlQdFlzM0pYX3RjRTF2LUMxMmVId0xPQTRWc3gwRlNCcnd1QlJrUnE1cHVTX2VRaVFMa29qZGEtNzNBX01vTUZoZ1ljd3NlNldEdUJkM0h0dV9uUWZ3SGdpX01veDdkZjVlVk9GeE5DUHFKU09xSno5Vk12MEZFMmhtaUhwMVpPUlFqNC0tVHo0TUtNV29zZURkN3pyRllPOVFTd2pNelo5eWVZQXNK0gG-AUFVX3l"
+    },
+    "beasiswa manaaki new zealand 2026 incar profesional indonesia untuk perkuat ekonomi nasional": {
+     "t": "Beasiswa Manaaki New Zealand 2026 Incar Profesional Indonesia untuk Perkuat Ekonomi Nasional - Radar Surabaya Bisnis",
+     "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTlEySjVHazhTQWhuSjh6cm5CSUN0WlVYbkhESEJJSW9TMlRCcWJMWlVKM0lhZ3B2SzhjWUpvY2t5ZFlEY3lnY01sSTZacHRUSFFPQnFmZGlIY3NjUkJSU0ZtUlZKTE1kQ2ZWMmYxUTdYYjhlQlNYbXkwODFvcEVFTTdOWW9Ma0NuTXZaU3NXUFl3TkUxQkpOdVlQX3JLcXNQVzhKRzJVLVdtb28tOGhvbHVXYmJWUk16NFcyTm4ydjR"
+    },
+    "beasiswa masa depan jakarta baznas 2027 dibuka mahasiswa d3 s1 daftar": {
+     "t": "Beasiswa Masa Depan Jakarta BAZNAS 2027 Dibuka, Mahasiswa D3-S1 Daftar! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVlpfX3VHNDdmbElib2sxbFl6LXhkd2pVWUJWOWtKQWV1NWJiNERqeWlRZGJCZkpfS0hkZWRmS2xlTVdYZ25BaEUtYzlRbTczSThFTDl4NDAtMkdmdXA2dnotbjNvcGZLb2lzZ3U4ZkxrUUI4aWltRVhOX1kwQjZvMEQ0dFpEX25Vcy1yQ3RxSVg5X1l2SjlicXhTQ051ZDNWWTRLajVFdEFlTW1wVUNyYklHWDXSAboBQVVfeXFMUGg"
+    },
+    "beasiswa mdj 2027 baznas dki jakarta resmi dibuka simak syarat dan alur seleksinya": {
+     "t": "Beasiswa MDJ 2027 BAZNAS DKI Jakarta Resmi Dibuka, Simak Syarat dan Alur Seleksinya - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON2xkYWpPLWwwQkUxRkNCbE93S1JoZy1SeEwwdVpRal8td2N3SW5Kb3RmemV0NDMtdTFwVGtLU2puNWxpZGsxN0hPVEVVTThQZGhzbjduQjRmNWhoOGlaUFFfUmlIZC11OExmeWhkUHpaUzlKaF92Q0UtSDBPUHFraWF6NDN0TDNxNkltZmd6TWZJRzhiZ2tPNkhsdGk0SjVacnkxeTlYRkFEZw?oc=5"
+    },
+    "beasiswa pelatihan guru kemendikdasmen lpdp buka pendaftaran lagi cek jadwalnya": {
+     "t": "Beasiswa Pelatihan Guru Kemendikdasmen-LPDP Buka Pendaftaran Lagi, Cek Jadwalnya - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd0dpQzkycHlPQUMwUm00b2VhNnRmLU95QkV3ZmlNanpPcXM1dEE2VjRMWm9Vek94RlhPYkh4SmZQX3JjZGhhWGpkWGh1V21kb0RDQnppOTEtZ3RMaHhUYWlGSVIyZU4yTjl0N1h0R092QVI4RXlvWGRxNHBBVFhtY2RvUkw4V0hPaWlEV0ZJblRaNjNqa0NrSFF1SEJFajdnZXA4NFp6anRGSTdjVGVyMlpDbE5IUGFMQzRIcEhXTHb"
+    },
+    "beasiswa pendidikan 2026 kembali dibuka mahasiswa miliki banyak peluang kuliah gratis": {
+     "t": "Beasiswa Pendidikan 2026 Kembali Dibuka, Mahasiswa Miliki Banyak Peluang Kuliah Gratis - Profesi Online",
+     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVE5nSE5PWm9JZGJSelIzSnZIZmtCRVJDNUdEdVRqM0IxbS1PWUNZVmQ4b19kWUw2SDdDajdtS2Y5b2FPUVVRN2lYb1ItaDFqUWJ0UGNoYlFiTW93YWM2d05XTnZsZVBCdDVWR0VlZ1ZHLU9uYllRU0daQ19jaHhUbTdTREM2aVhxRzFCY0lqU25hMWhmVlUwdFNtN09hamFBcWU5THM4WWp2WDF4LUlr?oc=5"
+    },
+    "beasiswa sang surya 2027 lazismu umbandung dibuka sampai 26 desember": {
+     "t": "Beasiswa Sang Surya 2027 Lazismu UMBandung Dibuka sampai 26 Desember - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzJYZnZ4elZnbGFxRklWYUFsZW9ObTZDNXFBSkhHbUtSUkJNdURwMHdoMjF6cUdPZDMzWEFETFFDU2I2WUZzZHhXM3lmaVpERWUzY21CWTNVN3RDRHlmZHFob2cxOTZvUEdjZ2VSbElIMlA3WFdBbW9hR3JpMkpMM3kwRmVWYVFycXJOYUJfbWRPQ2E4RDVN?oc=5"
+    },
+    "beasiswa sdm sawit 2026 dibuka 3 juni 5 000 orang berpeluang kuliah gratis": {
+     "t": "Beasiswa SDM Sawit 2026 Dibuka 3 Juni, 5.000 Orang Berpeluang Kuliah Gratis - Sawit Indonesia",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbEVEdWhhZXJVTFAyR3QycnRUa1lYWENVT2dLTjY2cjFkRUltNVE5eFBtU2pxU1RGa3FmWk5TNS1sOFBhRC1aVTdfSmozVjI2b2EzRll5TnFXTEhyWnZzcDFmWEwtNUFTSDhWeE1zUTRfMzRmMDJkOENKb004ZVI2ai1HM01CQmVYUDJSazB4bTM4ZU1CTkJzT3FGZ2JDaUEyb3pV?oc=5"
+    },
+    "beasiswa tut wuri handayani 2026 link pendaftaran syarat hingga manfaat": {
+     "t": "Beasiswa Tut Wuri Handayani 2026: Link Pendaftaran, Syarat hingga Manfaat - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc1NsbUhTellZSkU0WDB2V0JveUZpV2RkYW85c3hoMFlXb0d1MG1FWS0zVkhaSk5jbFRoLTVhX2YyVGZyNzYzQU5wN3hWM00yLW5ZckxKQ0prNnprc3NNaS1YbXEwUVRNcXNJV2lGM0FZMk5KR1NtNWk2dTNmZnY3RWZzM19oTzBVMm5WMFQ1bmZGYmNGR1JYNkRSLTVlWERadlR5V2ZSYUZESFFPejFUeF93SW1MUXJ5UWdGcNIBwgF"
+    },
+    "beasiswa ukt perintis untuk mahasiswa dibuka bebas biaya 2 semester": {
+     "t": "Beasiswa UKT Perintis untuk Mahasiswa Dibuka, Bebas Biaya 2 Semester! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVTlndjFIWldnNndvZGZUeFowdVROMkVYMk10dlA1bEtCSnpwdEE4cGp3NUxZYmJXVVhJNTZTN294YjYtSHVRYkVmSUxkc2duTmxJZm10YnBEQzl1VkdYUzlJd29DSjRuVmpBNjJvX0t1T29WN2dYbDdPNXdwekIxYjFEcUVrVjJ2VVZHWWlOaDZoWWVNU2JXZkJxbjJ3aTEydWQyYnBIbHNvTDVmc2g2emJ30gG3AUFVX3lxTE1zQUZ"
+    },
+    "beasiswa unggulan 2026 dibuka cek syarat dan cara daftarnya": {
+     "t": "Beasiswa Unggulan 2026 Dibuka, Cek Syarat dan Cara Daftarnya - Aktualita.co",
+     "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwVFo5ZHVzMUdGVF9rcFdBRHNEVU9DMWYyRGd4Y0h4Qk12UWJQWnBiOWhIdEpqelFsVHRtZDJUeFk3bHFkQWlfQ09sUF94RXMzMDlaN3NwU2Y2V3l3UFRma2I2N0NvWDNNYk1VM3pfZlJYRlhWanZKbW9UUHdzUQ?oc=5"
+    },
+    "cari beasiswa bulan november inovasi muda 2026 bisa jadi pilihan mahasiswa": {
+     "t": "Cari Beasiswa Bulan November? Inovasi Muda 2026 Bisa Jadi Pilihan Mahasiswa! - Jabarprov",
+     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMnZoMjVuanZzNWsxUTJMZ2xRcjRYV2E1ZjlZdUVELVJPc3RUeHJ4dHk4S0RHS29JaEREbVlWYjVRTDFUdEJrbS1oRm1MZFVlakJfcGNBUlU0UklsazhySWhQTmo4ZkozaFI4RkY3MFh0NUhEaFRTdnpFVTVhOUwyV3plRzBQYmhPbng2NEdYVG5fTmtnbndKSTFZRXNHUVhVZGRERUl3VG10V1FzT2ZBTmZUWG1vU0FLQm5zakRn?oc"
+    },
+    "daftar beasiswa master double degree dibuka hingga akhir mei bisa kuliah di edinbrugh atau london": {
+     "t": "Daftar Beasiswa Master Double Degree Dibuka hingga Akhir Mei, Bisa Kuliah di Edinbrugh atau London - Kementerian Agama Republik Indonesia",
+     "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZmFWaXozZWlqNVNBdDFLbVIzWlBBdFNJb2YxUFpqdER3Y1RXYVJyNmRrYy1heGJzTkduYUt1YUZDTG1xdjVSRXNJXzVDTFZ4aENBT1FSZGtTMXJpTVd5ZXlEa1pwY0JyMk5UM0Q1eE43Q2RQNS1MSmVfR3BEbE9FSzJpeHdQZUdwdnlwY2xPOUhtX3VjcFVZS1VuZms1a2toM19WNXJkM043aFFzWEZaaktNM01qVElhMG43TzNXWVl"
+    },
+    "daftar penerima beasiswa grab scholar 2026 jenjang sd hingga s1 diumumkan simak cara cek namanya": {
+     "t": "Daftar Penerima Beasiswa Grab Scholar 2026 Jenjang SD hingga S1 Diumumkan, Simak Cara Cek Namanya - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcHltS1BKSkRhV0l4blJjMy1MSGNRSVZ0dmRfZHlkNXBOTDVSTTNWaDlKbjY1Sm93OGJyMTZkSUphemFJTzlmaWFuNW5jdEw1aE9ZYlhkMFJGRy1yYkxJbVVPdkVDT1AwSi1aOUNJLWx0aVNvQ3ozLVNaZ29RMWQ0a202S05lZjVIa2syZ2FVbUlXaF9VblVTbXpKZnV4c05KSDBQdnl4X2xXZHZSSjB1Vnl5VnJOLUpPRGgyUQ?oc=5"
+    },
+    "dana beasiswa sudah disalurkan pemko pekanbaru siapkan pendaftaran berikutnya": {
+     "t": "Dana Beasiswa Sudah Disalurkan, Pemko Pekanbaru Siapkan Pendaftaran Berikutnya - pekanbaru.go.id",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcW4wcU0zbk9TVXZoSDBQMGQtMGFjWGxNZ1FOdHBGZXpWT0FTX3pLd3VscjBUN0lZbFhGY1RGYnB6YnFYZzBEN21aY0hTbmE5WG4tbEFWMjJYVFd0T180ZmxCQXEwdUxYeEJkckhiT2FOZ3JLVFl4Y1BZeUxkTUNZV25jVDdSYUJBNmotLXNKSXp5eERVTTZSb3NzN0pQUXJueFBnemNDYU5jZ0IwSWF0R2UyNFM?oc=5"
+    },
+    "dibuka beasiswa gti 2026 gelombang dua rp20 juta per semester bagi semua jenjang pendidikan tanpa syarat ipk": {
+     "t": "Dibuka Beasiswa GTI 2026 Gelombang Dua Rp20 Juta per Semester bagi Semua Jenjang Pendidikan Tanpa Syarat IPK - katakabar.com",
+     "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaHQ2VGUzT3RZYkRPRS15Nkk5QlpsWHR2MFR2WC04SXU2MWJldnh4WlhzUWFPb09zT3NZd09wWS0yVEZ3R3BWV2ZaNHZWNkFHVF92dTFtQXMwWWtpNld4MC1femRseGNPMDVORTNhazlJWFlyWTRJOFdTdzZ2d3RBUVNnSThxM1p5ekpUQ28wYVZzcHhHNUVrS25PeEZZcGNxbDNHRDhUWFdDbWE3VkVhb3JsbUIxOXlXcVZ3dzhJSS1"
+    },
+    "dinas dikbud ksb perpanjang masa pendaftaran beasiswa perguruan tinggi": {
+     "t": "Dinas Dikbud KSB Perpanjang Masa Pendaftaran Beasiswa Perguruan Tinggi - SUARANTB.com",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSjhNWGNudElUcmU2WmNveW10Q1JHR0huRHh0dUx6TGNuem5UVGN2UWR5RVZ6MnlyQXF6Z0Zhd3VWVmdjMlMwMVFoTmFmeFE2TEJZVHFGLWVNYmNPU0M3MExjVDc2NlhYOXpzWGhnOXkwWld6U3o5NlliZmNXV3JQaFl0dlljOW5keVZIM3BsMG9talJvMDFXUkdiUXBjRjVQVlBrMHFB?oc=5"
+    },
+    "glow lovely buka beasiswa 2026 untuk mahasiswi pendaftaran berakhir 10 mei": {
+     "t": "Glow & Lovely Buka Beasiswa 2026 untuk Mahasiswi, Pendaftaran Berakhir 10 Mei - Profesi Online",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNkMxMW0wdVd2N0FBejNRSG0tc2Z6YXBTSWt4NGEtblRGcks2MmNVZDhneGhoTnl3ampuRFhGcDBta0gwdXR2MWlBMGlpS0RzLXkyMVRaN3FIaUFZV3RnUWRYNldYWThVakZOOFpnVndnb2pXa094cjQ2cXpTR0pXZHJMaGN1WFFVV09feUpJTDE5WlRxSkhiemx2UTRCV3NH?oc=5"
+    },
+    "gubernur banten 11 penerima beasiswa kuliah di swiss": {
+     "t": "Gubernur Banten: 11 penerima beasiswa kuliah di Swiss - ANTARA News Banten",
+     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcG1INXZEOTk1YXVTSlNNSGNNZVF5MzlHbmdlajBnemdxdFo4QTdDNDBVbmdDUWNNbFNGRW5va1hucGtlN1Z6N25PQjdoV2NUazIzSktxWW5PZmlGVmNSMHBySVMxbmxQZEliTjBiRDVKckNOa1JUT3ZQcHM2UGI1YWJzaTRSY3RNUFY5WGpEbWM4ZGt4ZGtDVWViNTnSAaIBQVVfeXFMTTB0ZkRWX1p1eTZBTWhGWWwwSHNtUXlRX0h"
+    },
+    "horeee beasiswa untuk mahasiswa asal dompu hadir lagi ini syaratnya": {
+     "t": "Horeee! Beasiswa untuk Mahasiswa Asal Dompu Hadir Lagi, Ini Syaratnya - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNXc5TTUwYkZ1aHFGb2xxNjM1NTdvSEQxUUFEMmVWTWh4eHRBdkp6YTQ1SEd3WkdpSXJkU2R2RTc3d09ncGgtbUNsVWI2M2xjTnBodGc1Z2IxbFFIcnMwZFNIZlJid2J1RzVPQVQxLVlxc21DUzFBb1Y3X2ItdDB2Z3VYbkgycnk0RWY1UVNBa0hlRDhoREZfLWUwRS1aUFlWTmNxQ2Y4ck9kY2J0R0F30gG0AUFVX3lxTE1mNlNFaGd"
+    },
+    "jangan lewatkan pendaftaran beasiswa kip tahun 2026": {
+     "t": "Jangan Lewatkan! Pendaftaran Beasiswa KIP Tahun 2026 - UIN Sulthan Thaha Saifuddin Jambi",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPekkySGFlRzFHbXlsemliRHZGNFhuU3BuNTZSSVdOMXE1NFdkSkJlZjNZd1pzQktjYnJ0bnlxYVJYeVFhTEdmRVBLcE9ReVhHT01XSE1MX0xjWDg4bnVZbzJBbVNwTjcweVJPR2s1b0dyMjdYajEtcVBCNGhGcUx1OQ?oc=5"
+    },
+    "kemenag perpanjang pendaftaran beasiswa zakat hingga 14 september 2026": {
+     "t": "Kemenag perpanjang pendaftaran Beasiswa Zakat hingga 14 September 2026 - ANTARA News",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY0pTWm9RakJuQ016Wkk2bHRwWXNtZnB1UHE1c3AwYW9lWkQ2WjVfVlFlYVJQZWNEVThHY1dwYkw2TkRFMW5MekNLa3hXWVZjUkl6ZFJ6bWNQVDRwd3c4WnNUTXE1Y0kyOVdUUTJtd0JYRlY0Wk1tZzRKRXMxTjJUNTZBaDNDaW12ZEVaSFl4aDdFams2OEE1eFQ2NTZhLVF0c3A5UHRCVWhuS1QwMkRzMVZ30gG0AUFVX3lxTE1kamp"
+    },
+    "kemendikdasmen luncurkan beasiswa talenta indonesia wujud apresiasi negara bagi siswa berprestasi": {
+     "t": "Kemendikdasmen Luncurkan Beasiswa Talenta Indonesia, Wujud Apresiasi Negara bagi Siswa Berprestasi - Kemendikdasmen",
+     "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOV1N4RlB4WjNqMnJnMjhFTG1QTDJmV2RNdnIyclZ5RVZJVS1PY1QzRWxkOGR3Z1l4c3NtNTdFTDdUdGhpaVVTZDlNOWNUM2hqZHhOUzc0TkFXd0d0eWdtQjRldm1jVGhVVGtCYkQ5UkZoMFIwUlV1UEFiSzg0NGlJU2tMTVBNZ3F1b21yR1pEZ0I1Y0FDZWR1UFlyQWJzR1NhU2plZmdQRDB3NzYzVDJBZ0czdEt5UXRhejc5UTRCU3Z"
+    },
+    "lpdp 2026 tahap ii resmi dibuka dengan 10 skema beasiswa": {
+     "t": "LPDP 2026 Tahap II Resmi Dibuka dengan 10 Skema Beasiswa - Pontianak Post",
+     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLXE5WGR6NHYwXzhXX2NWOHQyck5DLVJ6S3c0SlJqRnU3Q0ZmSGxMdkd4VGZ1LXNnM2pVR24ycXZvWjk5dTdXZTQ0VE9KUjNXVWdUQ2pwQ1dBczVzbXRkR25nU2xnOW0zYmJBOFZocmpUOXVWZ1pESDFSUHRaTGtXZmgyLTVyeUJiYUE0NXNJOWt0VnVEY1pfNGpNS1J4bWRteUlRZXlJZkdSRENiR2Nn0gG0AUFVX3lxTE82QjFvQ0F"
+    },
+    "lpdp 600 penerima beasiswa terduga langgar kontrak": {
+     "t": "LPDP: 600 Penerima Beasiswa Terduga Langgar Kontrak - Kompas.id",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMUJzeEdUdXN2aWxHZWRJNlhGcE9HeTRqVEhGSmdRMElFRlVYY1pIZDJKQU04UDQ4aGFhcEtSWXJJa1VaUTFVSVJBWjZUYmt1V05ncVdUcWdxMmhLTkgtNUJFUUE1OHdZekwzWlc3TFZvU1BzNU9zR1N6bDVWTVg2NlN0aG1nYkRwMlZPbXR5VHY5Vy1yTU1wRzliT0RrdmpIOTFnMURJeUpLZ1J0d0E?oc=5"
+    },
+    "lpdp buka 10 program beasiswa tahap ii 2026": {
+     "t": "LPDP buka 10 program beasiswa tahap II 2026 - Antara News jatim",
+     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnJTWWVjb0xzenVfOENJSzVWYlBSSVlDM3IyUkpTcWZTeXNBa1JkcE43Zl95eDduU3JaR29ENzdYNzRsc1FjSkRpX1Rad0pOS2RyRjdldGZCcXA3dXctYVBvV0s3U0VRd1JJemFSQjVjQTFMT3VQTi0tQjZXMHdaZFdrRGdqYlF1b1EyVU9DUHLSAZYBQVVfeXFMTjZOdUh1RG5JWlFXVkh6OVZXa2ZtZ3RGbE96TVBraHBONUZZS2l"
+    },
+    "lpdp buka 7 beasiswa co funding 2026 ini syarat dan jadwalnya": {
+     "t": "LPDP Buka 7 Beasiswa Co-Funding 2026, Ini Syarat dan Jadwalnya - Harian Jogja",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNzRRNHQ0Y0lkTmd3dy1FRWRueDczcUtQMDBWWFh4b1RwLWEwYW41RzF5Z2tPdVRocG05cXhiWlo1VVFqcEhfUG9NWUlqblFkdXd1VDZkMWxKMFIwRVZFbWhzV2JoRlpoTlpSLXdKcW5fUGd3cWFvQ1RMcWdYUHY4b3lFLXoycmxscU9ORVBUZ3ZDQ18xNjNlSHRTMGtkLUtiUzNPN3JwRnprUQ?oc=5"
+    },
+    "lpdp segera buka pendaftaran beasiswa fellowship dokter spesialis 2026": {
+     "t": "LPDP Segera Buka Pendaftaran Beasiswa Fellowship Dokter Spesialis 2026 - Validnews",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ1J5VE1JSUVrd2lveHEzbnBTUi1GelJoRjRDdW5wOV91cXhtcjhCRDJsSFg4TWwyMXJla0kzcTNmZzk4NUY0QjlvLUNCQ1BIZm5zdTJlSnJNblhBYUtpZmZoWlpUQ1JFc1J1M3kxRWV0RDRaWndYbDYtSXh4NUJCRHZiSEFQM3U5UHIxMmE0ZFZ0c29LVFhHRkF4SU1LdVdGYjl4M0pFSTVkaGc3VzFKWQ?oc=5"
+    },
+    "nu online institute buka beasiswa english camp bagi santri dan mahasantri ma had aly daftar di sini": {
+     "t": "NU Online Institute Buka Beasiswa English Camp bagi Santri dan Mahasantri Ma’had Aly, Daftar di Sini - NU Online",
+     "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMm1NMmdsaWpwSEpXWEpkdzFLbkpvV2k5aVl4WEtDbGZFWlg1QXRHY1NFZVQxU2ZLajlzbUxYaVpfY2ozR3pLSmZDbE9jZFpUQVA1SzI1YTE3elpuZjBuTHM5dTBKS0ZlOUtvUDhQQ0R4VEJLRU8yN09ZamRFSzc5bGMtczl2LU1BUUw3QUlBVWF1WE5IZzZYN1FNUWNQNC1fY0dGTXhQRWdYaWpsQzNreXBTVzJUSEMxVGk3WVJEbGt"
+    },
+    "nu online institute buka beasiswa santri ke malaysia ini syarat dan jadwal pendaftarannya": {
+     "t": "NU Online Institute Buka Beasiswa Santri ke Malaysia, Ini Syarat dan Jadwal Pendaftarannya - NU Online Jateng",
+     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcHRlZEtSbnhtZzM3VmVIRU0wLWhzYUJDSzdxT1pFOGdsNExWR05uWmRjVlVKaVZPRGFaaldmdW5zUVNLMV9kQWFUcUk4V21ERGN6OVFZd3laY0dWc1VCdVJVcFY4Rk9LYnJLd2hRMkFSQVRTU3VoUUJZeWZleXRvTkdHYUNDVENGam9SZHhEYVc1Q0YzQzJpT0syWnhQUVNSUnQ3Mnk4b08xNG02TmVXang0czdjUmpScGNydVc2ckZ"
+    },
+    "nu online institute buka seleksi beasiswa kuliah di malaysia bagi santri ini syarat dan jadwalnya": {
+     "t": "NU Online Institute Buka Seleksi Beasiswa Kuliah di Malaysia bagi Santri, Ini Syarat dan Jadwalnya - NU Online",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR2pPbTVVenlrbG1WcGVyOHFNU2s3NXBjU3UxX2dUbkRxNWxsWEZMV2hZVVotM1R3OFdWb3FSU0N6TlBlLW1oaVlxT2Nkb1MzZzZYYUJxRV8wTzgweXpXVmNvRzZmbkRyWTNUR29nWW5ONnRJdm0xb2IwakZobC15TU9Ta0E4R1ZkRi03M0lqYm9SWDhQMEE3YlBrT2h5VzZENnZwZ0UwdktGR0stZmVnTloyMDIwZU9zRHZrX1RoM1d"
+    },
+    "pemerintah resmi membuka pendaftaran beasiswa kip kuliah snbt 2026": {
+     "t": "Pemerintah resmi membuka pendaftaran beasiswa KIP Kuliah SNBT 2026 - Antara News jatim",
+     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV21KeFpjYjBhY1FTZXBJNTB1c0xacjFxdHRJZ3FTNEpYNmdPanlCRGd0MHBLT3F0SXFhSlNUdzFKNjV6WkFaOXZySHo1VmhScTkwZ0p2Rmp4LW1TTmhIYnFpNWNES0FOd3BJQXN0OVZrYzVWUFNyQTNNMkJzQUhJTnlSMFhFSTRxa2Q1V25jcUVVNWRUWm9XZlBxUmd3Y1hOdjU4WE1fVEVvLURQX3FB0gG0AUFVX3lxTFA4QlVaN2J"
+    },
+    "pemkot surabaya buka pendaftaran beasiswa tangguh": {
+     "t": "Pemkot Surabaya buka pendaftaran beasiswa tangguh - Antara News jatim",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeloteDdVMXRjU1Y1ODB6d0dDbkJSYWdVQzNYYnFvMWdIOGJjaDRuaVQxamc1R0V3Y2VYN05heVgtWTc3VU42WVVaVlJvSXN5ckZvZUJoM2ZUWWZ2ZGxNa0hVcHZBOXBja0dPZi1uS005T3FGeXMwQzFkM3ViMzZYeTlqXzhUSEFEcy1ZdjVhNklybnZ3T0JhTdIBngFBVV95cUxNaEpqVy1IWFdBMXlLLW5Lay05enRLT2U0U3hkN3V"
+    },
+    "pemprov jateng kembali buka kesempatan beasiswa kali untuk guru madrasah diniyah": {
+     "t": "Pemprov Jateng Kembali Buka Kesempatan Beasiswa, Kali untuk Guru Madrasah Diniyah - PPID Jateng",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLWRuRHpfRFJucGNhVUV6ak1lUFFfcGcyNk5pVnV4NGZHenRSeHJfWXdWYUMtRnJsUUxOazNvZXR4TEhXV19GcUFFbzZDdy0tRUVpbm1EUURnZEVsUTdmY21HYUlsM2RCSDJLS2g1bjB0VnpiVXBZX3RZNkdaWlVrZ3BRcHc2OTV4Zk5QUmlfOE9Lc2lCYzFXelRVeDV1eWR6RllYbVIxQUZiV3VxYUg1VA?oc=5"
+    },
+    "pendaftaran beasiswa bojonegoro 2026 gelombang pertama dibuka hingga 10 april": {
+     "t": "Pendaftaran Beasiswa Bojonegoro 2026 Gelombang Pertama Dibuka Hingga 10 April - BeritaBojonegoro.com",
+     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcC1oSEVzNEo0bUhpdEFiSGdiMFlBWnoyWGhvcERXZUMteUk0QlNUdTlIUV9CcHFxTi1YMW9Ra1hSV1RDWkYxSC1CNXhmdHRKdnh3V2V5LTJJYm1HaHZsVnluZ2thcWZ6d3FsX0RBcEVnWGowREFEUE9Nc0Z3TVp1bXc4amJyakdRNXZZZ0VRYnItTDdNdFgwNVgzVmcycG5XdGtlMGNCd05La2o3bzk0dTlqZzVhSm9tWm9RRDhSRQ?"
+    },
+    "pendaftaran beasiswa cendekia baznas 2026": {
+     "t": "PENDAFTARAN BEASISWA CENDEKIA BAZNAS 2026 - UIN Sulthan Thaha Saifuddin Jambi",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1MFFZN25UM01GOUtOaHVmTlRsWHRNeVVraTBDWkR5djRXUWRWTDVrNDQxaU1Bd0l6Sm16ckVMYUVZNm5RblNTenBwTkZabGVWY2dwc0ZjamlQd0F4bGQyLWFockNNanZSdmpVd3VQc01jbjg?oc=5"
+    },
+    "pendaftaran beasiswa kepri 2026 melebihi kuota seleksi berbasis ipk diberlakukan": {
+     "t": "Pendaftaran Beasiswa Kepri 2026 Melebihi Kuota, Seleksi Berbasis IPK Diberlakukan - Jawa Pos",
+     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY0FxS3ZUNnpPU0JQaEx3UUxoRTE3VUJlSHBQUGJNWTdqUGJYNGlXbzFRc05rak9QRXhGWUhEZkN6MERoU3FQdUlMaFFfaG93Q1p0RHVZMHRXSXlZWGgyYXdJblFEanVPYWdwV3dxV01zdnpiYmlLYkJrOTZvY2hwYjBYelZKWFl0MmtOdWFrdlRrMUdmSFpuN2tDT3hNbWN2T1BlbGhzcC0zdW9HSG13S1lmSGM4dzJZZUlTalh1a0F"
+    },
+    "pendaftaran beasiswa pln batam diperpanjang hingga 4 desember pelajar dan mahasiswa masih bisa daftar": {
+     "t": "Pendaftaran Beasiswa PLN Batam Diperpanjang hingga 4 Desember, Pelajar dan Mahasiswa Masih Bisa Daftar - inikepri.com",
+     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNLXF6SkZlclFNMFduUUhLemcycnAzRWVCX1dMSnhITktMU0k2TzN1cTNjNGdNMzdGQlZmM3MwVFU0eE1WVkNGeDJoM0FjWEhMamlJSXVoNmRjNnFkT19MY1ZubE0tZExfYXJMZ1BfNWtTTGFJUl9fSFplRUJpSzIxdnRmT0lHU3hnNThLT29lTUVtM2VCSU41U0RBcTZ4eW1LeXdGdjduNmhhV2RRU1haUkRhTzJ5cVU0aU9aV3Q3N1p"
+    },
+    "pendaftaran beasiswa pmdsu 2026 sudah dibuka cek syarat hingga link daftarnya": {
+     "t": "Pendaftaran Beasiswa PMDSU 2026 Sudah Dibuka! Cek Syarat hingga Link Daftarnya - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSFRmdHRYZmdyMlhJRnlPYkJzMWNMcTcxRUt3aUZlUnh5SV94dWw1MXFabUdTUlJSY1o2WHg4WkdBdTMyZzczeXRta3ltWjc5YlZOWFVIRHlOX2ZhS2xNMGdPd2dtUXlzRnp5V2JIZ0tSX0hTVDRxTnZ2bzY1TTFZcktMblhSMG9nbE1DcEdEU2JHQnlMdmF1YW1qOE43V0hrWEQxQlQyODg1VW9kc0VFcm5XNGNMa2haSnZUOGI4d9I"
+    },
+    "pendaftaran beasiswa stimulan paser dimulai 8 juni hingga 31 agustus 2026": {
+     "t": "Pendaftaran Beasiswa Stimulan Paser Dimulai 8 Juni Hingga 31 Agustus 2026 - PusaranMedia.com",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbEhRdV9sdmpsX2Z0WjdadXlFRktWUWZqdVRrWGRrSmp0QjFNbVBfMlBfQ3J6N1lzbnRUZm9fdm8wZ05mN1ZLMUVNVVpzRHVUQXBSNHFKQ1I5T1gxTUxySDc1U3g3ZU9QSUhjWHFjdXVJY2xULWZtX3YyQ19QY2l2Zlh0M3ZqdTd4bldqczd6Z05qT25NRnZaVEpBUWd3d0pEb0dNTTlDajQyNm5BVWc?oc=5"
+    },
+    "pendaftaran beasiswa tahun 2027 bakal dibuka pemko pekanbaru siapkan rp10 miliar": {
+     "t": "Pendaftaran Beasiswa Tahun 2027 Bakal Dibuka, Pemko Pekanbaru Siapkan Rp10 Miliar - pekanbaru.go.id",
+     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT19NMm1ZdHBQOXpYZTExb0lLOXdleGJNX0hTWGNKTGpjR1p6enRsVE1BZzVnMWtOalF5anQta0U3VXBtSjdlYUdveDN2OVRNTXVGMm1jSGhiLVgwMjdCa2IwXzctSXV6QUMxaGZ6TXhvMUMyMmt3bFFrNnBlUkJ3LTZLSWUwY3VPSUNjSlpDVlBOeC03NFhsOWVhQ3kwSnZTcmJ2T0t1dHFFNG1scHIxRElJX29xTFVDeHZIYUNIdjB"
+    },
+    "pendaftaran beasiswa ukt perintis 2026 dibuka sampai 22 november": {
+     "t": "Pendaftaran Beasiswa UKT Perintis 2026 Dibuka sampai 22 November - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR3RZUGJmR0xWRzB3R0RENENsRmt2a3pnMVV5MFdGVHhCbDBnUzBqeDZqdlZTY0tCNWw4cEgxdzhLNzltVUkwRGRqQ3B3QXVORGR5Y2MxSl9uRkRLajQ3VGR4SEpyZWVoQzZtLWdEZXM5MEFRQnF6dTJQX05BSXZVZlVzM09aTGt5MzRuZC1seTVNVjJpbVkyRQ?oc=5"
+    },
+    "pendaftaran beasiswa zakat 2026 diperpanjang cek jadwal terbarunya": {
+     "t": "Pendaftaran Beasiswa Zakat 2026 Diperpanjang, Cek Jadwal Terbarunya - Mozaik Islam",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQVV1WUQ3UVRCMXRNUkVoYWxyU21fTEZEU1dPeTZkLTc5V1RTYy0zWGVleVA1bGRkRnpDbm9HaHFCc0lDeEViYXlwSy1vcEFORTZXMElkZTlnX1p0R19ZYW9KRkI3TU9oOEYwODFqb1QwRDlWOXFYZUNIQnpCOUxOUXBHa3RfaTZzNTV3RVpEcmFLeGd6OXQzOHR1emxGUQ?oc=5"
+    },
+    "pendaftaran beasiswa zakat indonesia diperpanjang hingga 14 september 2026": {
+     "t": "Pendaftaran Beasiswa Zakat Indonesia Diperpanjang hingga 14 September 2026 - Lensa Medan",
+     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1VPbGRqblJhNUQ0c1g1eTZiQy1sWnJOa2JRZF9KTlo4N0NINUR6Nmp6anRwYVd0aXFwM25hb2NjTV9CclFfdnlPVXNwQmMxRUxMUTI3eDlnMld1bHk5XzlBZ21JYjE5TjczbmowVmNPcG40TzNBN3NNQXAtTFAzbUxHdXg?oc=5"
+    },
+    "pendaftaran mdj scholarship tutup 6 desember mahasiswa d3 s1 bisa ikutan": {
+     "t": "Pendaftaran MDJ Scholarship Tutup 6 Desember, Mahasiswa D3-S1 Bisa Ikutan - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMThWeDE5R2Fxa0JqNk1VZFcwZGpScDRNNndxcG5IWXN6S3dtazk4dElCeHZDdjZ0TEJpcGt0cGJxbjNPYTZHSDhIeHRETmxKLWJCNXRYdVpHb21vNFJyZ3VrOG15U0w3ZTBsNGFXQXlhME92V2lOakV6TGM3UzVMYTExSlBIa1Z0bWRQZkRFcl9kUE84ZFlEeWRySWRndEFGQ2lQWlNkampGNDhwX0Y0eXMzcHpIOHBU0gG-AUFVX3l"
+    },
+    "penerimaan beasiswa bank indonesia 2026": {
+     "t": "PENERIMAAN BEASISWA BANK INDONESIA 2026 - UIN Sulthan Thaha Saifuddin Jambi",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0ZnQwc3MwQ2ZrM1N0U1VkV2tyTUlHdlhNX21KQnJ4eTZoYk1LdS1abENsVjhuZE9DelRHdUhrMmd1Um5VczEzdjJJNWczTVJmUkZNZ1FZcEVmVGtmSkJ4VzNWdG5IV28wZGlBbi10SHo?oc=5"
+    },
+    "penetapan penerima beasiswa cahaya pintar ybm pln 2026": {
+     "t": "Penetapan Penerima Beasiswa Cahaya Pintar YBM PLN 2026 - UIN Sulthan Thaha Saifuddin Jambi",
+     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNUV1aUV2dWJiVVMzU3FHNmhpR25DNk05bHhPcFU1S1FNSTFHcGFTRWZaaTJGME9sYzlKemVBblJpMDdSRG4xczVvMmFjd0p0ajNRTGViTFIySzVhVGhIdk9yZl9vdlBxZXNoNXpwek50b0dDRk9uWWZNdWNGanAwWjYwQkY?oc=5"
+    },
+    "pengumuman beasiswa cinta bergema 2026 pemkab jember dirilis 2 desember": {
+     "t": "Pengumuman Beasiswa Cinta Bergema 2026 Pemkab Jember Dirilis 2 Desember - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSUFQMGMtUlR4YWxjMk1xRzFTdkJmX3MtTlhTblZlbWhGQWM4SFpWeGhpTEhkUzJSSnRRSHBtbl9nLXJJNWF1UkpQMXRLVTFkZm1BbUVjSDVIcFZobUhXc1oySUt3RmhVazVHT1JHWTFHMnVEU0ctNmRqSzRIaDJMVWM1Z2lPMUc1eDY4WVlFUllleWpGRzFSZkE3MA?oc=5"
+    },
+    "pln batam perpanjang masa pendaftaran beasiswa sahabat terang batch 2 hingga 4 desember 2026": {
+     "t": "PLN Batam Perpanjang Masa Pendaftaran Beasiswa Sahabat Terang Batch 2 Hingga 4 Desember 2026 - Detik Global News",
+     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ29jVUllWklSRU94NkhMbmw0T3JjLWpzYUpoeDlDRnJoSmV0MHhTZ0Rsdjl0bng5c1RfYnVRcVVDRzZLa2djeFJiMFl2bFZRdmpJb2ttYlhqRVN4WXN3Ykc2em1zU0ozWHNhcHkyYzI0VXYxTHRLRWRwVmtGMmxxcGYtblhxR1NfZEs4d1U1YlNrZF9aZU0yYXpDQTFXRU1FX1B2cGVkU2xaR3Rra0FpTzEweVpoVzhiM1FVMGJ3?oc"
+    },
+    "pt stm buka 51 kuota beasiswa kuliah 2026 untuk mahasiswa dompu catat batas pendaftarannya": {
+     "t": "PT STM Buka 51 Kuota Beasiswa Kuliah 2026 untuk Mahasiswa Dompu, Catat Batas Pendaftarannya - Berita11.com",
+     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeTVxZHR1akxqb1FkMDNmeDVMeWUwUERfOHF1d2xUVHNpOUxDcExKNXN0Z3ZxVS05OVRjVXJUQ05XVmRNcl9LX3ZuejVDckU4alNjc01Dby05bGR0WURWTjdsdDRQU21oRGVZTjVHaTRCZHZ0bS0zaU5jNkU0N2NOVm1EZDJQX3RxSjZR?oc=5"
+    },
+    "ratusan mahasiswa lolos verifikasi beasiswa muna barat 2026 ini daftar namanya": {
+     "t": "Ratusan Mahasiswa Lolos Verifikasi Beasiswa Muna Barat 2026, Ini Daftar Namanya - Sultranesia",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNFp6Q3I4ellMMzcxaHA5aTU2Z3FHWUppZmcwTXdlUEpEQmxGZ2FEOUgxWDlESF9Xb2tzOHZDYk00R2l6X3JWTkFwYllVa19nRVJ2ZG5kblJhSDhaX3RqbEhlSDRuTXNtcm1Kb0M5UGlXWXRrdlVrS1IwSldzT19vMXg1TmpRRTJ6OWhHN0tyOGVfaUZ3Und5M0xhdXlady1VXzBFbHNn?oc=5"
+    },
+    "santri yuk daftar beasiswa program sarjana lanjut magister bib kemenag": {
+     "t": "Santri! Yuk, Daftar Beasiswa Program Sarjana Lanjut Magister BIB Kemenag - NU Online Jawa Timur",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS2VTODdROFhlYUR1N0NEZzdHOVQ2cElWTGtiQjNSR25MU0c3WFhnTWZGQV83MzJBQmFDMmdfNW5jLW5aNWhGOWRfcEYzM2h5TUs1TFowWnpITE5fVHpCTXg3Sl81b29hWEYyMU8wNkNJT0JEOGVqV2liODNxVmdZdHFBb2NDai1lblZ3WElkek9aQmo1OF9hUEU2Wmlremd1bE03RTFCdDFZYXdM0gGyAUFVX3lxTFBQeFd4Zkx6RUM"
+    },
+    "sedikitnya 80 persen beasiswa lpdp difokuskan bidang stem": {
+     "t": "Sedikitnya 80 Persen Beasiswa LPDP Difokuskan Bidang STEM - Kompas.id",
+     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQkU5akNfeVhDRkU4Y1ZWeUdaVXlVLUx2MWRCUG1rbWx0RjRteFRWMUhtSEFwTU4wZTkzZ2YwZ0x1NmhHOTdHbmUtcWtSb3VoTDgtWXdzMmltZHVaaWItQXNyQzRRS3E1MU5VWHBhcGhJT2hwNTJ0eXFIN1VLdktPb1ptS0FJb0hSZks2ZXV4Yno?oc=5"
+    },
+    "sevima buka beasiswa semesta untuk kuliah gratis dan bekerja": {
+     "t": "SEVIMA buka Beasiswa SEMESTA untuk kuliah gratis dan bekerja - Antara News jatim",
+     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdnNBdXdPSXBhN3ZnU3FUYmVVbnhqNWlGVVJlRFNQcUZqdkpWNjBYc3k2OTRkcG10dlNKS0pJSFdFSVlhcnEwWDM5VzhnSjE0VUVTMm9vdDNoU2JOZEZHRTZiNzdFenJ1U0lWZm9xM2paZlYyZEU5U2cwcWhrWU80S0gzdmVLOUlxY2lKNVY5NEtyTmY5bzVVV1dmM1QtSzh6ZTJnZml5SdIBrAFBVV95cUxPSDZQWC1yRGc4Z1lHalJ"
+    },
+    "sinar mas agribusiness and food buka program beasiswa smart 2026 plus kesempatan kerja": {
+     "t": "Sinar Mas Agribusiness and Food Buka Program Beasiswa SMART 2026, Plus Kesempatan Kerja - Sawit Indonesia",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaFlYbWdHUTVtTy1FWERCQWZQWWcxTFdPWHpBUm40QlcyRUZqVExnR25JYUotOWtfY3NtOENiR1ZwNVRqdFdpSnk4Q2NHME1MVVJSQ29sU3dtOWdvTHlReXE0b0FTNWhZMXBIM051SkNCTnNtc0dyX2RGelRUanBiMTFteEljdGJTekNkaDRsV0tKRnUyZDZ4RngwWl9rcXVuVTBBQ3ZTOHRlZGRmMHhKVllwSQ?oc=5"
+    },
+    "syarat beasiswa unggulan 2026 cek dokumen dan komponen beasiswanya": {
+     "t": "Syarat Beasiswa Unggulan 2026, Cek Dokumen dan Komponen Beasiswanya - stie stekom",
+     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSDhGZDlHQnBBT3J6WXVBWk9EN0RrR2ljdE0zWFBQVE1fWG42Nmxwdm00enZsbldCdm9DRTM1djAyODlZNmlXZ2dpMU9XVTN0LTFhX01ubDFvdHpWRWdpYVZaVEZia2Fhb3d1Q252QnR5cTdCV1o5WkdDNnBTdTFwdjY4MXlBN2JTRXFzRVpDaXdVTjA4cnIyQjdKMDZLZjhaWlA1cDdPZXdnYjVyWnZYSGVyUC11YTlUcU1yX2E5cGh"
+    },
+    "syarat dan alur pendaftaran beasiswa pmdsu angkatan x tahun 2026": {
+     "t": "Syarat dan Alur Pendaftaran Beasiswa PMDSU Angkatan X Tahun 2026 - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWFFHOFJMNkI0UEZNdG9fMDJLN0JoakFVSlo3QVFLdHJ1OVpZUWR1U2hkQzNUb0VxUWRqekE2NlhYOEFFN0xpWjVjWkxOcmVaTnFWWVpWeTNkejFrcWNEWmNNcENOTjcyd1c4S1I4ZS14dHpzS2dqVENOcGwxZGhEM2JSa0JUQm1iSGVSRm9PUDEwLVhGbGh0QnFVRVZyVzZtU1hWdjVGeDhnazc2TEHSAbMBQVVfeXFMTkp4bzdrLTR"
+    },
+    "ukir masa depan tanoto foundation ajak daftar beasiswa teladan antara news kalimantan timur": {
+     "t": "Ukir masa depan, Tanoto Foundation ajak Daftar Beasiswa TELADAN - ANTARA News Kalimantan Timur - Berita Terkini Kalimantan Timur",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSVhTN29HczRNY1hSOXNoSkZ1SDQ4RnpMV1h0cUlnT3FJd1RCelhJVlRsSGstYzAxMjQxYlhzX2RSQzNXakh1bjZBa0gyV18tWnRFSDduYUxPaU5aWEEwRHo0Z1J2ZUFNbDBheUxxREpkM1hMS05sWjNKaDlOcUVYSjdHVjdKdzJpTDNYNlBpdFZiRHByYVlJNG1ua1dBUGhLNjVtejRNZk83QdIBrwFBVV95cUxQX3ZIVVRtTGl3S3N"
+    },
+    "umsura tambah beasiswa peduli bencana untuk tahun ajaran 2027 2028": {
+     "t": "Umsura tambah Beasiswa Peduli Bencana untuk tahun ajaran 2027/2028 - Antara News jatim",
+     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSldwMXRHak95WTB1d0d2Zmt3eVJFZkVmWUtQWWRpT0wtSWdBX3hSYkcxekJ5Z2tiQ3p5eXdiYVFwMjJUXzZHTEVlc25GMmlCOFhaZVFtNUI0dEhHQmFYOXBJRXdoLS1yd3kteVN5SmUyYmkxcXh5UEdLcXlkdldCaWJhb2JQd0YtZmJVb3k2WWdqQS1DdFJfQkN1N3lCQ1l3ZGRzYi1KNUNGVmlSMVNv0gG0AUFVX3lxTE8yYndGQUZ"
+    },
+    "yuk ikutan program beasiswa zakat indonesia 2026 ini cara daftarnya": {
+     "t": "Yuk Ikutan Program Beasiswa Zakat Indonesia 2026, Ini Cara Daftarnya - UIN Sunan Gunung Djati Bandung",
+     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcnBGOGtBT3dXX0ZVck14OWxzdUQxa21QRTFfZkdFdGVFR3ZfaHV1b2o2eEI3aWFPNFdmWFFvYkpVNmREcUNnOXlvUmFWSFp1MzdtSXNDTUl1NDM1N1lOQ2lpNkVlb2R2a3BhcFdBdFVieHIwRnUzQmtFMnFGNG44dGpWMk9kNkpZNWxFN1VBbW9TRmM?oc=5"
+    }
+   },
+   "status": 200
+  },
+  "news-s1": {
+   "count": 67,
+   "hash": "9bbc2508c96411350e99dc132ab1308b3bd93c01ecd13c383aaae4700b067108",
+   "items": {
+    "10 bidang prioritas beasiswa garuda 2027 siswa kelas 12 bisa kuliah s1 di 424 kampus luar negeri": {
+     "t": "10 Bidang Prioritas Beasiswa Garuda 2027, Siswa Kelas 12 Bisa Kuliah S1 di 424 Kampus Luar Negeri - Pojoksatu",
+     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOENOMk1aa1FvWHZoWWd1RlhTbFRlRlZGOHlfbWlWb1RpTWhxZU1LbElkT29qV1ZfN1U2cDBxME1SS1QyMjdmclE2Um5EVlFCVVg5cWkyTU1QMEJGQUw2YzFlZzZITS1acGd0Q1NONlpqajJZRVBPcUxnTExTUUlQZ3NXZnJlVGcxeVBjdW9iQjVNUUFkVkY5eFRZN1I1WDhIWjJNZlA4M2U5QVFlQVQ3cXdvMzh5SzlSOXdkcDRQaDd"
+    },
+    "5 beasiswa luar negeri yang dibuka awal 2026 jangan ketinggalan": {
+     "t": "5 Beasiswa Luar Negeri yang Dibuka Awal 2026, Jangan Ketinggalan! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQjJoa0k1WHpmbnZJMWtDODFUWDA2RFR2TG9zTk9Pb3dJZUgyVmtXVTl6UWN4V3dCS3RlT3QwWjRja2k4MDFaTzJBNTlsd0JWZ0xKSWdhTjVmQjVzZm5aVWwycHFqWmxQM1UtWTJoQWJsRmVIeXhzajVWcUdhZ29YUUI4bFB6MWw1dFdYTzY1R2ZiTjlxWlc0ZUtwM0ZGVUVkam5CS3JFVFBkOXha0gGyAUFVX3lxTFAyejEtSVIzWG0"
+    },
+    "8 beasiswa s1 luar negeri untuk kelas 12 simak syarat dan benefitnya": {
+     "t": "8 Beasiswa S1 Luar Negeri untuk Kelas 12, Simak Syarat dan Benefitnya! - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMGp0RVZCcWREQjh2bG1WVVpjcTUxbS1iMk16QmJaVlVvQ1VtMG1naVBpTGhVVDZJaDJpMy1lMlRuYW8yeDRJUHVlX1J1TEhuXzNZWEotRFdQeGNKczRneld1X1gyQ3E2YUhleldCUlB6MFkxcklPVjR5djFGOE1CWm9jRnZRM3Flb1hHNVRISFJNdGxlaFZZNW1qekg5T2R6a2JLdFlDQzVEUDZhZFJyVFVEeW9VYkl6WW13d0FGdlV"
+    },
+    "ada beasiswa kuliah s1 di tunisia nih yuk buruan daftar": {
+     "t": "Ada Beasiswa Kuliah S1 di Tunisia Nih, Yuk Buruan Daftar! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSlhBTVFJNkNMdmozaWVDVUFPOU1VQVY4TlJ0eUxTS2dCaUxReEdFX091ZWo2RmRBQ3RzNjY2VnZncXBjWWw4V3JBZkFpU2VVMi04RTVPQkdGRjFLVG1LTkJWME5jODBHMGxSZ0ZqVXFMMnRKQnhkbVpMWmFpcE9xdVo4V0tkZU9aQVRsWnk2VGxCNExqVFdEcm1aZnpmcUVVYnfSAacBQVVfeXFMUE5CWXBtSlVUZ05BV2hwSlU2eTV"
+    },
+    "aplikasi beasiswa garuda 2027 hadir dengan fitur baru bisa bandingkan 3 kampus luar negeri sekaligus": {
+     "t": "Aplikasi Beasiswa Garuda 2027 Hadir dengan Fitur Baru, Bisa Bandingkan 3 Kampus Luar Negeri Sekaligus - Pojoksatu",
+     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWXR6Vm9UeTdBeUI3WmJiQWcyYW04bHJ2X3dIUlJQbVRicDBZX20zcVE3QnhpY2g3ajhnNGgxck42NjVNWW1mS2I5VHdWZUp5LXBnaXFkMjE2aWhEQVNYZ2ZJWFF6ZmV2T0tMVGZFRVJRSXhrZkx2dlZzYmg5RjlvSWdlWHo4UEJTVW5qOFQ3aldXTE9fWGpMU2FPMmhCQkpwYnRhd1UyTEppc0I3blBJTzRwdTNvVmdDdFVsM3RPeTd"
+    },
+    "baznas buka beasiswa s1 kuliah di malaysia gratis biaya pendidikan asrama": {
+     "t": "Baznas Buka Beasiswa S1 Kuliah di Malaysia, Gratis Biaya Pendidikan-Asrama - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcVNNR3dnaUx5S3V0ZFRjOEtlUXdON0FOY3liWTlKYTNFVWJCVzlNWjMweWRFQmNuSGVXMlQ3SVhralROazRUNEpVYk5SekNKSDFNbldST1RBYmV0WVZqWEV5cC1wTGVHalVtUkVpV3VFVG9UZ1R0QlF3LWZ4Y2RJUkdyUWoxQXJHeUtVelMwaVBJSElfdjNmNDlraDA1RjZmUG13aWZFSUpCck1RVkQtSnp3MHA0RUhNeFHSAb8BQVV"
+    },
+    "beasiswa 1000 anak negeri 2026 2027 dibuka ada jalur santri tahfidz ketua osis hingga atlet": {
+     "t": "Beasiswa 1000 Anak Negeri 2026/2027 Dibuka, Ada Jalur Santri, Tahfidz, Ketua OSIS hingga Atlet - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQm5jVHRYdk9VOGtKSXlFNTU4RjBGTnNjVWc2RUhIbmRaMkZ5WDBKLXVYN1ZBSnpYYWRnZ1NIdlF2b0Rzdjdra3JPN2FrUTQ4clRXS2djSjRrM2E1NURYaEZoM19Ybjl1bUE0TUhIeFJBSE54Vk82aW5HODdZaEVHSHlhUHB3YUJtTnlPeWU4WVAxVkItTS15eXlxTTM5ZkhPNVA5Sm1EbmN4Mmhzd21mSG9GeXh5Zw?oc=5"
+    },
+    "beasiswa bakti bca 2027 dibuka ini syarat dan cara daftarnya": {
+     "t": "Beasiswa Bakti BCA 2027 Dibuka, Ini Syarat dan Cara Daftarnya - SINDOnews Ekbis",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOODNva3dMMVhBT1cyN1ZIU3BuUXJwQ3FBS1djV0gzWl9Hd2pZTFFWX2hSNEl0OTFiN3ZTZi1tYVlwbzBMeVhQNEM5NU9xZGxQVGlUQWdQdU9pRmo2Z3lIWnNTN2FhdjlEQnlveXpwcWhQakZEbHkzVTBzVlNvSlVuQkFRVzhkVDJqdFdabUtxMWxYY3dEc3dFMXBOOGltRXEtVjFtWk1nQ3BNZFRFNS1rb1p1VFJuZ9IBuwFBVV95cUx"
+    },
+    "beasiswa bakti bca 2027 dibuka simak jadwal pendaftaran kategori dan syarat lengkapnya": {
+     "t": "Beasiswa Bakti BCA 2027 Dibuka, Simak Jadwal Pendaftaran, Kategori, dan Syarat Lengkapnya - Kompas.tv",
+     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcXJndzVmVzRIWG1hWVAySHBjSjFSamhrMldwWG9zM0d5bVZQaEFXWk5CN0Y1VGoxWDVGMS1LbUVOWG45MEYyTXgtM1VOcHh3QVdWb0p0bUNUcWxhY1pHa2dWZFptUGlucDhPNk1NRG1zVHhQaWc3Qk8yS1FlY0xUM25LdTNSYUFzREJQNm9TbXQwbmZES2wzaktCRGZxX0xDeUN5d1lJN19JazU4THZrMzEzNzZpMjc2QW5fanl0a2J"
+    },
+    "beasiswa bakti bca 2027 resmi dibuka komitmen cetak talenta muda untuk sdm indonesia yang unggul": {
+     "t": "Beasiswa Bakti BCA 2027 Resmi Dibuka, Komitmen Cetak Talenta Muda untuk SDM Indonesia yang Unggul - BCA.co.id",
+     "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMWhDQk9aa3FEa1UxSFBZYmdkVnNWNVlqY3ZXOXpvOFpsblRGUjczelhlQlI2NjRJcXhtczhOaUZhOUl2WWUxbXdDcXZzcDJUNDg5Y0xDWDBvR3RSLUhoN19aajBCWE9GRzlEc1BKVWVBN09Gd0k5ZVBfSVNndjV6aVZRd0hHMWduWlhGYVpPTVJndmVBbW15VUhCMl9RYmZZQ0wzM2NpSGRiMG5qY0IzR291bE52WWl6a0lWWjh0UFV"
+    },
+    "beasiswa bakti bca dibuka buat mahasiswa s1 ada subsidi ukt plus uang saku": {
+     "t": "Beasiswa Bakti BCA Dibuka buat Mahasiswa S1, Ada Subsidi UKT Plus Uang Saku - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUkJmY0tSdkFXVkJFek9jTWpLSHZmMDRDVXlQNHBjZ0dDaldEN2NPXzJIMVJOdEdOZldmMEtrdXU0Z3IxSHM4ay1vQkFIWDUxUWFRa0xFbFoyT1d5V042S0FIRWdGVzdiOUZSMzRGWFBwaWV6cUpfLVk3bmxRVHZDdW5McGVySjBzS2RnbGVwRjZldW4xazZNYXpmOWVHd1Y0RjBBYjhZOEJkVHk5ZC13akYwcVhaaUxLUF9n0gHAAUF"
+    },
+    "beasiswa d3 s1 ump 2026 ini dibuka bisa dapat uang saku tambahan": {
+     "t": "Beasiswa D3-S1 UMP 2026 Ini Dibuka, Bisa Dapat Uang Saku Tambahan! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdlhlSGY3UDVfRXJYYXFQc2NGaHVLcGJFVzhCVEg2QzVwdmFjb0lwYUc1dWdOc2RSU1JQNWQtdHg2UF9pM1QtYjEtZXhXbkMwNGRUam1sSXVQWVBiNjVKRmpSWEpGNV9VZ0FCTngxY0lVNFprUFFzMXp1Um45cTRHeW01ank2NHNrVnA0N3V4TGJreG15MkFQWE44OERmdDlHSVRoaTZGNXZlclEtdHfSAbMBQVVfeXFMTkw2aE9QWGo"
+    },
+    "beasiswa dalam negeri yang buka hingga september 2026 buruan daftar": {
+     "t": "Beasiswa Dalam Negeri yang Buka hingga September 2026, Buruan Daftar! - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSFRZaDRVOXp1a1Y0b2J0bUxpRi05bk9KWWdZV0M3WW9QXzVRV1JRZzNQT2RweDdPYzdqc0NIUHFnRVBnMGh3ODdwNmVVY0VQN0IyYU9NanJQQWxjNjRBdHBJeTJjOW51MEVwT3YzbVV2Y2hMVHg1QzF2dWVJUVdnNFdxeWhPOXBDaDVGYV9SdTRhMnpkTmVNZ0tOV0ZsOHA3R0hGeTcxU09TTWNjcEhVOWF1a0lHYkxYQ3FyRGVDeGt"
+    },
+    "beasiswa full s1 di korea selatan 2027 jadwal syarat dan cara daftar": {
+     "t": "Beasiswa Full S1 di Korea Selatan 2027: Jadwal, Syarat, dan Cara Daftar - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVzhtbEJGNHVqczNfRDFwVzFyVi1YRnRNTTZTN0t6MmI0Y2dDUjltc2FRVUtVRGdCa0pfbVphTVZ1LXNCamlIcDZvbnUwYmQ3RHZKLXowc1JzQWpNNDhVT0pSaDFKcjRZTDE1a1AzSGtrNEZ2SjBVemUxVTJ1UnFsWWlmTTRyNl9rZV9GdE1OY0Zoem1RMy12cHJ2VGI5dkhKRVV2c3pKU3dSZEFjaUkweDRtb9IBuAFBVV95cUxNMTl"
+    },
+    "beasiswa garuda 2027 dibuka kesempatan kuliah s1 di kampus dunia dengan pembiayaan penuh pendaftaran hingga 4 januari": {
+     "t": "BEASISWA GARUDA 2027 DIBUKA: Kesempatan Kuliah S1 di Kampus Dunia dengan Pembiayaan Penuh, Pendaftaran hingga 4 Januari - Inipasti",
+     "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN1ZzWWlHdmJPRlBKM24ydU16WWFHaFBQZXpxSG83N2dsS003VjI1ak50ZjZlMlJ0SmRSRjZUTEhTeG5HbmJGRXRQd2lUSlF2UzV6SzFYaGNLN29wLXZ3SEJUNTYyUGNDdkpTZnlXSEVpRGhYQVlIMWJoRnBJQThDZUcwX0VBYzk3R2hfRzQtMExKeUR3LThYWDNqRHNFWWV3bVZlclRwRWVLY0tMa2drN0UtbmVCbEpYQzgyclc0TzB"
+    },
+    "beasiswa garuda 2027 resmi dibuka catat jadwal dan syaratnya": {
+     "t": "Beasiswa Garuda 2027 Resmi Dibuka, Catat Jadwal dan Syaratnya - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1hDX0kyNmJxX3pvR0ltS1pBbnZOYzVPWW5DTkNuaGJyejE2a25UVXJkSnhOam5TVk5QcGYzRGJvUWl4a2s5WGhCaVdDczlWTTVULTIzYnRTeFZuYnNKV2RHZkM1WDU0cVkzRWd1eW1jcFktOFVWaGJJMUJvZUF3Qm54UkhUcmhBa1c1Q1FWODN2bzN5RW5MSXV6VTNaYlJKa1lPMlYyX3bSAa4BQVVfeXFMTnl3V2psUTg3N2FtdFA"
+    },
+    "beasiswa garuda luar negeri 2027 dibuka cek syarat jadwal dan cara daftar": {
+     "t": "Beasiswa Garuda Luar Negeri 2027 Dibuka, Cek Syarat, Jadwal dan Cara Daftar - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcnhFMjN5LVRxZHNvUnJULVZPTjg2YkhqSFFWdVpyUnRENzR3N09SdW9LMFpSaHp3TnVzeUpOQ3R3ZWZxUFJ5cVhKLWZWVXM3eDVOcTlWbDROWHY3NzQyVUN1NkpUbmNQbTRVSnZYZnVxcm53SzVoLU04Q0JKMGllTFZibktLemNMSXowUmk1OUxLcnZMOTdZeTVpemRLR19Ta0pjcFdGNkJDX21xaDF1dWVuN29lVHZXZXZkRWVrM2l"
+    },
+    "beasiswa garuda s1 luar negeri 2027 dibuka ini syarat dan jadwalnya": {
+     "t": "Beasiswa Garuda S1 luar negeri 2027 dibuka, ini syarat dan jadwalnya - Elshinta",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRk14NUc3OWljV20zYkFOQ2hLQk1SS1FIaS0xeGgzOEVzdzY4Z0MycWZBNndTTEttMENfdWVWalY3b01jM3h3WXlhbUliU09lWS1HREZIV1VmTlFDdDRRRHVCRDViMHZ2RU5xV2FuVHpONlIyQXpSSGxYb0Jpc1cwTFVnLUVLaU15Rk1IYm83clU4ajZETnBOQnlxbzUzdXJv?oc=5"
+    },
+    "beasiswa gks u 2027 buka pendaftaran kuliah s1 d3 gratis di korea selatan": {
+     "t": "Beasiswa GKS-U 2027 Buka Pendaftaran, Kuliah S1/D3 Gratis di Korea Selatan - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZXN4M2EwZkRDS05PMVVwRlZMZUlWMVRSWGV4NmpjV1A0cWN4ckFQSld5X1pKNDhXLWVobG5LQXI5alNxZW93cTlwNnI2VXM4WUpNWjVfVnBGMmZYcDlIOEdJRnMwOGJnQVBxMzJ0X1EwZTg5QWc2ZGN4NDRtQWplUFhIbnNKUTU4cUtvU1pEU2pEb0dFOHloYXZ2Qlh6LWVzVTVvOENidXJSejY1SU51YUFaVENyaTI2RVHSAb8BQVV"
+    },
+    "beasiswa gks u 2027 buka pendaftaran kuliah s1 di korea gratis": {
+     "t": "Beasiswa GKS-U 2027 Buka Pendaftaran, Kuliah S1 di Korea Gratis! - IDN Times",
+     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVTFnMVZDcEZzNUxwY0FDeGhwOWpNU3VNT2pIWVN4Q1N3R0NLekhEUWluSW9MVXhGaDEwRTJxUkhNNGhyN3dyVjBZOXowUWRDT2JSQkZ1bTFDV1JCcnBCNlZMWTZxaElnY0FlZ0NCclZiLXpWelpEZkpaZWxiZS1ROTlvY2h2ZGNJSnhXZU5UU0d5ZmliREFmNzFYT3gyOUhONzF4TEwxeHJoc2dhZ0lFRXA3clZkd1JEU3fSAb8BQVV"
+    },
+    "beasiswa gks u 2027 dibuka kesempatan kuliah gratis s1 dan d3 di korea selatan": {
+     "t": "Beasiswa GKS-U 2027 Dibuka, Kesempatan Kuliah Gratis S1 dan D3 di Korea Selatan - Jabarprov",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOazRkWWpxLVhFZW4tYmZfZGRwTDU4RlF2WjhmQ3hZN3FlbzdDTnR3cGxmczBCZmE1N1ptWHdzRURsZkNxazZOWjZmVG95ODc5RlZkS2NxOGlIdk41UTdjSW9WendjeFdadXZtY0RPVXl2TEtZWXo4TDJLLWt6WllWZDVCQ24yYlVCLWZJczVJWFljbE0yUjg1Q1hoZDMxeUVnVHhHa2RkX3gwUXFMelZZcGhncGppd3RfeUFQdFFEbFR"
+    },
+    "beasiswa jentera 2026 kuliah s1 hukum gratis": {
+     "t": "Beasiswa Jentera 2026, Kuliah S1 Hukum Gratis - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONTBYakxBNWh2bndqWlJOU3FUOUVkNUxJMnNnSjhTZTVvSldncFBNOThlUGx1UERmS1lHSFRLQy1YeVZBdDBGM1BqR3MzVkd5Tk1FUHV4R21qT2dzblZfQ2tZTkZtQzJrVUhDMjdfNlh3RUIxY0NBU1pvY3RnYzJXdG0xRnZvbjFWNXdpSjY5OHZVTFHSAZgBQVVfeXFMT1ZvaXdrRUlicGxrakpfZE1kRmR2RktjbmJIYVd4TkM0VS0"
+    },
+    "beasiswa kaist fall 2027 korsel dibuka gratis uang kuliah dan tunjangan": {
+     "t": "Beasiswa KAIST Fall 2027 Korsel Dibuka, Gratis Uang Kuliah dan Tunjangan! - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT1BnUVA0c09XdWxCUC1kdjJSS2U2VnpjU3FqT050c1ZyeGFTaHpDaUQ1cWFBQWhUYXFWaU9BclozYVBNcTYtMWlkYXRwZmJPOGNHcnBOVjFqb29rdHJmSXBhNnB3R3FjZWtzWFBTaFBoWjlJbzdEMlFYUVhoaENiVkozN19LUmg1dHQybTNrbVdzaXhJMEZqQ3U1b0FadHBlQ2IzNVdaNVJQbW1EN2hRRm9pMjVwODVjUFBmaHVFVG8"
+    },
+    "beasiswa kedokteran di jepang buat mahasiswa prapendaftaran terakhir 24 juli": {
+     "t": "Beasiswa Kedokteran di Jepang buat Mahasiswa, Prapendaftaran Terakhir 24 Juli! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRVkzMThpSHI1bjQ1NU5SUHJhYUZXbkhqdFlQSDF3VGpHX3RINXBIbXgzRkpOaW8za3NTVU4zVzlDR3NTUDlGTnRfTWIyRlVTN3pqbDJMOHNpbnVKYXZGRGxSelZjM1BXaWpVOXZ4eGd6X2t2TUpNSUdwS01Zb1F2UVNMZnpKUWVWUzFJMm5XSEZfQkJJRnhjR3hfOWZYTFpicTVaVWhBSGNqS3hWU0dsWkVMNnpnQ1VYUjV4UW5n0gH"
+    },
+    "beasiswa kuliah di jerman ini dibuka sudah daftar": {
+     "t": "Beasiswa Kuliah di Jerman Ini Dibuka, Sudah Daftar? - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRFRzUmlsVldUVVRhQ0w0WW9mMVhJaGtOZ2ZQS002T3M5WGQ3Q2pzbnlBSHRhU3AySk9iYmZGSlBxN3NBUGljOHhrWDA0OEZGTkRjSkRCZ2tONWV4Vl81RC1uNHJEc2xQRzV5a0duQmVZUk5wSUh4Q3dzM0NGSGdnR1RtWmF3TFdqbWtHUDV1bVdsNmlENFRWVWJn0gGfAUFVX3lxTFAwMWpETnMzdDZ2MTE4WWszbzdUSTBJd1FYTnR"
+    },
+    "beasiswa masa depan jakarta baznas 2027 dibuka 16 november mahasiswa d3 hingga s1 bisa daftar": {
+     "t": "Beasiswa Masa Depan Jakarta BAZNAS 2027 Dibuka 16 November, Mahasiswa D3 hingga S1 Bisa Daftar - Pojoksatu",
+     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQUYwWnRqbkRtUEJGU2Iya2d5ZEFKVFU0QU5jNEdiNTRwVV9oTDllaV9NdVJtT1hTNElNQXNTMmd6ZjRUbU51XzQ3R291aWZMaWVGeXlwck5FWWhLdTUwSkk2c2ExNWotT2t6S2FkQTM4N2tJRWpaMVJaSWluSk16eFI5WklNN1g5V0c5c19RQnBETDhKanJQTkgxcVpROExnRzdXdlNmVlc5X0l3SHVYa0hYRUdpSUtHNWcxX0NB?oc"
+    },
+    "beasiswa masa depan jakarta baznas 2027 dibuka mahasiswa d3 s1 daftar": {
+     "t": "Beasiswa Masa Depan Jakarta BAZNAS 2027 Dibuka, Mahasiswa D3-S1 Daftar! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVlpfX3VHNDdmbElib2sxbFl6LXhkd2pVWUJWOWtKQWV1NWJiNERqeWlRZGJCZkpfS0hkZWRmS2xlTVdYZ25BaEUtYzlRbTczSThFTDl4NDAtMkdmdXA2dnotbjNvcGZLb2lzZ3U4ZkxrUUI4aWltRVhOX1kwQjZvMEQ0dFpEX25Vcy1yQ3RxSVg5X1l2SjlicXhTQ051ZDNWWTRLajVFdEFlTW1wVUNyYklHWDXSAboBQVVfeXFMUGg"
+    },
+    "beasiswa pemapan 2027 untuk mahasiswa s1 ini syaratnya kumparan com": {
+     "t": "Beasiswa Pemapan 2027 untuk Mahasiswa S1, Ini Syaratnya - kumparan.com - kumparan",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZTY2c3NORmxUblF6V19CbkJESFBDMlpWZkdLZVl2dTRlYjRFYzVQY0k1UlIwMmJSYzV4M001Y2lqRHVXdkh2Z0FXV2xXZ0FFbHZZSjg1ZjVraFFNam9CQnBDczRDSmswb3JaYy13cVg1SWNrQ2Z3dGpwdlNrMlNvUkphUWVfako4a3Rwd3A4YmhMb05LTXRaRF9uU2pLOE5oWWtj0gGrAUFVX3lxTE5OQVQyekVnY1VKcm9WZHBra09"
+    },
+    "beasiswa s1 d4 malaka project dibuka mahasiswa merapat": {
+     "t": "Beasiswa S1 & D4 Malaka Project Dibuka, Mahasiswa Merapat! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOFAxZDNhQnZXSXZxVDB2Wk1lQmpUQXF4bXRtczRIS0h0RS1xLTBvOUhrSk5MMGRlM0RRQmNIWl9jU19GZjNGQjV4SnpOXzVGdjZqTkJaYkh5S0NqVkl1OTM3M3RjRXE4eXJhcVV0SDVDVUREUnZLc2lTd3NZWXF0UkktUnlWT1B2UTJOUk5IbTQtczZiSExKVDVCaWM2eHRU0gGmAUFVX3lxTE5TTXhUbjlNOWFaUVlsUC13cFV0VTF"
+    },
+    "beasiswa s1 jepang kuliah gratis dan tunjangan rp 12 juta per bulan": {
+     "t": "Beasiswa S1 Jepang, Kuliah Gratis dan Tunjangan Rp 12 Juta Per Bulan - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRHNrbURqU3N0SFhkQmxWZV96OUtUSlE1WHkxNXh4TU5wbjFPWmd3WEhvaFFZaEFTVUtTTjkxZUpzaGVxMndnemdtM0tadWlZcWNOb1lvUzF2SmtNVnI2WHNxLURyODd6Ry1WN3dFRnBBSzRiWGNMZnNtRlpzUnhPd0c0ZzljQ2RTVjQ5TDdUR28wWGpYUmNkMWpaRXpLZ1VYT2J3bndKQ0tITGRqWmVxMWFR0gG3AUFVX3lxTFBTU0d"
+    },
+    "beasiswa s1 ke oxford resmi dibuka dapat biaya kuliah plus pengalaman magang": {
+     "t": "Beasiswa S1 ke Oxford Resmi Dibuka, Dapat Biaya Kuliah Plus Pengalaman Magang - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdXFrVkhiaWl0ZTF2VU1OQlc0bjBTelBhUWVXMFZPVzVzaHd4Ym5yWVc1MV9BZVRySTZKcnFhYVVLSjlWcW5jb0FfV19QQTRuRkFhYVBQSGx2NG1PSllzZGlOcHh3VnlEYkpHWlBzRkctMnlNU3pvbnVHb0ZKNDZfT2JfMVN2VXhRRmE1dzh2dTVXZ1prZWFheEI1WkxIaTh5SWQtX2NuREpqYWRrWUQ5Ymp3LXBSaFllalJTLXVn0gH"
+    },
+    "beasiswa s1 kse 2026 akan dibuka ada tunjangan plus pembinaan mahasiswa": {
+     "t": "Beasiswa S1 KSE 2026 Akan Dibuka, Ada Tunjangan Plus Pembinaan Mahasiswa - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMy04b2FWYTJtZ2pXT2dBemZnZkplazdma1E5VlVIV2M4bWozLS1KX2RQUks1Q0lLMS1kT29JYU5hTjY1V1FsRXZ2YkVHRFA3RnhHM0JnRV9CWEU2M2dNcUliTm9vUGxCLXJpNGdkSlp0LUFsQVRzUFZkaEZiRmNJQUY1bkNSRjBiZ0tHUDY0SFVSMGRMbG9YcFA3c1V0UUVqRTdJdHB5MzBuM3c4VDBGMlcyVDQzQTjSAbwBQVVfeXF"
+    },
+    "beasiswa s1 ugm ini dibuka buat mahasiswi baru 2026 cek prodinya": {
+     "t": "Beasiswa S1 UGM Ini Dibuka buat Mahasiswi Baru 2026, Cek Prodinya - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZE0zTWE5amxranNwUW1qeGVudVdQVmU1anAyM0wyQVE3Mi14M25ma1ZvWjgtNFVzczdfTHo4a1F3a1pWbTFSeE5DUE82UDduTTJzOEs2Tnc1TnRRNzBPRk85NXp6RjBlTE10UUE4Mm9NVWI1T3ptT3B3a05aWXRYRVdpLVIyYXVpVGw1STM0Y0RIVnVmY1lNWjNSenA2ZjhBUmhzVGJ5MTF0VXRnZVHSAbMBQVVfeXFMTjZPajRESHo"
+    },
+    "beasiswa swedia sisgp 2027 dibuka simak syarat dan jadwal pendaftarannya": {
+     "t": "Beasiswa Swedia SISGP 2027 Dibuka, Simak Syarat dan Jadwal Pendaftarannya - KalderaNews",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOG5XbUpqbnd1NkRpcHg2ZnlDVFNpWUxoNDAtUGxyUTFhZ0xQTU0zeFFaY24tRWdCVXdiaEt0OE5OYkN2NVdDb0NjYUh4T0VRbGJVUTd6eFRLRDQ0R1dxS0p6VmhESy1LYUg3UmlUMUd6X1h2U2o3U1FJQWdjM25qTWdycXVUZmlWUDQwdUx0ZkFUMXdheDBoU1JrS290NUcwLW5ZSk1PQ1JmQ0hTWmc?oc=5"
+    },
+    "beasiswa teladan 2027 dibuka gratis kuliah plus dapat uang saku": {
+     "t": "Beasiswa Teladan 2027 Dibuka, Gratis Kuliah Plus Dapat Uang Saku! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZGdHY0gwNlFoa0NZNkJYcVlRRzdSZldQOWV5YkRYYmhEaDFnUHdvci1vMzNaYU84YmFxb3lTRlhVTTcxcnRIcGNSc19vWU1nTHBlR3VRLVF1UWlCSkVmMWxMUEdLR2pMQmRGcndjdDJab2NkajNKWm9fX0puWEJtQUxXR1dja3p3VUt0Vk1oeW4zT0VIZzJNVGZiRG5MNDJfNDV0WFdDT0luQWxp0gGyAUFVX3lxTE9KZFNmWEZ0MDh"
+    },
+    "bisa kuliah gratis dan dapat uang saku cek 4 info beasiswa s1 terbaru 2026": {
+     "t": "Bisa Kuliah Gratis dan Dapat Uang Saku, Cek 4 Info Beasiswa S1 Terbaru 2026 - Radar Batu",
+     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUTNmZ0ladDlNcFVrX0lsTlF4TTJmTUhUdjRRaFlnckpEZ1dTb1ROZ3U4eGZkMDloQ016eGZoTGVfZmI1bUdhRjkweHdhYUhObkxtdjBNbU5Va0JnMU9zM2pMZ01uZ3c2MENqUUFyeUhmXzdZNWVLcElmNjR2YnJoQ3AzZ1ZfSTF6STU4WTlnRUgtS2xFMzRYSDR3S2FzMDYzS1BUdk5UOTFTVWM4WFk4QWlwWkNrNHVyU2FTN3J3VHV"
+    },
+    "buruan daftar beasiswa ppbp dan ppti bca tahun ajaran 2027 telah dibuka hingga oktober": {
+     "t": "Buruan Daftar! Beasiswa PPBP dan PPTI BCA Tahun Ajaran 2027 Telah Dibuka Hingga Oktober - BCA.co.id",
+     "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbVQxaHJVS1lGX2xhR2xhRmZCWHJXRFhwU05BaVNzQWpGTGRfRzhPSjJocHhkRF9WcDQ0cVFGSlJYSmZVb3ZLV19RUzR3eFZEaGVvWnctUDlhcXNRR3YxUnVVU2V3VmJwbHV3LWxqdUN4LTdPRm1QV0NWUjRJR2RZbTRRRnJDZ1luZjJGcG9XT2dMVzZSSGdERG11YXFzZ3YwOEo3TXBuMF92YmFoX3h5M2RyRUpwdkFEMGZEaXRGOVB"
+    },
+    "cara daftar beasiswa mdj scholarship 2027 baznas dki jakarta kuota 3 600 mahasiswa d3 hingga s1 bicara network": {
+     "t": "Cara Daftar Beasiswa MDJ Scholarship 2027 BAZNAS DKI Jakarta, Kuota 3.600 Mahasiswa D3 hingga S1 - Bicara Network - Bicara Network",
+     "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaDJiOWpaVTBRMzJaa0I4WUxGR2RXUm40Zm15cWtKU0oyU3RQMy1qOXJvX0VRcXNwNmlvZGJBM2dYSEpudmNSZzNqS3pONy1xd0otTWl2dTZ6T2FyYVI2Wkk4R3dPWUE0ZThzRllSdmpTVWxfTmRwclZVRmRWUEduZFhLQ0tMRlcxQmE5elJJbS1WdzcxWlliX2w1Q2NGNk5VdE15OFZHNDJkVlhBUS1TMHFzVm0yZGNldm4xUDZVbzF"
+    },
+    "cara mengikuti open doors russian scholarship project untuk mendapatkan kesempatan kuliah gratis di rusia": {
+     "t": "Cara Mengikuti Open Doors Russian Scholarship Project untuk Mendapatkan Kesempatan Kuliah Gratis di Rusia - Jabarprov",
+     "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOY1d4dHcxQlpneHZ6N3MyQ0RLWnNDdER2RFZ1Ul8zZXp5TkhwY2ZvN3g1ajJKZEhPTW9zbFJ2WDcybWJKZWlQcVd1UE9wajhSV1N2MjkxRDBtNmlpaWNTQ1pQLTdpeWFJdUN4ME5OOUVhX29VYURmbXRZWE9PYS1UMFVNNGtLaDZHd3RmX2FZUmJsdTRwMURjUDVYQ29MNmRfcDhOeFJYYkxYdE1YclhOZkZRcWNJaktqSlpqODhjMm1"
+    },
+    "dokumen pendaftaran beasiswa unggulan 2026 pendaftaran tutup 5 hari lagi": {
+     "t": "Dokumen Pendaftaran Beasiswa Unggulan 2026, Pendaftaran Tutup 5 Hari Lagi! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdGRPbXNweDJJckI2M29VUjE2RkNLbVhSUXMzMkpQQkdPZ1d2OTNmTHpGQXM5NkM3X1J0YzFKRy03eEljWm00bDRJb1VucEM2alZ5STVjeENOMlhXa0tqRkxYekJPZ213NVpMNEliYUlIT2l1aUhTeW1peG1XdzFvMGFJVzRiUWZMZG1IakFUN1FhTkJEMjJ6bWpmbHpJbjJES05YOVdJRGQxWTNCeEh1LWR6aE5fdVNK0gG-AUFVX3l"
+    },
+    "ingin kuliah s1 gratis di korea selatan beasiswa gks 2027 buka pendaftaran": {
+     "t": "Ingin Kuliah S1 Gratis di Korea Selatan? Beasiswa GKS 2027 Buka Pendaftaran - SINDOnews Edukasi",
+     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTENRaXc5bHRhS0U1cGpuS19TQ2d3RWhJM3lwc2Y0THQ1MWJ2VFJCc0ZuZTNEbVFMYUEtclhqNmdvNXQ0bU91OW12Z0VWMUkzZ3kwdjM0X0cwTGNSTlJPXzhEbHVxdThnclhzenZzWnc5UzllaXFWV1l5ckxxY3ZWVklaN0JlN3NJTzlPeVk1MDBXSG5KaVFxSVlwdmlvY0RJTHB1VUw0MTFBaGNMeWdBVzNZZDQzLUkzOHE3dk9TbEJ"
+    },
+    "ini dia empat skema beasiswa garuda 2027 mendikti minta sekolah dampingi pendaftaran": {
+     "t": "Ini Dia Empat Skema Beasiswa Garuda 2027, Mendikti Minta Sekolah Dampingi Pendaftaran - Pojoksatu",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa1R6MmU4NjZLUlZGbXcyU29YRTl5LXpPQVM4ajJKUk52bktLY21qcEZOYUpEQ0dNajVtZ1phSnU5UERKaTNtX3FVQ0RVTVJBMUNVaTBuQ1hST21wZGNBMnRFVTl2dzU5SlJiblJtT0xKd1lWU3VyTjBxblZuLWxIX045dWN1QzdtR01iSGVKWDF3ZjFqdmpmcmsxeDlfeHV3dVFuNFFUR1l4UjJZQmVRZFV3?oc=5"
+    },
+    "kesempatan terbatas umku buka pendaftaran beasiswa snbp untuk 18 program studi": {
+     "t": "Kesempatan Terbatas! UMKU Buka Pendaftaran Beasiswa SNBP untuk 18 Program Studi - Universitas Muhammadiyah Kudus",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaXJZX0NYY1E5Ti1vZldHMEFhSURUc0NMaU9JZFQtMkR6U01HWGNUWVVrQmZaMjVFLVVHdk40c2RVZ3I1MmR0Q3lCRGdJekh3bHF5Nm5HcVQ4NVItUHZ3TldJZmVnMmVCX3JSNnB1MlBTQTlfRk9yYTlFTThsRko0V3N6S0pfdmNGTlJZc2d2eGl2b1l1N2pYV0F3TmtLZWtxVXY4bw?oc=5"
+    },
+    "link daftar beasiswa garuda 2027 untuk kuliah s1 luar negeri dibuka untuk siswa kelas 12": {
+     "t": "Link Daftar Beasiswa Garuda 2027 untuk Kuliah S1 Luar Negeri, Dibuka untuk Siswa Kelas 12 - Tribunkaltim.co",
+     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdjV2QzNxS0hvdmVfSnBmejByT3dXYjZhQVl5bV9iRWJwQkhkVENWa1p5ZFFqMEpXRWpBdDg2UlUtU0JyS09odXpuQTFKZXNxdnEtQUJQUy00Tm5MWFFfcG5kc2F4R1p1R09kek0xOHpUNUlJOS1mOTVtSmN0M2ZnQjVKcWxzREtzX0Eya01jaUVrOWFHWUtra2VoMGNOM2RyRzBjVGt6bnYzVjB3NTdLbktIUENma0JuVE1odGFFOGU"
+    },
+    "mahasiswa top 15 ptn merapat pendaftaran beasiswa pemapan 2027 resmi dibuka ini cara daftar dan syaratnya": {
+     "t": "Mahasiswa Top 15 PTN Merapat! Pendaftaran Beasiswa PEMAPAN 2027 Resmi Dibuka, Ini Cara Daftar dan Syaratnya - - NESIATIMES.COM",
+     "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tenlnWmhZRFM2ZVhIa1pMMFJTUUdRY2hGWklVVW5QRG8tOWZ5UmxCV0VtUUM3dENkMjE2aXY1N0VvYi1CMjNsYkR2TzJDdUlTSVQyOG1PWDV4aEhZemd3eGJDNXpvVFplN2hkMEFycklGeG5UT0lqakdNT1dSZVk?oc=5"
+    },
+    "masih terbuka beasiswa untuk sarjana dan vokasi usu": {
+     "t": "Masih Terbuka, Beasiswa untuk Sarjana dan Vokasi USU! - Universitas Sumatera Utara",
+     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcll3alRoT0t1MEtGWlpndUhiRjhBNXp1dmNWN0lHRlVKdTVPZ2RzTE13U2NIT3piSEoySWRIT3BFVWdEeU1YQ1BwTlpWMDRDVHBObC0xS2xSNTQ2WS1FSUhmWjQ2WDBMR3BEdGNIQ240Q1F6TUxfaTBsQTlMX3djc3c0YVdtUmQ1UTdR?oc=5"
+    },
+    "panduan lengkap daftar online pmb umku 2026 2027 ada beasiswa ukt 25 persen di gelombang awal": {
+     "t": "Panduan Lengkap Daftar Online PMB UMKU 2026/2027, Ada Beasiswa UKT 25 Persen di Gelombang Awal - Universitas Muhammadiyah Kudus",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM25TY0VzSFpBQ3lzYk5jVWFiSVJvUGdSQ3IyRmpGVmNXZjVVR01OYjZNam5POU53LTNwSjJPY3hGc1I5Vjd0a2pQdnZvclUtM3NLOXJpQVNZY2w0WXdkXzBjbzhpaHAtaWF2ekdoeWFRRUE1Ul91QlVVa2JXVVBRaTNqWTE3N2x5a19pS2l3MnhPMEhlWmI2MkozSk1HYUszTGRfd2RTLTdaMnBFZ3A1dnZQenJiSjBE?oc=5"
+    },
+    "pemerintah china buka beasiswa 2027 2028 untuk 20 mahasiswa": {
+     "t": "Pemerintah China Buka Beasiswa 2027/2028 untuk 20 Mahasiswa - bsinews.id",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJdjZpUk4zd19CekRwUXliWnBoUTJCTEMyUHNyZE51bHNaNDJnSkxPVVhWUS03bDltcWFCc1VuNmx5X0dKZy1HNHlZekJUcmtBLUdUcktOWkRPdFJzd0FUWThzakE?oc=5"
+    },
+    "pemko pekanbaru siapkan rp10 miliar untuk beasiswa 2027 pendaftaran dibuka tahun ini haluan riau": {
+     "t": "Pemko Pekanbaru Siapkan Rp10 Miliar untuk Beasiswa 2027, Pendaftaran Dibuka Tahun Ini - Haluan Riau - Haluan Riau",
+     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUW5hQ0REWmhUcFhDblk2MWlJVWpxV1ZwYlcxbmlPY1FwdmNBekhTcXN2dnVPZmpsdnJ1ek1rNWdWanM1ZDFZazZpU1B4aWtTUjJ4aXZUd1FGMGpkZ1pFaU9vd0Zocm1zekZtUGlZS0tsRTRaeWQ2MndfWGdHTlZzZlFFczJIVXR5OFRmTFA2R215a1FxNVphdFFNejB0VzdqRW82ODdqZXd3cDRzZ1lXdlB4N0ttZzZkN18xN2pqalN"
+    },
+    "pendaftaran beasiswa bakti bca 2027 dibuka mahasiswa berkesempatan dapat uang saku dan subsidi ukt": {
+     "t": "Pendaftaran Beasiswa Bakti BCA 2027 Dibuka, Mahasiswa Berkesempatan Dapat Uang Saku dan Subsidi UKT - Tribunnews.com",
+     "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU2hkeERXdnhNbHBQb0tzRHlYUlI0amFVV1FXVUVKMlNoN1FXVks1clZWSFYyaDNQZmFCTmdland5eFB3a1RhRjJtRVZ3N0lhRzROZ1ZrR3JDN0dWWFcwM1FKckxoLVc4bWVwYlp4WVlUTFJ5azlaUmhxSU52eDVDdnRoaFZUb2hod21aY1Z0N1pkTTgwdnBNUEJ5dW1yZUhNLXEtYlo4aVNLRGV2VDkwbGs1Q3RFanV6NG5TWlF4THd"
+    },
+    "pendaftaran beasiswa bakti bca 2027 dibuka simak syarat kategori fasilitas dan cara daftar": {
+     "t": "Pendaftaran Beasiswa Bakti BCA 2027 Dibuka: Simak Syarat, Kategori, Fasilitas, dan Cara Daftar - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQc0hfU2ktREg4T2x5NGxkN1E1aXVDY0paWlNGTDJFaEp3T3loa2NRaWowSTdiY3JFTEZ3cUliV1RMb1lZQW1Rbmw1aXV0c2w2X1BmVUJGd0xLZHdpWE92X2p2T0lGUVVoX2tLZDlqaVpfRmhFUFdaUGJ2eXg4aUxnUUdLLTMwYWlZem1iMUNtV185LWJfYXF5aHNualo4eEVjNmxQSS13Vy02ck9iV0VrMmVERjVpUzFqbFFDUllxMW9"
+    },
+    "pendaftaran beasiswa cendekia baznas 2026 d4 s1 dibuka ada 4 000 kuota": {
+     "t": "Pendaftaran Beasiswa Cendekia Baznas 2026 D4/S1 Dibuka, Ada 4.000 Kuota! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWxRNFpnZkZMczhHVjN6T0JWdzA4cFdlY1ZYcmRXUUJJTjhpcGdNT1d3MVo3bmNVaU5kMnRJRF9yMlN2WFNQRVhuQy0yaXYtd1BCNE93LXE3OUtxNXFqM0dCZGpIdkJKcFZnc0J4djhyRWxYNzRNZG5ERjBQMlAwa2RHZXl1azF4NV8taC1QQUh1cEJKbkxOMWVaeUx3UGx1WlUzN1pOeURiWmQ2ODdOSmNCSkF5d9IBuwFBVV95cUx"
+    },
+    "pendaftaran beasiswa garuda 2027 dibuka bisa daftar tanpa loa": {
+     "t": "Pendaftaran beasiswa Garuda 2027 dibuka, Bisa daftar tanpa LoA - ANTARA News Jawa Barat",
+     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZW0zR2tRSlpTVEFmc0JVTGRNOV9TOGFRNFFMTkpSUlRycGlZNURZWDVuVW4yQ01LRWoxVjEyUEdXZkl1VmdqcUlSUnN4cUgwRDdLZ2JBbkxjMk5UVXF4YlJKU3d2R1JaZWNpQ3NyMUg1VXlKYVFXakJxb0pydGNtQ1htMUFFb2RZVG1ZY184VFVsOWJPQmhQUTBudk5ya2xCNk1qaWk0d9IBrAFBVV95cUxOMVBKaGUybmNtN2dkTld"
+    },
+    "pendaftaran beasiswa garuda 2027 resmi dibuka simak syarat dan alur seleksinya": {
+     "t": "Pendaftaran Beasiswa Garuda 2027 Resmi Dibuka, Simak Syarat dan Alur Seleksinya - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT3VIWE0yQzhBQWVVemN3c0JLVlFob0U0SGZnRmVaUFQteTBkOGlXNTYwVG5wRzdtWmp3bld0ZklXbGJ1VVBoYnI0TWxEZXlRVEE4RU1uNExMYzVCTjdoWlRqWUJla0w3TkxFcDltQUdNSzVoSEIxMVpXRC12X0tzLVUxaXA0NzBLeWdhNjBXaVRqNkRfQlNGcXphNHBaSXV5RFpzOQ?oc=5"
+    },
+    "pendaftaran beasiswa garuda s1 luar negeri 2027 dibuka bisa daftar tanpa loa": {
+     "t": "Pendaftaran Beasiswa Garuda S1 Luar Negeri 2027 Dibuka, Bisa Daftar Tanpa LoA - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNjBkbVdkby00OUZQVW9RV19tbHUtd1ZPVkFPckpJU01wNEpFSGpLZjNzY3pKMHMya3N6cG95NjBWa25JSEwwZlNpTVlPWFZudU1mRDJmSS0yREs3OGk4amY1UFJSZmhTUTNyelNiMGpQNG43LTM5ZDNpYVgycmw3Xy1QSUdSclczaHhIVmZkeWNaVzNOM09CazVfdFR0QkNTRHV6OEdOYnpfbDJNQ3ZmLXhreTEtM21lSWxaYW930gH"
+    },
+    "pendaftaran beasiswa gks u 2027 dibuka kuliah gratis di korsel": {
+     "t": "Pendaftaran Beasiswa GKS-U 2027 Dibuka, Kuliah Gratis di Korsel - Kompas.com",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQnY3cTdGcnNIYnN5SXBhQV9vLUUzMW9zSDdoTklKWVJNRXRKblRJemVxVEVHLWluajZVNVFPSzU3TDhNTDZEX2RRRm5ocVpya2t2VGZ2OXBWUWwtaWZ6U0RCVkJYZ2h2a0ExZ0huTjkzZUtIalBqSWhlaDlHNE9WTVdBblZocUg1Si1QU0ZGaHBxNmljR0xnOGtJVTEwNTYtOXlPZndJTk5WWjJkTjdRQVRfemhlQQ?oc=5"
+    },
+    "pendaftaran beasiswa pemapan 2027 resmi dibuka hingga 22 november 2026": {
+     "t": "Pendaftaran Beasiswa PEMAPAN 2027 Resmi Dibuka Hingga 22 November 2026 - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQzY4QkdzQVVVeDFfclVnbm1EMUdRV05yWE15SG5rcE90RjlhbXhfMnZmUTZVSjZvUEJHd0lsTlZpSDRXbmdsN0paZXNIQkRIWXJUVG42cklvejhHQTJlVHRGZU8tZ2hncXVNR0RrQ05QcXNGamlnOW91dEVhZmQ0dWIyZk0yLUVOTjI1SkpwSVVDWUJxVHRGNUVR?oc=5"
+    },
+    "pendaftaran beasiswa tahun 2027 bakal dibuka pemko pekanbaru siapkan rp10 miliar": {
+     "t": "Pendaftaran Beasiswa Tahun 2027 Bakal Dibuka, Pemko Pekanbaru Siapkan Rp10 Miliar - pekanbaru.go.id",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ2hiM0ZYOER5cXczb2EwbVZJSVZHWWtlZUsxU09xZ2NVZnZrUk1ZYm93cTBjQUtvaWhycVBRWG8tOFV5cnZHVmxxVmJMc0doNkdkVVp3S05ocTNyY3A3RWF4M2hId2xPMVVaVGswUXZJQVlNX21KdVhYd3BDbS10MTNmZjJTTk1McmhvYUVtLWljb1RucUVpTjBzRFZtb3R3RHNlR3VxVUluYkRHM3VhS0xFNVlOZw?oc=5"
+    },
+    "pendaftaran beasiswa teladan 2027 dibuka ini link nya": {
+     "t": "Pendaftaran Beasiswa Teladan 2027 Dibuka, Ini Link -nya - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdXRtN0RZNHViSlZSNjVjODl0aFhYSnBacWhoM1BPN2RDWDR3bGhxRzNyVnoxRW5pLWdHVFBqaFEtWTFaQTh3S3NoSVYwZkFDT1dmLWFPdnc1eWF3VmZKOHVlcF9iU2p4V1V4a09NTTdob1pQbHQxVC1rQVJ6M1dlM0swdXNNYzZJMkJqNC0wZnpSTTk5VnJWbVpTVlNMT3J6QWJaM0ZMdXozNlR3SkpaMQ?oc=5"
+    },
+    "pendaftaran mdj scholarship tutup 6 desember mahasiswa d3 s1 bisa ikutan": {
+     "t": "Pendaftaran MDJ Scholarship Tutup 6 Desember, Mahasiswa D3-S1 Bisa Ikutan - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMThWeDE5R2Fxa0JqNk1VZFcwZGpScDRNNndxcG5IWXN6S3dtazk4dElCeHZDdjZ0TEJpcGt0cGJxbjNPYTZHSDhIeHRETmxKLWJCNXRYdVpHb21vNFJyZ3VrOG15U0w3ZTBsNGFXQXlhME92V2lOakV6TGM3UzVMYTExSlBIa1Z0bWRQZkRFcl9kUE84ZFlEeWRySWRndEFGQ2lQWlNkampGNDhwX0Y0eXMzcHpIOHBU0gG-AUFVX3l"
+    },
+    "resmi dibuka simak daftar 18 prodi dan beasiswa ukt di pmb umku 2027 2028": {
+     "t": "Resmi Dibuka! Simak Daftar 18 Prodi dan Beasiswa UKT di PMB UMKU 2027/2028 - Universitas Muhammadiyah Kudus",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTXp5N0dGbTBXVUtZS2E2cndmMV9Qa2c2QmNwcHFZeUNtNHA4ZVJHSERscnJXTWNrdDNTSnVxQkVXX2ZPM3l2QnNQbUNhMFN1dkRLWTlLNEc2UGJ0dERtelYyT0pBWnJEbDdpSjdnZ3FjSl9EbXM0cnpIaDd5ZWl1aGZXZ3BKM3d0X2VxRC1SSUZ3NERGUkR3S1F6bUEzdw?oc=5"
+    },
+    "rusia tunda pendaftaran beasiswa pemerintah 2027": {
+     "t": "Rusia Tunda Pendaftaran Beasiswa Pemerintah 2027 - infotoday.id",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0TFpBWVdPUkEzQ1oyZkx3SjZqSXc5U1B1dFpCX0hicGF4bXo4RmpJckhnMkVJZ191Y3VudWFuX21JZEpYa1F0aVUxaEJnczdWeGQtOVNHS0lQS1FGSTlibTBDZUJUWGFuRDB2UVRn?oc=5"
+    },
+    "segera daftar pmb umku 2026 2027 tawarkan beasiswa ukt 25 persen di gelombang awal": {
+     "t": "Segera Daftar! PMB UMKU 2026/2027 Tawarkan Beasiswa UKT 25 Persen di Gelombang Awal - Universitas Muhammadiyah Kudus",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONHdBWV8taE9sZlNfN2ZZbWFDNUtjcF9IQ0RZRG44S1VUVUVCNXJUZlYtdU9RQXhrRVU1Y3Zkdzk1cnJpajZyVDZQQ3BTWnE2V0JzbHV2SHFILS11eW5YVVZubHBrem4zRGRqWUZRck5OUkZ4NmU0UTBfMDVoMHNXYXVsYTFzdmtHNGE5OWNaTFpncWgxUjREN0lGZjJybFRDaTNiVi1uOVh4dw?oc=5"
+    },
+    "siap siap beasiswa osc 2027 kapan dibuka ini bocorannya": {
+     "t": "Siap-Siap! Beasiswa OSC 2027 Kapan Dibuka? Ini Bocorannya - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYmRMSDVlTlVERFluQXVsdEJzVmR2S010YjVidE8yU3pGcEVFWXY1bXB0akRCem1RWTg3Q25oXzk5SEltT3lvcXE4WnBPYk1BLTBPTWxHTG1SbUxjT3JMNlFWQ0NJblp5RlBaVjZqOVVLR05DbjBlQXY4dFZCcTV1THJUQUVzNlZhd1I5UF9GSEd5bXliQnIteEdzVzBBSktzZHBDQkxpMjl0MllGVmd0UFljOA?oc=5"
+    },
+    "tanoto foundation buka beasiswa teladan 2027 kuliah gratis 100 persen plus tunjangan hidup simak syaratnya": {
+     "t": "Tanoto Foundation Buka Beasiswa TELADAN 2027, Kuliah Gratis 100 Persen plus Tunjangan Hidup, Simak Syaratnya - Jawa Pos",
+     "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNkMyUDRSRjBENVNyTDh5cVZTQnF2X1EwTERSRHdBWGQtXzJvTGgxek90NXRNTkZ2a2Y3ZTFGUWFmd045T1g5VVVnY0ZCclBOU1VfckZBVnI3NnRSWEJWNExtV293RjVfaElmUnpHSWxjX0pQUU56TV9oN2JjY1pkTnpYS0ZjQ0Z6RFR3MU9FY2pXMHZrTEdiank0aHg5UnVtNzQ0OXBBWlcwc0Q4OWNIRVlLQVRjS0o2WnNYUkotWGR"
+    },
+    "tanoto foundation buka pendaftaran program beasiswa dan pengembangan kepemimpinan teladan cohort 2027 berikut syaratnya": {
+     "t": "Tanoto Foundation Buka Pendaftaran Program Beasiswa dan Pengembangan Kepemimpinan TELADAN Cohort 2027, Berikut Syaratnya - Sumut Pos",
+     "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOM1ZEam5qM0NuSzRDSXFXLThCcEF4bndmMGVuU2lBUEJRVlJFX3RTTm5ZTFZpd1JYMjlWZjBQdUk1RU9aSUpMSUJCYmpuR0xHODA0ejZEbFV6akFBRmFYbHhHd0lVU21POTlHaERxdVVjWmNUWXRWSGxEYjFDRjRVaEVGNnJXc2lCVlBGcmwyR1FGb01tZjZES1N2cGR2b1gtbGRMd1RmLW1SLXZYSEZUTktMWFg4WTgtand0eVFLeGt"
+    },
+    "umku buka pmb 2027 2028 gelombang spesial milad ada beasiswa ukt hingga 25 persen": {
+     "t": "UMKU Buka PMB 2027/2028 Gelombang Spesial Milad, Ada Beasiswa UKT Hingga 25 Persen - Universitas Muhammadiyah Kudus",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYndtemNJLWF6aEd2bzBRVXZEa3ZNcWFRMWdIRndnUmFaRGpHWXlJZXp1NkpwVENzVVBZUU5HejkxNXpwYUdBQXQyTHp1U1l6X3lPZ0RWaUZUTVNkejFaOTc3WUM2bmpIcm5nZTdOZk05SmloYkF0bm83WXdtZkl1bGZ4b3dxRzFqcEJ4RTRWb3JSZXp2UWhiZUhSc19TUFJXeS1UNjFKbWI?oc=5"
+    }
+   },
+   "status": 200
+  },
+  "news-sem3": {
+   "count": 70,
+   "hash": "0c3015954619907b403e9e2191bb598882373dd64e4a31944d2bcf4781a80601",
+   "items": {
+    "28 mahasiswa padang pariaman kuliah di unand dapat beasiswa ukt rp111 3 juta ditanggung pemkab celah sumbar": {
+     "t": "28 Mahasiswa Padang Pariaman Kuliah di UNAND Dapat Beasiswa, UKT Rp111,3 Juta Ditanggung Pemkab! - Celah Sumbar - Celah Sumbar",
+     "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOb19LS3I3TFdxMEl5c3hzOHZ0Y1VHRzV1MGxEdlgyVzJ0RnlRU1NkUXhhQVRfRXpPT2FadHBMUHZ5TnpidGtwbVVTNW12ZXJUb2p2NXdVV2hPVmF3bkdJX2xWa0I4c0F1LTJwVFk2LUtocTdNVzVTU3IzbDZOcVZjOFBfR0VDelYtNXRmckEtUnFGWk1ZTVBVdmFSNTBYcE51YktmYThVTTFNZFg1bkoyS010WEc0TjB0UzlKTVBtWW1"
+    },
+    "4 beasiswa 2026 yang masih buka di agustus cek syaratnya": {
+     "t": "4 Beasiswa 2026 yang Masih Buka di Agustus, Cek Syaratnya! - IDN Times",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMmhUVi1rWDRCLUd0WmxIWmx5TUtONzBKTmRCdExWM09pa0c3dzJDTDBRaDBXNi1qeEI4RFgyUlVEajZ0dldlYW5GQVdGODFvbUMwTnJaRjRyRmtGeWtiOFQ2NHBCbi1WVzdHMElYQWlvTFpYa3JXWjlFTlppTm13RXRnakhnQjhVX2YyNDZ3akduQXd2aTdoeEh4MkRjR3RZX3cw0gGoAUFVX3lxTFB4QkotVjlnNGlscDBHcDBjaFN"
+    },
+    "6 beasiswa kuliah yang masih buka deadline september 2026": {
+     "t": "6 Beasiswa Kuliah yang Masih Buka, Deadline September 2026 - Harianjogja.com",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTWRHM3YydW9YQWVSeXN5YkhVUHRmVk5iQURlWHpyR1pLRDQwb2RYcVRMZzRGRXE3dl9HSXk4Q3E3aFpNdzBWMlhWUFhLWmlhUHdxTEIzNEluN0FaS3ZDaW5uT2ZHV3hLOWRRRlJMQ0pWNDJUVS0xTG80QnpTZ2FNYU5jNzljbHY1aUhPZVIwRmRpQ0tfbUN3Q3hHWms5S21nak5kTw?oc=5"
+    },
+    "baznas buka beasiswa khusus mahasiswa aktif di kota ini daftar yuk": {
+     "t": "BAZNAS Buka Beasiswa Khusus Mahasiswa Aktif di Kota Ini, Daftar Yuk! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNG5zRXNuaUh4YVBETjc4R0I1c0lFUVdYU3RqS0EtZjNTdVNiZG9keTByNzR2ekR2N09WVC1sOXdGT3N5Q3JNRzBScGExNEtFN0hZVkNhOUEyTldIcHBiUFFQY2lidll5enBSUGpDVjNWb1VMdl81aW5Hd2dPQTY5cHZPVGFSN2hfYXZwUTRsTTg5UUVBdGJqUjBJOEVGalk4ODJpUGtIZUgzYUx3TENWSdIBtgFBVV95cUxPTUNMTWN"
+    },
+    "baznas buka beasiswa masa depan jakarta 2027 untuk mahasiswa": {
+     "t": "BAZNAS Buka Beasiswa Masa Depan Jakarta 2027 untuk Mahasiswa - Lensa Hukum",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qMXQ1NzZkazF0MmFRMk9fOV9fVkhNTmloTXdwd2Y1cVVFUEdvXzN4N2dzWFVSVXEwcUJGU3RWUWo1MG4wcUZsS0pCQlk2ZDY4YWVYSnVsQ1NuLWpuNFhJbnhlMnVfeGZl?oc=5"
+    },
+    "baznas buka pendaftaran beasiswa masa depan jakarta 2027": {
+     "t": "BAZNAS Buka Pendaftaran Beasiswa Masa Depan Jakarta 2027 - SuaraGarut.ID",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pZld5dHdMVmV3SE94dmJBakxES0lxTDIwbDdqQ2N5bGZJS2Qxd2pnSkNlRUVMdDdvVk5SX2Njdm1SSnZ6dmduTGxzdWE0cHdpaElQbks3d1B1MktDSlNLY2Y4YXE?oc=5"
+    },
+    "baznas dki buka mdj scholarship 2027 untuk 3 600 mahasiswa cek syaratnya": {
+     "t": "BAZNAS DKI Buka MDJ Scholarship 2027 untuk 3.600 Mahasiswa, Cek Syaratnya! - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVlNrMFJFck9IT3ZOb2JhaENzZ0xia1dGRWNaS0U3bVlQWG85dTM1N0V3ZzZlNlhOTm4zbUc1b013bVVWSC1pbFh2ZUowLUIybDR0RDVwTWY5Y1gwYmg5dmYxWTdrQTBNT3FVQjZubWl1OFU0WUMyeS1LeGI5NW5TQ2N0UVQwRVV5QU5IQVlTbFhhMnNTc2tPZGRWWlh2dkZrUGhaQ28zZldBSVItRHFpcmYyb2ZyQkl2V2ZQdWZWbTB"
+    },
+    "baznas dki sediakan 3 600 kuota beasiswa 2027 cek syaratnya": {
+     "t": "BAZNAS DKI Sediakan 3.600 Kuota Beasiswa 2027, Cek Syaratnya - MetroTVNews.com",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcFBoZzB3ODh4YjVKZG5Da1lMVUsyRFVZTjlpVjl3b05OU0Y2SS0yT2xXckJLR0NxNndmUTRBN3plSHdnX2t3am9oNEtzSkNhYzdOOHliazh3dTlLaGdyWUthdlQ3RFlQN1pxUGlGSGYzTk1Jc0VIWTZQQ0VDQU9BVjV3LUtjbmJJUG1xYzVWRFktYk03QlRPRS1WNU1uUHJlemJB?oc=5"
+    },
+    "baznas semarang buka beasiswa bespro 2027 untuk 100 mahasiswa": {
+     "t": "Baznas Semarang Buka Beasiswa Bespro 2027 untuk 100 Mahasiswa - suaralandak.co.id",
+     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5NFVjc0ZpX0gtLXVTTVh6MUtvSTkweWZLNEdyVUhDbXVZaHR0WmdSZzNLLWN2cTBfWXpBMGlQaDhyR0xIcnlhM0k1WjRwRWtiejIyY0FuNmYwZm5CQWVhdm1nVDJJUzJRVDdlV2o1Mnoza2NL?oc=5"
+    },
+    "baznas temanggung beri beasiswa 100 mahasiswa kurang mampu siapkan rp 1 5 miliar pada 2027 krjogja": {
+     "t": "Baznas Temanggung Beri Beasiswa 100 Mahasiswa Kurang Mampu, Siapkan Rp 1,5 Miliar pada 2027 - Krjogja - Kr Jogja",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYk8zUUprQjZJMFJrbnFGanRsZ05wZXlPemNHZnFoWjVqSmEzUXhuTXVram1rR0RxLWFWanpwd1NsVVVZak5WaUNWQlVKaFhsLXpiMnQ5OThuZnE4NUEtLXdBd3VackVBUnVCVTM0RE9QcXU3cGFicHJ6cXBXR1VrTDhHMWpyN3M3WURTRXo0SkhsQ0hDWU4ydkFPOXgwVnlJWjhaelFRejNkaWhvSDFEN3NjYkJmNlVDWUg4U0tqUEl"
+    },
+    "bca buka pendaftaran beasiswa bakti bca 2027 cek syaratnya": {
+     "t": "BCA Buka Pendaftaran Beasiswa Bakti BCA 2027, Cek Syaratnya - IDN Times",
+     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY0k5XzFrR3BfSVdENWx6SUVEREs4OW9pYzRfNDhIZ1ppRkQxaURLRDlfaVI3SEd3OHNOclNOYkNQUHBZMlRvRlhVajRoYzZ4U0JsUU1PVEhTUXRTQ25HckJaajNiUkg2THNiSUFJLTA0Z2lEdTdjUWZ2Um12ckZ0bnMyRFl1SUNlbURmbFZabDhjLU5waG02RGh0ZEdaeXl1RUs1WHRJQ0FyaldtbWt2MGRreXVEbU3SAbwBQVVfeXF"
+    },
+    "beasiswa 1000 anak negeri nusa putra 2027 dibuka kuliah gratis 8 semester ini 11 jalur dan jadwalnya": {
+     "t": "Beasiswa 1000 Anak Negeri Nusa Putra 2027 Dibuka, Kuliah Gratis 8 Semester, Ini 11 Jalur dan Jadwalnya - Pojoksatu",
+     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM2NQUy1HSkpZQlNQMHFPVUtIUVhKSUJHSnh1dnR0UEpPbjlQOHd2MXZVbER2RHA2OS0yemFyQVJ0MHozZzlDWUVTTWtRQnNBeDR4TEpDVTl0X3ViaHdwdmVTUlZzbmFTT18xaFVONE8zRHp1cndmbUVKcW1XVGZva2xNRTZzY21DYzVKTUYyamFvMWxJbElqRmZtQks3M3h4dW9CdGN0ZFN0WFZCOXVYSjZxd3hzMU01S1lEWmpfOTV"
+    },
+    "beasiswa bakti bca 2027 dibuka ini syarat dan cara daftarnya": {
+     "t": "Beasiswa Bakti BCA 2027 Dibuka, Ini Syarat dan Cara Daftarnya - SINDOnews Ekbis",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOODNva3dMMVhBT1cyN1ZIU3BuUXJwQ3FBS1djV0gzWl9Hd2pZTFFWX2hSNEl0OTFiN3ZTZi1tYVlwbzBMeVhQNEM5NU9xZGxQVGlUQWdQdU9pRmo2Z3lIWnNTN2FhdjlEQnlveXpwcWhQakZEbHkzVTBzVlNvSlVuQkFRVzhkVDJqdFdabUtxMWxYY3dEc3dFMXBOOGltRXEtVjFtWk1nQ3BNZFRFNS1rb1p1VFJuZ9IBuwFBVV95cUx"
+    },
+    "beasiswa bakti bca 2027 dibuka simak jadwal pendaftaran kategori dan syarat lengkapnya": {
+     "t": "Beasiswa Bakti BCA 2027 Dibuka, Simak Jadwal Pendaftaran, Kategori, dan Syarat Lengkapnya - Kompas.tv",
+     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcXJndzVmVzRIWG1hWVAySHBjSjFSamhrMldwWG9zM0d5bVZQaEFXWk5CN0Y1VGoxWDVGMS1LbUVOWG45MEYyTXgtM1VOcHh3QVdWb0p0bUNUcWxhY1pHa2dWZFptUGlucDhPNk1NRG1zVHhQaWc3Qk8yS1FlY0xUM25LdTNSYUFzREJQNm9TbXQwbmZES2wzaktCRGZxX0xDeUN5d1lJN19JazU4THZrMzEzNzZpMjc2QW5fanl0a2J"
+    },
+    "beasiswa bakti bca 2027 resmi dibuka catat syaratnya untuk mahasiswa ptn di indonesia": {
+     "t": "Beasiswa Bakti BCA 2027 Resmi Dibuka, Catat Syaratnya untuk Mahasiswa PTN di Indonesia - Radar Surabaya",
+     "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPd0Fmd0xQazlMakRhNEYzR3ltclFhV0JIMEZEWHZ6cUVoMEREX09nVmVqZDRLZjF0OEJncHUwVzg0cTI2VXFHRXZLWkZjWXhzWF9nc3NUS3kxQ0lfd3piVXlsWWpGeGNiRXhVNmlnNmJvTjM0MkpNLTh5MF9PTlIzNFozdVNlQmRXQVdvQUhlRjZPa3VUWlM2dW1obmZ5WU5hSkg5X2hOc3lTTlY1c3o3S1daTlNGa0RCWXhmRlJEQWV"
+    },
+    "beasiswa bakti bca 2027 resmi dibuka komitmen cetak talenta muda untuk sdm indonesia yang unggul": {
+     "t": "Beasiswa Bakti BCA 2027 Resmi Dibuka, Komitmen Cetak Talenta Muda untuk SDM Indonesia yang Unggul - BCA.co.id",
+     "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMWhDQk9aa3FEa1UxSFBZYmdkVnNWNVlqY3ZXOXpvOFpsblRGUjczelhlQlI2NjRJcXhtczhOaUZhOUl2WWUxbXdDcXZzcDJUNDg5Y0xDWDBvR3RSLUhoN19aajBCWE9GRzlEc1BKVWVBN09Gd0k5ZVBfSVNndjV6aVZRd0hHMWduWlhGYVpPTVJndmVBbW15VUhCMl9RYmZZQ0wzM2NpSGRiMG5qY0IzR291bE52WWl6a0lWWjh0UFV"
+    },
+    "beasiswa bakti bca dibuka buat mahasiswa s1 ada subsidi ukt plus uang saku": {
+     "t": "Beasiswa Bakti BCA Dibuka buat Mahasiswa S1, Ada Subsidi UKT Plus Uang Saku - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUkJmY0tSdkFXVkJFek9jTWpLSHZmMDRDVXlQNHBjZ0dDaldEN2NPXzJIMVJOdEdOZldmMEtrdXU0Z3IxSHM4ay1vQkFIWDUxUWFRa0xFbFoyT1d5V042S0FIRWdGVzdiOUZSMzRGWFBwaWV6cUpfLVk3bmxRVHZDdW5McGVySjBzS2RnbGVwRjZldW4xazZNYXpmOWVHd1Y0RjBBYjhZOEJkVHk5ZC13akYwcVhaaUxLUF9n0gHAAUF"
+    },
+    "beasiswa bayan peduli 2026 dibuka ini timeline pendaftaran di universitas balikpapan": {
+     "t": "Beasiswa Bayan Peduli 2026 Dibuka, Ini Timeline Pendaftaran di Universitas Balikpapan - Arusbawah.co",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ09La1pfYjBqcHFaQXZTMDB0aUtlYzJLYllUbmhJVzRvZFlGWHJxQXhZN2JmY0ZJSmFvU0xnZS14QWJoWW5YWjFyMngzX3NTMTN0Yjg4QnZGMEYtcEJuZnhsb2Q0YURhOTRjNFJIZ3pQSFViTUpEYWthWHNTN0pFMDdkdFZsM2J6TVI5eE5yWl9KUFNyVWxSc2RnSzh2aFJLOVEybV9LVi1YLU1VVlVCN0NyRTlaQQ?oc=5"
+    },
+    "beasiswa baznas kota semarang masih dibuka cek syarat dan cara daftar": {
+     "t": "Beasiswa Baznas Kota Semarang Masih Dibuka, Cek Syarat dan Cara Daftar! - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS2w2V1Jjalg5akh2MzI1WC0xempPQmxiV0NUZXM3bldzSTZYYjNFOXVkU0lYOHlMR1ZQNDZiSTdwTU40UTlia05XaDV0QlN1N3V1TDBmd2NUOEN6clZUZld6ZUVXaVA3bk5PS2YxTnA0aEJsRi1tUzZkOG1JcG90OGRCcU1rbVNESTFsdHc5aGxMbmozc2VxQjJmV18yZ3JTTExqbmFJRno4bVJrc01oYTEybFFlWE92d1BVWFNMVlc"
+    },
+    "beasiswa bintan 2026 2027 dibuka bupati roby ini untuk meringankan biaya kuliah": {
+     "t": "Beasiswa Bintan 2026-2027 Dibuka, Bupati Roby: Ini untuk Meringankan Biaya Kuliah - kepripedia.com",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdEVqbV92N21jckZWMFNBLS1mWWJsOHRGenBhb2lOdHNnVHpIbzhSUXAya19NSVlEaTNjMHZlM1ZKLTkyb0oxclNEaV9BZVI0MTUyZkpJMWtVR3RlcGJRZ2NhZmtobGtpUnlHamdWanYxTDNJM2lLcTRXYS1VdnZsejhWemh0Z2ZyTTB2bTZyTjlxek5xc0hDd3gwMEFTUU82SzJRa1RR?oc=5"
+    },
+    "beasiswa bukty dompet dhuafa dibuka untuk bantuan ukt mahasiswa yatim ptn": {
+     "t": "Beasiswa BUKTY Dompet Dhuafa Dibuka untuk Bantuan UKT Mahasiswa Yatim PTN - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVmZ2UDJFekhGSnQxbmhRMEJ4SGhZSHpRbzR4NmlCc3NNeWpSR2ZhbVFyYWdTWlZCQXhDcUdORDVicWV6WGhiV21sQzFEVHpPRHNBYkdlNS1BeFRTMFRqZzdLMV9XSHBfTnY2eFY4MmJNUTYzYlVHVjZvVF8yeVZ1NDIzRnl3YkxGZW9HYms2Mnk1RmZkelpuLWdRTHptZw?oc=5"
+    },
+    "beasiswa dalam negeri yang buka hingga september 2026 buruan daftar": {
+     "t": "Beasiswa Dalam Negeri yang Buka hingga September 2026, Buruan Daftar! - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSFRZaDRVOXp1a1Y0b2J0bUxpRi05bk9KWWdZV0M3WW9QXzVRV1JRZzNQT2RweDdPYzdqc0NIUHFnRVBnMGh3ODdwNmVVY0VQN0IyYU9NanJQQWxjNjRBdHBJeTJjOW51MEVwT3YzbVV2Y2hMVHg1QzF2dWVJUVdnNFdxeWhPOXBDaDVGYV9SdTRhMnpkTmVNZ0tOV0ZsOHA3R0hGeTcxU09TTWNjcEhVOWF1a0lHYkxYQ3FyRGVDeGt"
+    },
+    "beasiswa dana abadi diponegoro 2026 bantuan ukt undip untuk mahasiswa aktif": {
+     "t": "Beasiswa Dana Abadi Diponegoro 2026, Bantuan UKT Undip untuk Mahasiswa Aktif - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTlIyRXUxSWFEaW84Z3RNUTBlWF9qQ1pFdXNpTWpiMG9mMUg2WHJfcjR2QUZ5MG5iZS1vOUV4VktGY3JnVTk5RE50Zm5DbnFNdzhWTFNvUnNMUGc3QWk1RnVwOERMZEM2LWVEVG9LOGswMTVkQ1lRX1BUa1BkWUw0VVRTaFdyaUFTUkJJcXJiSTBEQ082M2NsUHM1eklINFBDLVE2dFZVUnhvYUpQdXNGR3hxTHNJVkZvT0hSQtIBwgF"
+    },
+    "beasiswa dana abadi ub jadi dukungan mahasiswa untuk terus melangkah": {
+     "t": "Beasiswa Dana Abadi UB Jadi Dukungan Mahasiswa Untuk Terus Melangkah - Prasetya UB",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN3VTZXlyYUZha0hZbmJrQWJCR2dXMkxJV3dFOTZ1d2pxaTJTZ2RGZUJkNzlVOGZIYVg4aFBkYlNJQ0xCVGN0NlJ5bC12SGRndXlua1c1TFhQTFQ5UTdfODVTeVgxRFVINnJieDBvM29rTzRfdXc0YVg3cENkeDFyVUUtdEF5d0VTalhqQ1FWc2N4dE5YM1BkblBaUQ?oc=5"
+    },
+    "beasiswa generasi berkah 2026 dibuka bantuan rp7 juta hingga kuota 400 mahasiswa": {
+     "t": "Beasiswa Generasi Berkah 2026 Dibuka: Bantuan Rp7 Juta hingga Kuota 400+ Mahasiswa - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGJoWVB6LUsxaVlFMzJEeDBtLWZORS1zQk5Uclk3dVdYQTIwWjRxQzdXcDJHQ01rMkgtX01QUDNKYlRXQXQ3WFFRSTAwbGxXeUNhNmpQRTZBQ0UwV1U2MmFWeVBsMlN5QlJoSmdqdkFDYk5odm5zM1NZTmVKVy1ULUJFZGZTZ0NHbFpsbmh2TC1Ib0VFeEVYVXBsRmkxemxiZHNXb1J5VWptN3hUT3Qxc3BjLVA4UWJWVE51RFBqRHl"
+    },
+    "beasiswa gresik 2027 dibuka untuk 1 000 mahasiswa bantuan rp3 5 juta per semester": {
+     "t": "Beasiswa Gresik 2027 Dibuka untuk 1.000 Mahasiswa, Bantuan Rp3,5 Juta per Semester - Surya.co.id",
+     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTE9VWk9VaGJ4eXlKMnZmRjVrNGdaWVYzemtBUEtOa0wzbjktVzlkVU8wVkRwbzQ3TGZMc2hfc2V4MjVWaXhQUnAtdzdWcmVPemE1bmpPb0sySGNaZ1EzelFscXByckFnVTNrdjB1QkpQRl9BSXk0bWdLYW9naVd0djV6SXIzaHlzbTQtYW1Nc0F4ZW5uQWN0S1FmaFo4MUN6bjFZei1UbGxmcVFfbENMc2dNVkRNdW1EM2FuRGVpTHV"
+    },
+    "beasiswa kse 2026 untuk mahasiswa teknik dibuka simak syarat dan cara daftarnya": {
+     "t": "Beasiswa KSE 2026 untuk Mahasiswa Teknik Dibuka, Simak Syarat dan Cara Daftarnya - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWEQwZVdsNnp4X0RHMENWbFpKWmNLdGd2YWo0X3FSclJPNnNsakQweXE0Rkw4Q2w5dC1jWTFTMlRUWUpqM3JoblhkQkV5TmdRbEVkMUpwVk1QY1MxaThmbHpocDEtRWlrXzVJMWZ2dVYzS2ZpUXhDOVpYVmFDR0F6NTJxWWtpR3g3M2FIa2VIbXV4RS1NcURVZFNxMHR2VDFCSUJhdUtaUUdGRE1mX09pTXNuU3B0cXVZaWk4eC1KZHg"
+    },
+    "beasiswa luar biasa periode 13 untuk mahasiswa s1 itb dibuka tak ada syarat ipk": {
+     "t": "Beasiswa Luar Biasa Periode 13 untuk Mahasiswa S1 ITB Dibuka, Tak Ada Syarat IPK - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUnQtSng0SkVFemNrRnNHM21nOThhSWUxTDZjeFZaNXRyMy1IWFNteERSSGJ2dHFVZjJfVmV2LUFDWlJfejk4Qmc4SV9Zak9NZ1dSU1pyRldYdDVZcHJhSTJmdGNvUGFjV0JiUWxtcUtFaEM2ekgzWXVFMnY1OWVIRWJ1X2QzN2ZsQ2RHUTVJcUxHS3IxN25SeXVyeWRlbHZWZEg0UlBkeE9ackpuMkVkdWVuRzlZdk0yZFB6d3J0LTV"
+    },
+    "beasiswa masa depan jakarta 2027 dari baznas dibuka infonya di sini": {
+     "t": "Beasiswa Masa Depan Jakarta 2027 dari BAZNAS Dibuka, Infonya di Sini - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdEl4MC15VVZEZ19QdVpfQzdZNlNBXzlIelhqcW5Xb2VWaU5oZ0lnVk10LUxBNDRIUHhscG9wbzNVVXVwaXJXNFRQLTBDeGxHZVlWZFJVZEc0MFRnc085TzR4bUtqVVJoYkJka3o0QzlsNFJKRGs3QkZVVF9MZG9zRnRoMGtQLW1yVklmQ0lKcU80SUh3bkUxZndUeVpMRElBd3Z3ODVINzl3cHEyOHRDM2I5Rml1N2FEc3JZdmZNTFd"
+    },
+    "beasiswa masa depan jakarta 2027 dibuka sediakan 3 600 kuota untuk mahasiswa": {
+     "t": "Beasiswa Masa Depan Jakarta 2027 Dibuka: Sediakan 3.600 Kuota untuk Mahasiswa - gebrak.id",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNVliWHN6OXRBZ0JBbE81dmE2dUlNNXJieEE1cFdRLS1xYXNPTkxGNnNIMHNLM2wzZ3JuY0V5SzdNT0hPUVlNVU51dEJaNnh2bnNmeVdDaG5sVXpBZW9ZaW9ZYjJsdEFBREt6b1hRQ2sta0Z4MkpocGkxd0tXOVZpQTFQM2ZMWm11VmVXNV96TDJvUlJiV2tQdUsxRjdKd1NVMVphMEFvdHJwMWxCRUs2NQ?oc=5"
+    },
+    "beasiswa masa depan jakarta baznas 2027 dibuka 16 november mahasiswa d3 hingga s1 bisa daftar": {
+     "t": "Beasiswa Masa Depan Jakarta BAZNAS 2027 Dibuka 16 November, Mahasiswa D3 hingga S1 Bisa Daftar - Pojoksatu",
+     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQUYwWnRqbkRtUEJGU2Iya2d5ZEFKVFU0QU5jNEdiNTRwVV9oTDllaV9NdVJtT1hTNElNQXNTMmd6ZjRUbU51XzQ3R291aWZMaWVGeXlwck5FWWhLdTUwSkk2c2ExNWotT2t6S2FkQTM4N2tJRWpaMVJaSWluSk16eFI5WklNN1g5V0c5c19RQnBETDhKanJQTkgxcVpROExnRzdXdlNmVlc5X0l3SHVYa0hYRUdpSUtHNWcxX0NB?oc"
+    },
+    "beasiswa masa depan jakarta baznas 2027 dibuka mahasiswa d3 s1 daftar": {
+     "t": "Beasiswa Masa Depan Jakarta BAZNAS 2027 Dibuka, Mahasiswa D3-S1 Daftar! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVlpfX3VHNDdmbElib2sxbFl6LXhkd2pVWUJWOWtKQWV1NWJiNERqeWlRZGJCZkpfS0hkZWRmS2xlTVdYZ25BaEUtYzlRbTczSThFTDl4NDAtMkdmdXA2dnotbjNvcGZLb2lzZ3U4ZkxrUUI4aWltRVhOX1kwQjZvMEQ0dFpEX25Vcy1yQ3RxSVg5X1l2SjlicXhTQ051ZDNWWTRLajVFdEFlTW1wVUNyYklHWDXSAboBQVVfeXFMUGg"
+    },
+    "beasiswa mdj 2027 baznas dki jakarta resmi dibuka simak syarat dan alur seleksinya": {
+     "t": "Beasiswa MDJ 2027 BAZNAS DKI Jakarta Resmi Dibuka, Simak Syarat dan Alur Seleksinya - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON2xkYWpPLWwwQkUxRkNCbE93S1JoZy1SeEwwdVpRal8td2N3SW5Kb3RmemV0NDMtdTFwVGtLU2puNWxpZGsxN0hPVEVVTThQZGhzbjduQjRmNWhoOGlaUFFfUmlIZC11OExmeWhkUHpaUzlKaF92Q0UtSDBPUHFraWF6NDN0TDNxNkltZmd6TWZJRzhiZ2tPNkhsdGk0SjVacnkxeTlYRkFEZw?oc=5"
+    },
+    "beasiswa mdj scholarship 2027 dibuka cek syarat dan cara daftarnya": {
+     "t": "Beasiswa MDJ Scholarship 2027 Dibuka, Cek Syarat dan Cara Daftarnya - BeritaSatu.com",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWFhFTUYwUDMzNnl4aUhHVnJyRnlXMzBWR0FGanozMVBrTWs0bE12S1dXMW5FUFFUVllqM01fRE1ydmc5aGkzWTVYOE9tYnU3UUVpaHNIZ3ZfV1lwN0YtVVZCY0l2b2d6TWRsVFBmbHctci12dGJJWnRzOFFtUlcxY1ZkSWw1LWc2QjQ3cEdaQk8xOHJFMmQ0Skl2ZXlGN192RHNtMHJtUGQ2X21JZ3REaGpwUQ?oc=5"
+    },
+    "beasiswa pemapan 2027 dibuka untuk mahasiswa cek ketentuannya kumparan com": {
+     "t": "Beasiswa PEMAPAN 2027 Dibuka untuk Mahasiswa, Cek Ketentuannya - kumparan.com - Kumparan.com",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObUFPYXAtbWtkZlcwQTlJNnY0NXRQN1pfNnBkSzZJSmJnSTlKMVU4N1puaFRRZmFvRXg1LVhfVW5vanIwZzkwcmpaUDFBS05LQVkzaWw3Nlcta2lmMHBxWXVDWElZRXZ4aW1JcXBfT2k0LVFYc0lfZkVkQkU0QXVJVEtUSWhmdkFENk9XLUdRM003T0dkYUtzdmxoOFFUU3M3WUtDVFdHb2IwV2It0gG0AUFVX3lxTE16U3BzMlZ0Rkt"
+    },
+    "beasiswa produktif baznas semarang 2027 dibuka cek syarat dan cara daftarnya": {
+     "t": "Beasiswa Produktif BAZNAS Semarang 2027 Dibuka, Cek Syarat dan Cara Daftarnya - Tribunnews.com",
+     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaElyNzB0d1pWdEJHNWN6dnh4aHJRQ2tPMnFIMDFiSlR2QzZkTHRsZzlSaXdtakRRR2pLeU9KcUlyLU1zNDZKdmxKdTJoMU5iem5qV2k3MUhTT2lwU2JfWTZDSHltUGFZM2lZOTZoUnV0Vm5TMWx2cl9jdmNaSXVsM0llR1J3NW15eEZxV0VpcFc4VjJLSWd0SXY2OFd0MjZMZUVUWmFKNnZLX2VMalYtUE5BTFFheUV1UXlKRUVMRQ?"
+    },
+    "beasiswa teladan 2027 dibuka gratis kuliah plus dapat uang saku": {
+     "t": "Beasiswa Teladan 2027 Dibuka, Gratis Kuliah Plus Dapat Uang Saku! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZGdHY0gwNlFoa0NZNkJYcVlRRzdSZldQOWV5YkRYYmhEaDFnUHdvci1vMzNaYU84YmFxb3lTRlhVTTcxcnRIcGNSc19vWU1nTHBlR3VRLVF1UWlCSkVmMWxMUEdLR2pMQmRGcndjdDJab2NkajNKWm9fX0puWEJtQUxXR1dja3p3VUt0Vk1oeW4zT0VIZzJNVGZiRG5MNDJfNDV0WFdDT0luQWxp0gGyAUFVX3lxTE9KZFNmWEZ0MDh"
+    },
+    "beasiswa teladan cohort 2027 dibuka simak syarat pendaftarannya": {
+     "t": "Beasiswa TELADAN Cohort 2027 Dibuka, Simak Syarat Pendaftarannya - SINDOnews Edukasi",
+     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQy11d3V3RGdjdmNvVG5zamQzTEFkUGwwcXdkVTMxX2R5QXdQa2QyTzJ5bDJYS0xpbTdLSUF4QzFhajRtWGZiNC1QdGdFMFdhWDVCUUwtN3dvWS0zWlhtVS1RQ0NtRkItT1NqdXFKNUZzUmhacEVZaHhhTW1lUGtBNXhRcjN0VHFsbUoxMVRLVlk5c0NSYXY1ay1POTMxbF9LblRBbG9pQ19VYzJMVnRONHQyclJRcHc1bHNfRE96XzZ"
+    },
+    "bekali soft skill uad dan bsi serahkan beasiswa 250 juta": {
+     "t": "Bekali Soft Skill, UAD dan BSI Serahkan Beasiswa 250 Juta - News UAD",
+     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTnNwcmlQZzdzOTd6MmhpVDJ2N2QtWXJjakxqeVJVYVhNalZ1ZkRqTlloM1Y5NXUtRjkwOV9NblpyUDhicjRlMGkwaEM0azMzc2JmMjhPMXlyczRoUmd3VHpIak9SQ0o0eDRzOWxMSEl1MlpkdGI1VEhGU01rbTRYc3hSZE90YzQ?oc=5"
+    },
+    "berkat beasiswa sarjana alvin bayar ukt tanpa bebani orang tua": {
+     "t": "Berkat Beasiswa Sarjana, Alvin Bayar UKT Tanpa Bebani Orang Tua - Radar Magelang",
+     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd19TQzBjR09iVzNEUDBHSWItYWVIdzRjUlhRZ3dqMmVka1NJOHlDTXZkVURtend0bVA3ZmhmOXNVWld4VXkxRTc4TGdZX1hxa2R5dmkwY0VVb2lBa2V3azl6MlFXVmxRZjVjRk8zQllEMVR5RVNZNGRSRnNtXzRaek9GOVMyU2hDTHJsUlU2NWE3SDZFanR5bElwblJVcHBVQmRsY0x6dVp1Q3lxQXVHSmZlU19DYmZBSHfSAb8BQVV"
+    },
+    "biaya kuliah di binus university international 2026 ada cicilan dan beasiswa": {
+     "t": "Biaya Kuliah di Binus University International 2026: Ada Cicilan dan Beasiswa - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPckRXalU4RjdlXzdVNDFDWTJzek5HZlVDY0lIN0hHOXFLZ0NzeDNNYjNnSGZhVWZzQktSLWUxNWl6UV9WbVNzdWYxWFZNTTZJc0pEN05xejZ4M0hVc20zOUVkZHhRUWtpQWZyVFhVdGRqWHJzMWNzc2o2R0FMbFZ4ZTB4YmhXbUtVcktzdlJYLVJHX0o4a0x3alBqU1pSS2R3U2FJbnhHaGNkTHpScTBjR2xIRURubmtqTWhEVFlOeEx"
+    },
+    "cegah mahasiswa putus kuliah yapi bogor tambah kuota beasiswa jadi 339 paket": {
+     "t": "Cegah Mahasiswa Putus Kuliah, YAPI Bogor Tambah Kuota Beasiswa Jadi 339 Paket - Radar Bogor",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUm5mZktjZ2U2elJHcFdqX3FzM3ZGaVFpNjk3OHkxakJHcmxtSGluUjlwMk9nMGM4cmpTMTYta0xnX3F3T2Q4eFAxWW9na1AtUXhkeGc3SGFySnZJVWpzS1Vaci1sZ0ZhSnFoSzlFbjB1a0pmREplcC1pWElRV2VsYmVuaWs0NlloaXVhbjdDazdjOHA2d2NxVlZFTTNzX2NLcnhfTFdwOElOcDY0THV3c2VyQnlBRlFmVWNhc0ZobmI"
+    },
+    "cek syarat beasiswa ukt genap 2027 undip bisa dapat rp950 juta": {
+     "t": "Cek Syarat Beasiswa UKT Genap 2027 Undip, Bisa Dapat Rp950 Juta! - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSlJDVDR3aUI2d2VfUmFLc3RWS3I0QTlWM1BIdHVlX09nMk1TOEhXbTFEZlhlVmFZU0lOVlFaRjhZWXp5SGJsQ0xubGxlTE9vTjRmY2tMSjRYWU1wd1c3X0pRSVJ2amVoMDV2Mm5QbVVnbmd1SjV2a0t2R2l4cHQtMWQ1QjE1eWdhamJWU0FNN3BsaU5PdTI3V1U0V21JVU9zUEE2YUJNV0ozVGx1ZFVzMnhaeFRGVFZSNmZtSA?oc=5"
+    },
+    "cetak talenta unggul beasiswa bakti bca 2027 kembali dibuka": {
+     "t": "Cetak Talenta Unggul, Beasiswa Bakti BCA 2027 Kembali Dibuka - RM.ID",
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbDV3bDFYNkJZZW9kc3RPQkY1QUJQTlpmdDZ6UG9NeE5Dai1LR1NzWWswTTIxd0JQdERlWmMwblJhb1ltbl91TDdkd2M3ZHdjNmN2dGRYNVc1SmZlRncwbTU1cW1GY1R4NGJQdTg5NFhiajVneVI4NHVfN1ZHWXRSQzJkOFEyR0JwUlZiX3lCa28wckR5VEVCT0RhV3ktdTVDVXVTOUtlTmZKNmM?oc=5"
+    },
+    "djarum beasiswa plus 2026 2027 resmi dibuka cek syarat dan jadwal pendaftarannya": {
+     "t": "Djarum Beasiswa Plus 2026/2027 Resmi Dibuka, Cek Syarat dan Jadwal Pendaftarannya - Kompas.tv",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc2t4WFFHZmphUnBUZ3B6MGx5SzJBTGtMV1lrUE9tOG0zSGlwbVg1VHhpb0VIVkgyN21adXA5V2FtaDJXeE5CR2xuWkhMNm92UE9IcG1EV1FFY2dyeHFTWEhGVm41MTU3TjJpX2xWcndrVzFSWDhoM295Vnc0eGVXZXRwaEU5Z0JyQnMzM3ZhSHVHZk9PVi02MjFhc25yNkxNQnJyS3BuRC1BamxVeFgtWGYyd2JlLS1yX1pzdmZEalo"
+    },
+    "dprd dorong beasiswa pekanbaru bisa diakses sejak semester pertama": {
+     "t": "DPRD Dorong Beasiswa Pekanbaru Bisa Diakses sejak Semester Pertama - RRI.co.id",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNWd6TEhrNHRnaUUxYlk3bEc3enR0WUU1UHJOWk5YRWV3bFpPcEkzNUxzbXRESEd6emwyc1NwaEdHWGRfa3JfbElYTzdMTXJiQjZtNHZLUHQxMVJQV1MxYWlld240X0hCZUFFQlZPLWxfMVk1NWJQMjV3STRfNE5vUVhaSVlLQy1SbkFSSFpNWlFyV0tWQmhwZnFPUWw0aWIwRVpPRGlaeW5lS3F3Z1dSNA?oc=5"
+    },
+    "ini daftar 16 beasiswa di unsri intip yuk": {
+     "t": "Ini Daftar 16 Beasiswa di Unsri, Intip Yuk! - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd1B6Vkt4WlI4ZDFxV3RMbEJvUzdna3l1cWEzam1zN2lSczdScXV5ZWhSZ2RYc29BM0x6UGZwd1BZTk0xTVh2QlY0S1M2OVJzdm9sVTQ3YUxKOUNzOHRyUmJHZVlQODJpMW9xT3ViU2dtWmlRZ0Z3ZmliVUhvNmV4ZnVzYUZPbWdLbE5VRDZxYy1jelVINGR0Tml1ZHRCdkdL?oc=5"
+    },
+    "jangan lewatkan pendaftaran beasiswa kip tahun 2026": {
+     "t": "Jangan Lewatkan! Pendaftaran Beasiswa KIP Tahun 2026 - UIN Sulthan Thaha Saifuddin Jambi",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPekkySGFlRzFHbXlsemliRHZGNFhuU3BuNTZSSVdOMXE1NFdkSkJlZjNZd1pzQktjYnJ0bnlxYVJYeVFhTEdmRVBLcE9ReVhHT01XSE1MX0xjWDg4bnVZbzJBbVNwTjcweVJPR2s1b0dyMjdYajEtcVBCNGhGcUx1OQ?oc=5"
+    },
+    "kemenkes buka beasiswa s1 kedokteran ke jepang gas daftar": {
+     "t": "Kemenkes Buka Beasiswa S1 Kedokteran ke Jepang, Gas Daftar! - detikcom",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcGszZE00cUdtTVR3RzZULUVCT2pGamhRd1VtMmd2S011Rm83ZjNBbzBUQm9fS2xZX05wc2Riek5Qd1dlTjZBNTZLWHMxczJfcE1uSTlNcmxiZlo2VjFxTks0eUNiZmFOZWZXZDFib1pxRlJuRFY2ZG0xcTZHb3RvVmxOUF9qanZsczhzVGh5aV9KM2lieW9vOG54TklEMDZjdnNLetIBqgFBVV95cUxOZTNkVU8wZ2ZzQUs4eUZOSkF"
+    },
+    "kesempatan kuliah di amerika serikat beasiswa global ugrad 2027 dibuka untuk mahasiswa indonesia": {
+     "t": "Kesempatan Kuliah di Amerika Serikat! Beasiswa Global UGRAD 2027 Dibuka untuk Mahasiswa Indonesia - Pojoksatu",
+     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR25IbUw3UGRTYnBWOTlMWGM4RHQ1d3dQUkJFVXhwbVdMOFpfOUQxYlR2aXlrWE5nRU5YRDVRZU9PQWNXa0dvUFlobjhBX2lvOVZLTkNXRmNIVFFORUN4WlFhS1RBQ0R0enRwYi1IZzdmcVR6Z184a0oxbXF2RzU5N3dsdTJjRElYQlhvUzV5bFFvQ0VKeklxeU1UTFdyNlBZUU9xMkU4bk9nekluT0l0a2ZGWm5ZNWRNU2U2MDN3Zmd"
+    },
+    "ketua komisi iii dprd kalteng khawatir anggaran beasiswa pemprov 2027 tak cukup": {
+     "t": "Ketua Komisi III DPRD Kalteng Khawatir Anggaran Beasiswa Pemprov 2027 Tak Cukup - Berita Sampit",
+     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaGYxX0N1NGdzVEZZMGVBLUtNTGhmcERHZVBCa1oxWjRERGxPMHVXb3pPNkhYWm1vVFR3YklmZmFzS2REVU9weGU2LV9NTkRGTVlCVEFMcVo3VkVDME55SDZndVozY1ZFVEZaVmdNcFljNzhsVUNMQWdZSzhiWDZRV1I5bUZqRzlqRktMSUpQVGRNeEhvanNhQ1VwYmxHWVIzOHJnWWJieEtLaXpwVnNTeG9oMG93TWs?oc=5"
+    },
+    "kuliah s1 gratis beasiswa semen indonesia batch 3 2026 dibuka ini syarat dan cara daftarnya": {
+     "t": "Kuliah S1 Gratis! Beasiswa Semen Indonesia Batch 3 2026 Dibuka, Ini Syarat dan Cara Daftarnya - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTDVEaHN2Mm55M2lZNEoxMmQxN1M2UTRBNTE2ZFFleXZEX2dzWnVMeVlncjhQYjJhRVd1OFloNWNJSmk3ZHFTRVJqTzlmdjVzcU91dHFmTVE5RHctbXRjRlNGSDRDTHV4aENmUXY3cW5xSkRiQmc0OTFOcXJLcVdBY1J1Tkh1ZFp1STQ1UEZ4T1JINWI3TElIRTdNLVYxcWZRbWpKWmNxZDdhWDJaRm91Y1c3bGJkOEFYWWlzZE1GRzN"
+    },
+    "mdj scholarship 2027 baznas dibuka ini syarat kuota dan jadwalnya": {
+     "t": "MDJ Scholarship 2027 BAZNAS Dibuka, Ini Syarat, Kuota dan Jadwalnya - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN05uSVNBMXBvUEdtQ09pY000bWRrS3dhQzgyc1RTYmN0OWlXWjZNbGd4bVhBSHhucTlXMExWU1pEenpQSlZYOWJ4eXdDQmlJMUJzbVlLdWxxMWYycDJlOUEtaUhmdXJqWV9PdWdpcnpjTFpfSWRtRk9kOFFzdy1FVlRDMVVxcDBhNTJfN2h0ZjVvd1JXTmdTem1aQ0JLVVVLSVVqeE1BMUNXRmhGVkVZQmFYTldEZjZOclViZ2JCR24"
+    },
+    "mdj scholarship 2027 dibuka untuk 3 600 lebih mahasiswa jakarta pendaftaran gratis sampai 6 desember lewat dana zakat ba": {
+     "t": "MDJ Scholarship 2027 Dibuka untuk 3.600 Lebih Mahasiswa Jakarta, Pendaftaran Gratis Sampai 6 Desember Lewat Dana Zakat BAZNAS DKI - Zona Jakarta - Zona Jakarta",
+     "u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPa1Y2cDVHUko4OC1SYVJIOFlTRTcyN3c5QWVrWGVNbWpxX3E4RlBQM3hnMVdYemN0S3ZNUGlMTmdHZHRydmhaNnVfaTE0ZzZ0a2t1ZG04Q2pVUWdqTEp3cVM5WmhSSkxXOGF6aVVJMWNLbXRlMHRYUlBQNmUtUHhMSjlrWk45eEJmcnJsWUdXMGF3UmE3ei1nblJWbGo3V2JhbWw5NDZJbGMyMGxCQVM3VFBhWWRvS29TX0dnQ3VEYjY"
+    },
+    "open recruitment beasiswa karya salemba empat universitas cendrawasih ta 2026 2027": {
+     "t": "Open Recruitment: Beasiswa Karya Salemba Empat, Universitas Cendrawasih TA 2026/2027 - revolusinews.com",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVWxkOGlXY3pYZFBsT3lYdnBNNGFxVUlTRVRoSVdGZmpFX1oxcWVSVVN1WkJNN3BtVFhDNEFNZjFxWmppa3ZtWmNMNlJnbnN1T1VVUHd5eGo3dUtJWkxzckgyX2VoZXBxdU5jcjBXVHRlOWNJTGttVFRPRTVkLXEtdDE1Rmx4RTdFRnZEbHVILTR2NnVhTDVlcEZzOE5WYXJTMENhQmlXVVRWemVf?oc=5"
+    },
+    "pemkot madiun siapkan beasiswa kuliah penuh syaratnya ipk 3 5": {
+     "t": "Pemkot Madiun Siapkan Beasiswa Kuliah Penuh, Syaratnya IPK 3,5 - Radar Madiun",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLVNxeWVHMldseloxYmhMMG9EUjBIR1FVelI5TTYzNk0zSFNBWWYtTnhJNGsxa1FTZmI1ZG4zTnM1Sks3OTA3c3VuWE52dENQR0FIQ2t1NjNzWjljb3k5Nnk2Q3BMVG43dFI4TDdPR0xjUGNiZmNYYldEMW05RTl2ZDZlSTdNVnZEbWZXYldaaFZOckRMTFB3dHZDc3NxVGp5QUVYcFBueG9fUHJaZWgzYnFuRXN4Z9IBuwFBVV95cUx"
+    },
+    "pendaftaran beasiswa bakti bca 2027 dibuka simak syarat kategori fasilitas dan cara daftar": {
+     "t": "Pendaftaran Beasiswa Bakti BCA 2027 Dibuka: Simak Syarat, Kategori, Fasilitas, dan Cara Daftar - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQc0hfU2ktREg4T2x5NGxkN1E1aXVDY0paWlNGTDJFaEp3T3loa2NRaWowSTdiY3JFTEZ3cUliV1RMb1lZQW1Rbmw1aXV0c2w2X1BmVUJGd0xLZHdpWE92X2p2T0lGUVVoX2tLZDlqaVpfRmhFUFdaUGJ2eXg4aUxnUUdLLTMwYWlZem1iMUNtV185LWJfYXF5aHNualo4eEVjNmxQSS13Vy02ck9iV0VrMmVERjVpUzFqbFFDUllxMW9"
+    },
+    "pendaftaran beasiswa bakti bca 2027 resmi dibuka apa saja syarat dan manfaat yang didapat": {
+     "t": "Pendaftaran Beasiswa Bakti BCA 2027 Resmi Dibuka, Apa Saja Syarat dan Manfaat yang Didapat? - Olenka",
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTXdOcVpxdUlTTEFnYnN3cXBTRGFPY1RMYV8xT0FkYkkxa3RtcW1zSWx1TmZzQzZZTzJMYWhXRWJLcUtjX29HbVV1TWlmNmI0cTB1bXJvOFdCek00a1hXc0lRX2FTTW1XX2xCNU0tTjJOX09BdW56SEVaeF8xOXRxRkZFU2pwQVptcUNlcm05NE5DY3lMU3lDbGVWSTRTdnotYjNVX2RrYWNOa3fSAbABQVVfeXFMUFFHbDhjY2FQTHV"
+    },
+    "pendaftaran beasiswa kepemimpinan teladan 2027 dibuka ini 10 pilihan ptn nya": {
+     "t": "Pendaftaran Beasiswa Kepemimpinan TELADAN 2027 Dibuka! Ini 10 Pilihan PTN-nya - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWDcyQTlqOGd5Z1haVkkwQkhOdlAxbHZpbVZFLUVjUWdxNnhSUnpVd2xFeFFpdXNmWGVORjRQSnZGVGhvblV3ZzlvZ2hOb2NaNndlVDdLcTF4ejJscUh3b1JVQVhQVUpuX0FRb0oxdElxV251U1BIQnJXVC03UUxjWUh2WE1KWDFhWTJoYjFjN25aT240MkVuZUhSdlpKdldLOEZYRGhFaVZHRU5EVkU0TFE3UmphYjFBZTI0TnFWODB"
+    },
+    "pendaftaran beasiswa pemapan 2027 resmi dibuka hingga 22 november 2026": {
+     "t": "Pendaftaran Beasiswa PEMAPAN 2027 Resmi Dibuka Hingga 22 November 2026 - eduinsights.id",
+     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQzY4QkdzQVVVeDFfclVnbm1EMUdRV05yWE15SG5rcE90RjlhbXhfMnZmUTZVSjZvUEJHd0lsTlZpSDRXbmdsN0paZXNIQkRIWXJUVG42cklvejhHQTJlVHRGZU8tZ2hncXVNR0RrQ05QcXNGamlnOW91dEVhZmQ0dWIyZk0yLUVOTjI1SkpwSVVDWUJxVHRGNUVR?oc=5"
+    },
+    "pendaftaran beasiswa sehat kemenkes 2026 diperpanjang cek syarat dan cara daftarnya": {
+     "t": "Pendaftaran Beasiswa SEHAT Kemenkes 2026 Diperpanjang! Cek Syarat dan Cara Daftarnya - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTmxqc0hDVG1UWHdZckxFbHNZalRJektBc2Y5cUJ1MVB4VHN5cFF1eklLYnkxeWVHLVJUZ1dfMDBzR1E2OVp3T3lpeUZkVnotbkIzZjRSN2ZKM0xHcTJXMlRaM3QtVUl6TUhjbEo2OF9VZWZLcjdxbHJsN3VJeTFRS1JzekZSWmx2UFBUQ3FTczRKOW1HSFBYYVotenBpdlQtOU5pUXdSalRqYl85UlNja2N6Z01jeGpvRVZCbkI2enF"
+    },
+    "pendaftaran beasiswa teladan 2027 dibuka ini link nya": {
+     "t": "Pendaftaran Beasiswa Teladan 2027 Dibuka, Ini Link -nya - Medcom.id",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdXRtN0RZNHViSlZSNjVjODl0aFhYSnBacWhoM1BPN2RDWDR3bGhxRzNyVnoxRW5pLWdHVFBqaFEtWTFaQTh3S3NoSVYwZkFDT1dmLWFPdnc1eWF3VmZKOHVlcF9iU2p4V1V4a09NTTdob1pQbHQxVC1rQVJ6M1dlM0swdXNNYzZJMkJqNC0wZnpSTTk5VnJWbVpTVlNMT3J6QWJaM0ZMdXozNlR3SkpaMQ?oc=5"
+    },
+    "pendaftaran beasiswa teladan cohort 2027 dibuka catat syaratnya": {
+     "t": "Pendaftaran Beasiswa TELADAN Cohort 2027 Dibuka, Catat Syaratnya - jurnas.com",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMnVCcUFKVUFtRVNCb1JDSDBtdUJDSTJ0WjJVNmx4Sm1FVzMyc1dhUVpYRFFTOVpwdmgyMUZveTBhVVFYRDlzY0lwdmFQUFRwMEZXOE04amRCYk9Xa2poS1VrOTlRc1c1aWEtNkVSOW9SSmxUWnp2ZnQxUW9ZbHhCYnVIZzVid25KRmd2MGxQdExQY0MxNmlSWXNIMzJ0SGJDSGc?oc=5"
+    },
+    "pendaftaran masih dibuka yuk daftar beasiswa produktif baznas kota semarang ini syaratnya": {
+     "t": "Pendaftaran Masih Dibuka! Yuk Daftar Beasiswa Produktif BAZNAS Kota Semarang, Ini Syaratnya - BAZNAS Kota Semarang",
+     "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObUMxU3RoQVMxN3VXR3VZbkhpWjIyRk5TbkRSeHpsd1RCUmVhbE5qUkpjeDdrWEp5M29KQkNmQ3Q3OV9VUWJfbl9tcVZoNjZOQ1JrRVRKcEFyNTR1SWlYQ3RPaXMwUkUzbkZUM25nYmVrZnM3WFQ3UGpnSzlzZTBTWnR2ejdHYWM5aG1MRWNnSkpsQXRPNnJGcWhtaUEyTjVHTEZlWG94Rzg3QVBLdUs4dWEtTU43SWVUTUZ0UlYzaU9"
+    },
+    "pmb uir 2026 2027 resmi dibuka beasiswa tahfiz al qur an universitas islam riau": {
+     "t": "PMB UIR 2026/2027 Resmi Dibuka, Beasiswa Tahfiz Al-Qur’aN - Universitas Islam Riau - UIR",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVWtNSXROV2dIZzNaS29YcVQwQzl0eXlBM05SSUFVZFJ0dGhweG5hVjFVYzRId0ZDN0RWeDNMQVRfdFZGaVRHeDFXQk5nemJjODRJYXRaZXRrQWs0QVZKVHJhM2p5WlBKZW5KTVgza3AydFBMblRGbkNEWUNSaVhkeER2VC1OdmpPNUZrWXFxQkVTQk5LZ1JLLQ?oc=5"
+    },
+    "program beasiswa 2027 dprd pekanbaru dorong berikan sejak semester pertama": {
+     "t": "Program Beasiswa 2027, DPRD Pekanbaru Dorong Berikan Sejak Semester Pertama - CAKAPLAH.com",
+     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSEE1WWM2akQ4SEhJcXdTSjdKSlRNakQ5Vmt0Nlp5V0RrRE5sR1gxNWhoSVBfUkxMc2VfaXM3UHd5YW1mLWswb29RNGNoRG9KelhyV0JrektsMXdkekRHVVNSVm9aYkwxb2pzRFBBU0pTNzBDWV9MN2ZYNlBkME45aUlhcHJjbEdITUtoRVkzd3dBQVcyRFFpWUhVb2MxV2pGeGxpT19odFY2dWJvc041bXFueVdwYkhRYm1tb29LRWJ"
+    },
+    "rekomendasi beasiswa untuk mahasiswa tahun 2027 ada bantuan ukt dan uang saku": {
+     "t": "Rekomendasi Beasiswa untuk Mahasiswa Tahun 2027, Ada Bantuan UKT dan Uang Saku - Akurat.co",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTWluaEU3V3VaRUVGaGlQdEN2NC1fNVEzb1ppaFdvMkdJakh0TzhJVDNQQmxMTFFGc2taM0hiQUFPZWRVX1E4WWNyek5BdXY3SlNPclB1VVE5SmYxWHdaaVlfbjZCSHlWQ3pMRlVwSXZ0QkZ5SUJDUzdIQXhCX1ZGUEl2NVdiLXhRd3FURjRVbG93Q1RFUEVHY2k0ZzVGQkxzRVlaVjBzSGZpWXVtb2FhQ293TQ?oc=5"
+    },
+    "rincian biaya kuliah unitri malang ta 2026 2027 tawarkan beasiswa bebas spp full pikiran rakyat com": {
+     "t": "Rincian Biaya Kuliah UNITRI Malang TA 2026/2027, Tawarkan Beasiswa Bebas SPP Full! - Pikiran-Rakyat.com",
+     "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPc0swQ0FvLTcxOWVXZTVWN0hqLUtpMWFQcjNmam5zQy1JSDlYTThPblltV3lfallQYUoyN2xvZF9hVTZld0NaLWF6Tl9qNkx5OWxWaU51RGlXUGNqVEhrQ3V0Y3NXMGNZVFJWbDJ6U1MtVjdxNFlOeHlUWFlkMF9sdGNYNVlFX3lxbmRreGYyQm44ckxCTXpFQ0dpYmxxa0JydVAtOFZuWDhPTk9RY3ZEZG5MVTlGbnNlTlVUdWZLTTg"
+    },
+    "simak syarat beasiswa teladan 2027 tanoto foundation bagi mahasiswa": {
+     "t": "Simak Syarat Beasiswa TELADAN 2027 Tanoto Foundation Bagi Mahasiswa - RRI.co.id",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNGZNZFJxZzRRVDkzanZfTGNjR0t6OW1jX2RkRjYtNGMzdTNzVjZYUTlRai1LLUdvck5FSUpqcXB2WG1UTFNMVFFja3doNzB2ZFYzYkhCWmM2aXZBd2tGOWFWVkpLdU9rX3p6UDZjYS0zSl9xZWxhZ3ByNzFjUHRQejM3SXVJbXFHNks2czNBMlVUTGZvZHp3Y0kyMFhxWDFp?oc=5"
+    },
+    "yapi tambah kuota beasiswa jadi 339 paket demi cegah mahasiswa putus kuliah": {
+     "t": "YAPI Tambah Kuota Beasiswa Jadi 339 Paket demi Cegah Mahasiswa Putus Kuliah - detikNews",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMlp6NV9aMUNPX2Eta2MzUWRTNW5XS0JLWF9Rak5ka1BSd2RyVWkwMXlzLUhIN3IzQjc5TnluTHJUbUc4TGpqVnBLR2FTZDFCUUlvVzRCVXlhQU1Ca0kxd3ZsenhYRVBmc1Nhc0pUVjZMWGphU2plZjdQdHpPYjI2c3E4OE9IeEVWeTVRN3d3d01XaUNyOVdVb1l6ZktpS1d2dWtYUXlaLVRZcTVuLXVaVWM0Z0pBQdIBuwFBVV95cUx"
+    }
+   },
+   "status": 200
+  },
+  "ub": {
+   "error": "HTTP 403"
+  }
+ }
+}

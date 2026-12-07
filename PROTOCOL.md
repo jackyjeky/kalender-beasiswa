@@ -2,6 +2,8 @@
 
 Dijalankan otomatis tiap **Senin 19.00 WIB**. Dua pekerjaan: **memverifikasi** yang sudah ada, dan **mencari program baru** yang belum masuk daftar.
 
+Lapis pertama berjalan tanpa laptop: `.github/workflows/watch.yml` + `watch.py` memeriksa sumber tiap **Senin & Kamis 19.00 WIB** dan membuka issue kalau ada halaman berubah atau berita baru. Sebelum mulai, baca issue terbaru — daftar berita di sana sudah tersaring kasar dan bisa menghemat beberapa pencarian.
+
 ## Aturan yang tidak boleh dilanggar
 
 1. **Jangan mengarang tanggal.** Tanggal hanya masuk kalau tertulis di sumber resmi penyelenggara atau pengumuman kampus.
