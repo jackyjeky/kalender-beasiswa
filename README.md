@@ -6,6 +6,8 @@ Satu file HTML, tanpa dependensi. Buka `index.html` di browser mana pun.
 
 **Versi online:** https://jackyjeky.github.io/kalender-beasiswa/
 
+![Blok rekomendasi](docs/rekomendasi-390.png)
+
 ## Cara membaca
 
 Bagian **"Mulai dari sini"** mengurutkan program berdasarkan bisa-tidaknya didaftar sekarang:
@@ -41,3 +43,15 @@ Simulasi jadwal tanpa menunggu: tab **Actions** → *Pantau beasiswa* → **Run 
 - Tanggal yang bertanda "perkiraan" berarti panitia belum menerbitkan jadwal resmi; angkanya diambil dari siklus tahun sebelumnya.
 - Data terakhir diperiksa 7 Desember 2026 dan perlu diperbarui tiap kali ada pengumuman baru.
 - Snapshot (`watch/snapshot.json`) disimpan di repo supaya pemeriksaan berikutnya bisa membandingkan. Jangan dihapus — kalau hilang, satu putaran berikutnya hanya jadi baseline baru.
+
+## Uji
+
+```bash
+pip install -r requirements.txt
+python check.py            # cek longgar setelah data diperbarui
+python tests/test_reco.py  # uji urutan rekomendasi + lebar 320px
+```
+
+| | |
+|---|---|
+| ![Desktop](docs/rekomendasi-desktop.png) | ![Label baru](docs/label-baru.png) |
