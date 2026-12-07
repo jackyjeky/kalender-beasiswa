@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalender Beasiswa — Dzaky</title>
+<style>
+  :root{
+    --bg:#0e131f; --panel:#161d2c; --panel2:#1c2436; --line:#28324a;
+    --txt:#e7edf7; --muted:#8b9cb6; --dim:#5d6d87;
+    --blue:#4da3ff; --green:#3ddc97; --amber:#ffc65c; --red:#ff7b7b; --violet:#b98cff;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    background:var(--bg); color:var(--txt);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+    line-height:1.55; padding:28px 18px 90px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1080px;margin:0 auto}
+
+  /* ---------- header ---------- */
+  header{display:flex;flex-wrap:wrap;gap:22px;align-items:flex-end;justify-content:space-between;
+         padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:24px}
+  h1{margin:0 0 4px;font-size:27px;letter-spacing:-.5px;font-weight:700}
+  .sub{color:var(--muted);font-size:13px}
+  .sub b{color:var(--txt);font-weight:600}
+  .hero{text-align:right}
+  .hero .n{font-size:38px;font-weight:750;letter-spacing:-1.5px;line-height:1;color:var(--amber)}
+  .hero .n small{font-size:14px;font-weight:600;letter-spacing:0;color:var(--muted);margin-left:4px}
+  .hero .lbl{font-size:12px;color:var(--muted);margin-top:6px;max-width:280px}
+  .hero .lbl b{color:var(--txt)}
+
+  /* ---------- timeline strip ---------- */
+  .strip{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 14px;margin-bottom:8px;scrollbar-width:thin}
+  .chip{
+    flex:0 0 auto;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+    padding:9px 13px;min-width:132px;cursor:pointer;transition:.15s;
+  }
+  .chip:hover{border-color:var(--blue);transform:translateY(-1px)}
+  .chip .d{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .chip .t{font-size:13px;font-weight:600;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:190px}
+  .chip .c{font-size:11px;margin-top:3px;color:var(--dim)}
+
+  /* ---------- rekomendasi ---------- */
+  .reco{background:linear-gradient(180deg,#141d2e,#121826);border:1px solid var(--line);
+        border-radius:14px;padding:18px 20px 8px;margin-bottom:20px}
+  .reco h2{margin:0 0 3px;font-size:15px;font-weight:700;letter-spacing:-.1px}
+  .reco .lead{color:var(--muted);font-size:12.5px;margin:0 0 14px}
+  .reco .lead b{color:var(--green)}
+  .rk{display:grid;grid-template-columns:26px minmax(0,1fr);column-gap:12px;row-gap:2px;
+      padding:14px 0;border-top:1px solid rgba(40,50,74,.7)}
+  .rk .n{grid-column:1;grid-row:1;width:26px;height:26px;border-radius:8px;background:var(--panel2);border:1px solid var(--line);
+         display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--muted)}
+  .rk.first .n{background:rgba(61,220,151,.14);border-color:rgba(61,220,151,.35);color:var(--green)}
+  .rk .body{grid-column:2;grid-row:1;min-width:0}
+  .rk .nm{font-size:14.5px;font-weight:650;letter-spacing:-.1px}
+  .rk .nm em{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;white-space:nowrap;
+             color:var(--blue);background:rgba(77,163,255,.12);padding:2px 7px;border-radius:99px;margin-left:7px;vertical-align:2px}
+  .rk .why{font-size:12.5px;color:var(--muted);margin-top:3px}
+  .rk .act{grid-column:2;grid-row:2;display:flex;align-items:baseline;gap:10px;margin-top:5px}
+  .rk .act .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .rk .act a{font-size:12px;font-weight:600;color:var(--blue);text-decoration:none}
+  .rk .act a:hover{text-decoration:underline}
+  .rk.skip{opacity:.42}
+  .reco .foot{font-size:12px;color:var(--dim);padding:11px 0 8px;border-top:1px solid rgba(40,50,74,.7)}
+
+  /* ---------- toolbar ---------- */
+  .toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0 18px}
+  .seg{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:3px;gap:2px}
+  .seg button{
+    font:inherit;font-size:13px;font-weight:600;background:transparent;color:var(--muted);
+    border:0;padding:6px 14px;border-radius:6px;cursor:pointer;transition:.15s;
+  }
+  .seg button:hover{color:var(--txt)}
+  .seg button.on{background:var(--panel2);color:var(--txt);box-shadow:inset 0 0 0 1px var(--line)}
+  .spacer{flex:1}
+  .btn{
+    font:inherit;font-size:13px;font-weight:600;cursor:pointer;padding:8px 15px;border-radius:9px;
+    border:1px solid var(--line);background:var(--panel);color:var(--muted);transition:.15s;
+  }
+  .btn:hover{color:var(--txt);border-color:var(--dim)}
+
+  /* ---------- calendar ---------- */
+  .calhead{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+  .calhead h2{margin:0;font-size:16px;font-weight:650;min-width:170px}
+  .nav{display:flex;gap:6px}
+  .nav button{width:32px;height:32px;border-radius:8px;border:1px solid var(--line);background:var(--panel);
+              color:var(--muted);font-size:15px;cursor:pointer;line-height:1}
+  .nav button:hover{color:var(--txt);border-color:var(--dim)}
+  .grid{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;background:var(--panel);
+        border:1px solid var(--line);border-radius:12px;padding:8px}
+  .dow{font-size:11px;color:var(--dim);text-align:center;padding:5px 0;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
+  .day{
+    position:relative;min-height:56px;border-radius:7px;padding:6px 6px 4px;
+    font-size:12px;color:var(--muted);background:transparent;cursor:default;
+    border:1px solid transparent;transition:.12s;
+  }
+  .day.void{opacity:.25}
+  .day .num{font-variant-numeric:tabular-nums;font-weight:600}
+  .day.today{background:#1e2a44;border-color:var(--blue);color:var(--txt)}
+  .day.today .num::after{content:" · hari ini";font-size:9px;color:var(--blue);font-weight:600}
+  .day.inwin{background:rgba(77,163,255,.055);border-color:transparent;cursor:pointer;color:var(--txt)}
+  .day.inwin.has{background:var(--panel2)}
+  .day.has{cursor:pointer;color:var(--txt);border-color:var(--line);background:var(--panel2)}
+  .day.has:hover{border-color:var(--blue);transform:translateY(-1px)}
+  .day .marks{display:flex;flex-wrap:wrap;gap:2px;margin-top:4px}
+  .mk{width:6px;height:6px;border-radius:50%}
+  .mk.exchange{background:var(--blue)} .mk.nasional{background:var(--green)} .mk.kampus{background:var(--violet)}
+  .mk.soft{opacity:.45}
+  .day .tag{font-size:9.5px;line-height:1.25;color:var(--muted);margin-top:2px;
+            overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+
+  /* ---------- legend ---------- */
+  .legend{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:11px;font-size:12px;color:var(--muted)}
+  .legend span{display:inline-flex;align-items:center;gap:6px}
+  .legend i{width:8px;height:8px;border-radius:50%;display:block}
+  .legend .sep{flex:1}
+  .legend .note{color:var(--blue);cursor:pointer;font-weight:600}
+  .legend .note:hover{text-decoration:underline}
+  .legend .note.plain{color:var(--muted);cursor:default;font-weight:400}
+  .legend .note.plain:hover{text-decoration:none}
+
+  /* ---------- cards ---------- */
+  .cards{display:grid;gap:12px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:16px 18px;transition:.15s}
+  .card:hover{border-color:#33405c}
+  .card.saved{border-color:#2c5c48;background:#131f1a}
+  .card.applied{border-color:#2f4a6b;background:#131a26}
+  .top{display:flex;gap:14px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+  .name{font-size:16px;font-weight:680;letter-spacing:-.2px;margin:0}
+  .org{font-size:12.5px;color:var(--muted);margin-top:2px}
+  .right{text-align:right;white-space:nowrap}
+  .dl{font-size:13px;font-weight:650;font-variant-numeric:tabular-nums}
+  .left-days{font-size:11.5px;color:var(--muted);margin-top:1px}
+  .pill{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;
+        padding:3px 8px;border-radius:99px;margin-bottom:7px}
+  .pill.buka{background:rgba(61,220,151,.13);color:var(--green)}
+  .pill.segera{background:rgba(255,198,92,.14);color:var(--amber)}
+  .pill.perkiraan{background:rgba(77,163,255,.13);color:var(--blue)}
+  .pill.tutup{background:rgba(255,123,123,.12);color:var(--red)}
+  .meta{display:flex;flex-wrap:wrap;gap:16px;margin-top:11px;font-size:12.5px;color:var(--muted)}
+  .meta b{color:var(--txt);font-weight:600}
+  .meter{display:inline-flex;gap:2px;vertical-align:middle;margin-left:5px}
+  .meter i{width:9px;height:9px;border-radius:2px;background:#2b344a;display:block}
+  .meter i.on{background:var(--amber)}
+  .meter i.on.hi{background:var(--red)}
+  details{margin-top:11px;border-top:1px solid var(--line);padding-top:9px}
+  summary{cursor:pointer;font-size:12.5px;color:var(--blue);font-weight:600;list-style:none;user-select:none}
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"▸ ";font-size:11px}
+  details[open] summary::before{content:"▾ "}
+  details ul{margin:9px 0 0;padding-left:18px;font-size:12.5px;color:var(--muted)}
+  details li{margin-bottom:4px}
+  details li b{color:var(--txt);font-weight:600}
+  .fit{margin-top:10px;font-size:12.5px;color:#c9d6e8;background:var(--panel2);border-left:2px solid var(--blue);
+       padding:8px 12px;border-radius:0 7px 7px 0}
+  .warn{margin-top:9px;font-size:12px;color:var(--amber);background:rgba(255,198,92,.08);
+        border-left:2px solid var(--amber);padding:7px 11px;border-radius:0 7px 7px 0}
+  .actions{display:flex;gap:8px;margin-top:13px;flex-wrap:wrap}
+  .actions a,.actions button{
+    font:inherit;font-size:12.5px;font-weight:600;text-decoration:none;cursor:pointer;
+    padding:7px 13px;border-radius:8px;border:1px solid var(--line);background:var(--panel2);color:var(--txt);
+    transition:.15s;display:inline-block;
+  }
+  .actions a:hover, .actions button:hover{border-color:var(--blue)}
+  .actions a.go{background:var(--blue);color:#06101f;border-color:transparent}
+  .actions a.go:hover{filter:brightness(1.12)}
+  .actions button.on{background:rgba(61,220,151,.15);border-color:var(--green);color:var(--green)}
+
+  /* ---------- excluded ---------- */
+  .excl{margin-top:38px;border-top:1px solid var(--line);padding-top:22px}
+  .excl h2{font-size:15px;margin:0 0 4px;font-weight:650}
+  .excl p.lead{color:var(--muted);font-size:13px;margin:0 0 14px}
+  .excl .row{display:flex;gap:12px;font-size:13px;padding:9px 0;border-bottom:1px solid rgba(40,50,74,.55)}
+  .excl .row:last-child{border-bottom:0}
+  .excl .row b{flex:0 0 190px;font-weight:600}
+  .excl .row span{color:var(--muted)}
+
+  footer{margin-top:34px;color:var(--dim);font-size:12px;line-height:1.7}
+  footer b{color:var(--muted)}
+  .empty{color:var(--muted);font-size:13px;padding:28px;text-align:center;border:1px dashed var(--line);border-radius:12px}
+
+  @media(max-width:620px){
+    .hero{text-align:left} .hero .n{font-size:30px}
+    .day{min-height:46px;padding:4px} .day .tag{display:none}
+    .excl .row{flex-direction:column;gap:3px} .excl .row b{flex:none}
+    .name{font-size:15px}
+  }
+  @media print{
+    body{background:#fff;color:#000;padding:0}
+    .toolbar,.strip,.actions,.nav,.chip{display:none}
+    .card,.grid{background:#fff;border-color:#bbb;break-inside:avoid}
+    .name,.meta b,details li b{color:#000} .org,.meta,details ul{color:#333}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div>
+      <h1>Kalender Beasiswa</h1>
+      <div class="sub">Dzaky Afandi Tsaqif · Teknik Informatika UB · data dicek <b>7 Desember 2026</b></div>
+    </div>
+    <div class="hero">
+      <div class="n" id="heroNum">–</div>
+      <div class="lbl" id="heroLbl">memuat…</div>
+    </div>
+  </header>
+
+  <div class="strip" id="strip"></div>
+
+  <section class="reco">
+    <h2>Mulai dari sini</h2>
+    <p class="lead">Urutannya bukan berdasarkan gengsi, tapi <b>yang paling dekat</b> dan <b>paling bisa kamu daftari sekarang</b>.</p>
+    <div id="recoList"></div>
+    <div class="foot" id="recoFoot"></div>
+  </section>
+
+  <div class="toolbar">
+    <div class="seg" id="viewSeg">
+      <button data-view="cal" class="on">Kalender</button>
+      <button data-view="list">Daftar</button>
+    </div>
+    <div class="seg" id="filtSeg">
+      <button data-f="all" class="on">Semua</button>
+      <button data-f="buka">Buka</button>
+      <button data-f="segera">≤ 60 hari</button>
+      <button data-f="tanpa-english">Tanpa tes English</button>
+    </div>
+    <div class="spacer"></div>
+    <button class="btn" id="btnIcs">Unduh .ics</button>
+    <button class="btn" id="btnPrint">Cetak</button>
+  </div>
+
+  <section id="calView">
+    <div class="calhead">
+      <h2 id="calTitle">—</h2>
+      <div class="nav">
+        <button id="prevM" aria-label="Bulan sebelumnya">‹</button>
+        <button id="nextM" aria-label="Bulan berikutnya">›</button>
+        <button id="todayM" style="width:auto;padding:0 10px;font-size:12px">Hari ini</button>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="legend">
+      <span><i style="background:var(--blue)"></i> pertukaran</span>
+      <span><i style="background:var(--green)"></i> nasional</span>
+      <span><i style="background:var(--violet)"></i> kampus</span>
+      <span><i style="background:var(--blue);opacity:.4"></i> jendela perkiraan</span>
+      <span class="sep"></span>
+      <span class="note plain" id="calNote"></span>
+    </div>
+  </section>
+
+  <section id="listView" style="display:none">
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section class="excl">
+    <h2>Yang saya sengaja tidak masukkan</h2>
+    <p class="lead">Bukan karena tidak bagus — karena syaratnya tidak cocok dengan posisimu sekarang. Ini daftar supaya kamu tidak membuang waktu mengulanginya.</p>
+    <div id="exclRows"></div>
+  </section>
+
+  <footer>
+    <b>Sumber:</b> setiap tanggal diambil dari pengumuman resmi penyelenggara atau halaman kampus. Tanggal yang ditandai
+    <span style="color:var(--blue)">perkiraan</span> berasal dari siklus tahun sebelumnya, bukan janji tahun ini — selalu buka
+    tautan resminya sebelum menyiapkan berkas.<br>
+    <b>Status tersimpan</b> di browser ini saja (localStorage), tidak dikirim ke mana pun. Kalau ganti browser, centangannya hilang.<br>
+    <b>Terakhir diperbarui:</b> 7 Desember 2026.
+  </footer>
+</div>
+
+<script>
+/* ============================================================
+   DATA
+   confidence: 'pasti' | 'perlu-cek' | 'perkiraan'
+   deadline  : tanggal pasti (YYYY-MM-DD) atau null
+   from/to   : jendela perkiraan kalau deadline null
+   effort    : 1-5, seberapa banyak birokrasi (bukan seberapa sulit diterima)
+   english   : 'none' | 'itp' | 'ibt' | 'det'
+   ============================================================ */
+const DATA = [
+  {
+    id: 'ugrad',
+    name: 'Global UGRAD 2027–2028',
+    org: 'AMINEF · US Department of State',
+    cat: 'exchange',
+    deadline: '2027-01-12',
+    deadlineLabel: '11 Jan 2027, 23:59 EST',
+    confidence: 'pasti',
+    benefit: 'Fully funded 1 semester di AS: kuliah, tiket, living cost, asuransi',
+    effort: 3,
+    english: 'itp',
+    fit: 'Sudah kamu lewati — IISMA yang dipilih. Sejak itu jalur ini tertutup dua kali: niatnya sudah tidak ada, dan ITP-nya juga belum kamu punya.',
+    req: [
+      'WNI, usia di atas 18 tahun per 1 Agustus 2027',
+      'Mahasiswa S1/D4 aktif, punya sisa minimal satu semester setelah program',
+      'Transkrip nilai (IPK tidak harus tinggi, tapi harus stabil)',
+      'Dua esai: satu tentang diri, satu tentang rencana kontribusi',
+      'Kemampuan bahasa Inggris — TOEFL ITP atau prediksi diterima',
+      'Surat izin/rekomendasi dari kampus'
+    ],
+    note: 'Batas 23:59 EST = 12 Januari 11:59 WIB. Portal menutup otomatis, tidak ada perpanjangan.',
+    link: 'https://globalugrad.smapply.us/prog/student_application/',
+    info: 'https://www.aminef.or.id/grants-for-indonesians/fulbright-programs/fellowships/global-undergraduate-exchange-program/'
+  },
+  {
+    id: 'astra',
+    name: 'Astra1st 2027',
+    org: 'PT Astra International Tbk',
+    cat: 'nasional',
+    deadline: '2027-01-30',
+    deadlineLabel: '30 Jan 2027',
+    confidence: 'perlu-cek',
+    benefit: 'Beasiswa + program pengembangan 5 bulan + proyek perbaikan nyata di perusahaan',
+    effort: 2,
+    english: 'none',
+    fit: 'Birokrasi paling ringan di daftar ini. Kalau kamu memang mau pengalaman industri, ini jalur tercepat — tapi cek dulu syarat semesternya.',
+    req: [
+      'Mahasiswa S1 aktif — sumber berbeda menyebut semester 4 & 6, ada juga yang menyebut 5 & 7',
+      'IPK minimal (biasanya 3.00)',
+      'Aktif organisasi',
+      'Formulir online + unggah transkrip dan CV'
+    ],
+    note: 'Tanggal 30 Jan 2027 muncul di pemberitaan, tapi halaman resmi Astra menyebut semester 5 & 7. Buka career.astra.co.id dan pastikan kamu memenuhi syarat semester sebelum menyiapkan apa pun.',
+    link: 'https://career.astra.co.id',
+    info: 'https://career.astra.co.id'
+  },
+  {
+    id: 'iisma',
+    name: 'IISMA 2027',
+    org: 'Kemendiktisaintek',
+    cat: 'exchange',
+    deadline: null,
+    from: '2027-01-15', to: '2027-03-05',
+    deadlineLabel: 'Perkiraan Jan–Mar 2027',
+    confidence: 'perkiraan',
+    benefit: 'Fully funded 1 semester: kuliah, tiket, living cost, asuransi',
+    effort: 4,
+    english: 'det',
+    fit: 'Target utamamu. Penghalangnya cuma satu dan keras: skor bahasa Inggris. TOEFL ITP tidak diterima — harus iBT 78, IELTS 6.0, atau Duolingo 100.',
+    req: [
+      'Semester 4 atau 6 saat mendaftar',
+      'IPK minimal 3.00',
+      'TOEFL iBT 78 / IELTS 6.0 / Duolingo 100 — ITP tidak diterima',
+      'Lolos seleksi internal Universitas Brawijaya lebih dulu',
+      'Motivation letter, CV, transkrip, surat izin'
+    ],
+    note: 'Panduan resmi 2027 belum terbit saat data ini dikumpulkan. Duolingo English Test (~USD 65) adalah jalur termurah untuk memenuhi syarat skor — jangan ambil ITP untuk IISMA.',
+    link: 'https://iisma.kemdikbud.go.id',
+    info: 'https://iisma.kemdikbud.go.id'
+  },
+  {
+    id: 'kse',
+    name: 'Beasiswa KSE 2027–2028',
+    org: 'Yayasan Karya Salemba Empat',
+    cat: 'nasional',
+    deadline: null,
+    from: '2027-02-01', to: '2027-03-31',
+    deadlineLabel: 'Perkiraan Feb–Mar 2027',
+    confidence: 'perkiraan',
+    benefit: 'Bantuan biaya pendidikan per bulan + pembinaan dan jaringan alumni',
+    effort: 3,
+    english: 'none',
+    fit: 'Cocok secara teknis (semester 2–6). Satu syaratnya perlu kamu perhatikan: tidak boleh sedang menerima beasiswa lain — sekarang kamu belum, jadi ini kesempatan.',
+    req: [
+      'Mahasiswa aktif S1/D4, semester 2 sampai 6',
+      'Tidak sedang menerima beasiswa dari pihak lain',
+      'Transkrip nilai dan surat keterangan aktif',
+      'Surat rekomendasi dari kampus',
+      'Esai dan formulir di beasiswa.or.id'
+    ],
+    note: 'Kuota tambahan 12–22 November 2026 sudah ditutup — itu khusus semester 7 Teknik Mesin/Elektro/Automation, jadi bukan jalurmu. Daftar reguler biasanya Februari; pantau Instagram @beasiswa_kse.',
+    link: 'https://kse.or.id/beasiswa/',
+    info: 'https://beasiswa.or.id'
+  },
+  {
+    id: 'bi',
+    name: 'Beasiswa Bank Indonesia (GenBI) 2027',
+    org: 'Bank Indonesia · via Kemahasiswaan UB',
+    cat: 'nasional',
+    deadline: null,
+    from: '2027-03-01', to: '2027-04-30',
+    deadlineLabel: 'Perkiraan Mar–Apr 2027',
+    confidence: 'perkiraan',
+    benefit: 'Rp1.000.000 per bulan + komunitas GenBI (pelatihan kepemimpinan, literasi kebanksentralan)',
+    effort: 3,
+    english: 'none',
+    fit: 'Nilainya besar untuk birokrasi yang sedang. Jalurnya lewat UB, jadi kamu bersaing di lingkup kampus dulu, bukan nasional langsung.',
+    req: [
+      'Mahasiswa aktif S1, biasanya semester 2–6',
+      'IPK minimal 3.00',
+      'Tidak sedang menerima beasiswa lain',
+      'Bersedia aktif di komunitas GenBI',
+      'Berkas diunggah lewat pengumuman Kemahasiswaan UB'
+    ],
+    note: 'Jadwal tiap wilayah berbeda karena dikoordinasikan kantor perwakilan BI setempat. Pantau kemahasiswaan.ub.ac.id, jangan cuma situs pusat.',
+    link: 'https://generasibaruindonesia.com/beasiswa',
+    info: 'https://kemahasiswaan.ub.ac.id'
+  },
+  {
+    id: 'djarum',
+    name: 'Djarum Beasiswa Plus 2027/2028',
+    org: 'Djarum Foundation',
+    cat: 'nasional',
+    deadline: null,
+    from: '2027-04-01', to: '2027-06-30',
+    deadlineLabel: 'Perkiraan Apr–Jun 2027',
+    confidence: 'perkiraan',
+    benefit: 'Rp1.000.000 per bulan selama 1 tahun + pelatihan soft skill dan karakter',
+    effort: 3,
+    english: 'none',
+    fit: 'Sasaran utamanya mahasiswa semester 4 — tepat posisimu Februari 2027. Seleksinya panjang (tes tulis dua tahap + wawancara), tapi tidak menuntut bahasa Inggris.',
+    req: [
+      'Mahasiswa semester 4 (S1) saat mendaftar',
+      'IPK minimal 3.00',
+      'Aktif berorganisasi — ini yang paling dinilai',
+      'Transkrip, CV, surat keterangan aktif',
+      'Tes tulis online, tes tulis offline, wawancara'
+    ],
+    note: 'Siklus 2026/2027 dibuka 8 April–10 Juni 2026. Tahun ini biasanya bergeser sedikit; pantau djarumbeasiswaplus.org sejak awal April.',
+    link: 'https://www.djarumbeasiswaplus.org',
+    info: 'https://www.djarumbeasiswaplus.org'
+  },
+  {
+    id: 'bu',
+    name: 'Beasiswa Unggulan 2027',
+    org: 'Puslapdik · Kemendikdasmen',
+    cat: 'nasional',
+    deadline: null,
+    from: '2027-07-15', to: '2027-08-31',
+    deadlineLabel: 'Perkiraan Jul–Agu 2027',
+    confidence: 'perkiraan',
+    benefit: 'Bantuan biaya pendidikan sesuai kategori (S1 dalam negeri)',
+    effort: 4,
+    english: 'none',
+    fit: 'Nilainya tidak sebesar yang lain, tapi tidak butuh bahasa Inggris dan tidak butuh organisasi. Cocok sebagai cadangan kalau yang lain tidak jadi.',
+    req: [
+      'Mahasiswa aktif D4/S1',
+      'Prestasi akademik atau non-akademik yang dibuktikan sertifikat',
+      'Esai dan rencana studi',
+      'Berkas administratif lengkap sesuai pedoman tahun berjalan'
+    ],
+    note: 'Siklus 2026 hanya dibuka 20–24 Agustus 2026 — jendelanya sangat pendek. Kalau memang mau ambil jalur ini, berkasnya harus sudah siap sebelum Agustus.',
+    link: 'https://beasiswaunggulan.kemendikdasmen.go.id',
+    info: 'https://beasiswaunggulan.kemendikdasmen.go.id'
+  },
+  {
+    id: 'ppa',
+    name: 'Beasiswa PPA Universitas Brawijaya',
+    org: 'Kemahasiswaan UB',
+    cat: 'kampus',
+    deadline: null,
+    from: '2027-02-01', to: '2027-03-15',
+    deadlineLabel: 'Perkiraan awal semester',
+    confidence: 'perkiraan',
+    benefit: 'Bantuan biaya pendidikan per semester',
+    effort: 1,
+    english: 'none',
+    fit: 'Paling sedikit syaratnya dari semua yang ada di sini. IPK 3.93 membuatmu kompetitif. Kalau mau satu kemenangan cepat, mulai dari sini.',
+    req: [
+      'Mahasiswa aktif, tidak sedang cuti',
+      'IPK sesuai ambang yang ditetapkan tiap periode',
+      'Tidak sedang menerima beasiswa lain',
+      'Surat keterangan aktif + transkrip + KHS'
+    ],
+    note: 'Dibuka tiap semester lewat pengumuman Kemahasiswaan UB. Jangan menunggu pengumuman di Instagram — cek langsung situsnya tiap awal semester.',
+    link: 'https://kemahasiswaan.ub.ac.id',
+    info: 'https://kemahasiswaan.ub.ac.id'
+  }
+];
+
+const EXCLUDED = [
+  ['DMH Academy 2026', 'Syaratnya follow 19 akun media sosial, komentar dan tag 5 teman, sebar poster ke 5 grup WhatsApp minimal 20 anggota, plus unggah twibbon ke tiga platform. Itu bukan seleksi beasiswa, itu kampanye pemasaran yang dibungkus seleksi.'],
+  ['Tanoto TELADAN 2027', 'Hanya untuk mahasiswa semester 1–2. Kamu sudah lewat. Pendaftarannya juga sudah tutup 7 September 2026.'],
+  ['LPDP', 'Untuk S2/S3. Relevan nanti setelah lulus, bukan sekarang.'],
+  ['Beasiswa yang butuh SKTM / KIP', 'Kamu tidak masuk kategori ekonomi prasejahtera, dan dokumennya tidak bisa dibuat asal-asalan.']
+];
+
+/* ============================================================
+   UTIL
+   ============================================================ */
+const MON = ['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
+const MON_S = ['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
+const DOW = ['Sen','Sel','Rab','Kam','Jum','Sab','Min'];
+
+const d = (s) => { const [y,m,dd] = s.split('-').map(Number); return new Date(y, m-1, dd); };
+const today = () => { const n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()); };
+const daysTo = (s) => Math.round((d(s) - today()) / 86400000);
+const fmt = (s) => { const x = d(s); return x.getDate() + ' ' + MON_S[x.getMonth()] + ' ' + x.getFullYear(); };
+const key = (x) => x.getFullYear() + '-' + String(x.getMonth()+1).padStart(2,'0') + '-' + String(x.getDate()).padStart(2,'0');
+
+const STORE = 'beasiswa_v1';
+let state = JSON.parse(localStorage.getItem(STORE) || '{}');
+const save = () => localStorage.setItem(STORE, JSON.stringify(state));
+
+/* tanggal efektif untuk pengurutan: deadline pasti, atau akhir jendela */
+const sortDate = (s) => s.deadline || s.to;
+
+function statusOf(s){
+  if (s.deadline){
+    const n = daysTo(s.deadline);
+    if (n < 0) return 'tutup';
+    if (n <= 60) return 'segera';
+    return 'buka';
+  }
+  if (s.confidence === 'perkiraan' || s.confidence === 'belum-diumumkan') return 'perkiraan';
+  return 'buka';
+}
+
+/* ============================================================
+   HEADER + STRIP
+   UGRAD sudah dicoret: jangan biarkan dia memimpin hitungan hari.
+   ============================================================ */
+const ACTIVE = DATA.filter(s => s.id !== 'ugrad');
+
+function renderHero(){
+  const upcoming = ACTIVE.filter(s => s.deadline && daysTo(s.deadline) >= 0)
+                       .sort((a,b) => d(a.deadline) - d(b.deadline));
+  const el = document.getElementById('heroNum');
+  const lbl = document.getElementById('heroLbl');
+  if (!upcoming.length){
+    el.textContent = '–';
+    lbl.innerHTML = 'Tidak ada tenggat pasti dalam waktu dekat. Lihat jendela perkiraan di bawah.';
+    return;
+  }
+  const n = daysTo(upcoming[0].deadline);
+  el.innerHTML = n + '<small>hari</small>';
+  el.style.color = n <= 7 ? 'var(--red)' : n <= 30 ? 'var(--amber)' : 'var(--green)';
+  lbl.innerHTML = 'menuju <b>' + upcoming[0].name + '</b><br>' + upcoming[0].deadlineLabel;
+}
+
+function renderStrip(){
+  const items = ACTIVE.filter(s => sortDate(s) >= key(today()))
+                     .sort((a,b) => d(sortDate(a)) - d(sortDate(b)))
+                     .slice(0, 7);
+  document.getElementById('strip').innerHTML = items.map(s => {
+    const exact = !!s.deadline;
+    const n = exact ? daysTo(s.deadline) : null;
+    const cls = statusOf(s);
+    const color = cls === 'segera' ? 'var(--amber)' : cls === 'tutup' ? 'var(--red)' : cls === 'perkiraan' ? 'var(--blue)' : 'var(--green)';
+    return `<div class="chip" data-jump="${s.id}">
+      <div class="d">${exact ? fmt(s.deadline) : 'jendela'}</div>
+      <div class="t">${s.name}</div>
+      <div class="c" style="color:${color}">${exact ? (n === 0 ? 'hari ini' : 'dalam ' + n + ' hari') : s.deadlineLabel}</div>
+    </div>`;
+  }).join('');
+  document.querySelectorAll('.chip').forEach(c => c.onclick = () => jumpTo(c.dataset.jump));
+}
+
+function jumpTo(id){
+  document.querySelectorAll('#viewSeg button').forEach(b => b.classList.toggle('on', b.dataset.view === 'list'));
+  document.getElementById('calView').style.display = 'none';
+  document.getElementById('listView').style.display = '';
+  const el = document.querySelector('[data-card="' + id + '"]');
+  if (el){ el.scrollIntoView({behavior:'smooth', block:'center'}); el.style.outline = '2px solid var(--blue)';
+           setTimeout(()=>el.style.outline='', 1400); }
+}
+
+/* ============================================================
+   REKOMENDASI
+   Skor = jarak hari + penalti kalau ada syarat yang belum kamu punya.
+   Tujuannya satu: yang bisa dikerjakan minggu ini muncul di atas.
+   ============================================================ */
+const WHY = {
+  astra:  'Tenggat paling dekat, tanpa tes bahasa Inggris. Cek syarat semester sebelum menyiapkan berkas.',
+  ppa:    'Birokrasi paling ringan dari semuanya. IPK 3,93 bikin kamu kompetitif.',
+  kse:    'Semester 2–6, tanpa tes bahasa. Kamu belum pegang beasiswa lain, jadi syarat itu lolos.',
+  bi:     'Rp1 juta/bulan, dan seleksinya lewat UB dulu — bukan bersaing nasional langsung.',
+  djarum: 'Sasarannya semester 4, tepat posisimu Februari 2027. Yang dinilai: keaktifan organisasi.',
+  iisma:  'Target utamamu. Tapi berkas tidak bisa diunggah sebelum skor DET 100 ada.',
+  bu:     'Tanpa tes bahasa dan tanpa organisasi. Jendelanya cuma beberapa hari saat dibuka.',
+  ugrad:  'Sudah kamu lewati karena memilih IISMA. ITP juga belum ada, jadi tertutup untuk sekarang.'
+};
+const TAG = { iisma: 'target utama' };
+
+function blockerOf(s){
+  if (s.english === 'det') return 'butuh DET 100 / IELTS 6.0';
+  if (s.english === 'ibt') return 'butuh TOEFL iBT 78';
+  if (s.english === 'itp') return 'butuh TOEFL ITP';
+  return null;
+}
+
+function renderReco(){
+  const rows = DATA.map(s => {
+    const b = blockerOf(s);
+    const skip = s.id === 'ugrad';
+    const days = daysTo(sortDate(s));
+    const tier = skip ? 2 : b ? 1 : 0;
+    return { s, b, skip, days, tier };
+  }).sort((a, b) => a.tier - b.tier || a.days - b.days);
+
+  document.getElementById('recoList').innerHTML = rows.map((r, i) => {
+    const s = r.s;
+    const tag = TAG[s.id] ? '<em>' + TAG[s.id] + '</em>' : '';
+    const when = s.deadline ? fmt(s.deadline) : s.deadlineLabel.replace('Perkiraan ', '');
+    const dleft = r.days <= 0 ? 'hari ini' : r.days + ' hari';
+    const why = WHY[s.id] || s.fit;
+    const block = r.b ? ' <span style="color:var(--amber)">· ' + r.b + '</span>' : '';
+    return `<div class="rk${i === 0 ? ' first' : ''}${r.skip ? ' skip' : ''}">
+      <div class="n">${i + 1}</div>
+      <div class="body">
+        <div class="nm">${s.name}${tag}</div>
+        <div class="why">${why}${block}</div>
+      </div>
+      <div class="act">
+        <div class="d">${dleft} · ${when}</div>
+        <a href="${s.link}" target="_blank" rel="noopener">Daftar ↗</a>
+      </div>
+    </div>`;
+  }).join('');
+
+  const blocked = rows.filter(r => r.b && !r.skip).map(r => r.s.name.replace(/ 20\d\d.*/, ''));
+  document.getElementById('recoFoot').innerHTML =
+    'Tertahan sampai skor bahasa Inggrisnya ada: <b>' + blocked.join('</b>, <b>') + '</b>. '
+    + 'Sisanya bisa kamu kerjakan tanpa tes apa pun. UGRAD sudah kamu coret karena memilih IISMA.';
+}
+
+/* ============================================================
+   FILTER
+   ============================================================ */
+let filter = 'all';
+function visible(s){
+  const st = statusOf(s);
+  if (filter === 'buka') return st === 'buka' || st === 'segera' || st === 'perkiraan';
+  if (filter === 'segera') {
+    if (s.deadline) return daysTo(s.deadline) >= 0 && daysTo(s.deadline) <= 60;
+    return false;
+  }
+  if (filter === 'tanpa-english') return s.english === 'none';
+  return true;
+}
+
+/* ============================================================
+   LIST
+   ============================================================ */
+function renderList(){
+  const items = DATA.filter(visible).sort((a,b) => d(sortDate(a)) - d(sortDate(b)));
+  const box = document.getElementById('cards');
+  if (!items.length){ box.innerHTML = '<div class="empty">Tidak ada yang cocok dengan filter ini.</div>'; return; }
+
+  box.innerHTML = items.map(s => {
+    const st = statusOf(s);
+    const stLabel = { buka:'Buka', segera:'Segera', perkiraan:'Perkiraan', tutup:'Tutup' }[st];
+    const n = s.deadline ? daysTo(s.deadline) : null;
+    const left = s.deadline
+      ? (n < 0 ? 'sudah lewat' : n === 0 ? 'hari ini' : n + ' hari lagi')
+      : 'tanggal belum pasti';
+    const marks = [1,2,3,4,5].map(i =>
+      `<i class="${i <= s.effort ? 'on' : ''} ${s.effort >= 4 ? 'hi' : ''}"></i>`).join('');
+    const eng = { none:'tidak perlu', itp:'TOEFL ITP', ibt:'TOEFL iBT', det:'Duolingo/IELTS' }[s.english];
+    const savedCls = state[s.id] === 'saved' ? ' saved' : state[s.id] === 'applied' ? ' applied' : '';
+
+    return `<article class="card${savedCls}" data-card="${s.id}">
+      <div class="top">
+        <div>
+          <span class="pill ${st}">${stLabel}${s.confidence === 'perlu-cek' ? ' · perlu dicek' : ''}</span>
+          <h3 class="name">${s.name}</h3>
+          <div class="org">${s.org}</div>
+        </div>
+        <div class="right">
+          <div class="dl">${s.deadlineLabel}</div>
+          <div class="left-days">${left}</div>
+        </div>
+      </div>
+
+      <div class="meta">
+        <div>Birokrasi <span class="meter">${marks}</span></div>
+        <div>Bahasa Inggris: <b>${eng}</b></div>
+      </div>
+
+      <div class="fit">${s.fit}</div>
+      <div class="warn">${s.note}</div>
+
+      <details>
+        <summary>Syarat &amp; berkas (${s.req.length})</summary>
+        <ul>${s.req.map(r => '<li>' + r + '</li>').join('')}</ul>
+        <ul style="margin-top:8px"><li><b>Manfaat:</b> ${s.benefit}</li></ul>
+      </details>
+
+      <div class="actions">
+        <a class="go" href="${s.link}" target="_blank" rel="noopener">Buka pendaftaran ↗</a>
+        <a href="${s.info}" target="_blank" rel="noopener">Info resmi</a>
+        <button data-save="${s.id}" class="${state[s.id]==='saved'?'on':''}">${state[s.id]==='saved'?'✓ Disimpan':'Simpan'}</button>
+        <button data-apply="${s.id}" class="${state[s.id]==='applied'?'on':''}">${state[s.id]==='applied'?'✓ Sudah daftar':'Tandai sudah daftar'}</button>
+      </div>
+    </article>`;
+  }).join('');
+
+  box.querySelectorAll('[data-save]').forEach(b => b.onclick = () => {
+    const id = b.dataset.save;
+    state[id] = state[id] === 'saved' ? undefined : 'saved';
+    save(); renderList();
+  });
+  box.querySelectorAll('[data-apply]').forEach(b => b.onclick = () => {
+    const id = b.dataset.apply;
+    state[id] = state[id] === 'applied' ? undefined : 'applied';
+    save(); renderList();
+  });
+}
+
+/* ============================================================
+   CALENDAR
+   ============================================================ */
+let cur = new Date(today().getFullYear(), today().getMonth(), 1);
+
+/* Bulan berjalan sering kosong (Desember tidak punya tenggat). Daripada
+   menyuguhkan kalender kosong, buka di bulan yang punya isi. Tombol
+   "Hari ini" tetap mengembalikan ke bulan berjalan. */
+(function openUsefulMonth(){
+  const mStart = key(new Date(cur.getFullYear(), cur.getMonth(), 1));
+  const mEnd = key(new Date(cur.getFullYear(), cur.getMonth()+1, 0));
+  const hasAny = DATA.some(s => s.deadline
+    ? s.deadline >= mStart && s.deadline <= mEnd
+    : (s.from && s.to && s.from <= mEnd && s.to >= mStart));
+  if (hasAny) return;
+  const next = DATA.filter(s => sortDate(s) > mEnd).sort((a,b) => d(sortDate(a)) - d(sortDate(b)))[0];
+  if (next){
+    const t = d(sortDate(next));
+    cur = new Date(t.getFullYear(), t.getMonth(), 1);
+  }
+})();
+
+function renderCal(){
+  document.getElementById('calTitle').textContent = MON[cur.getMonth()] + ' ' + cur.getFullYear();
+  const first = new Date(cur.getFullYear(), cur.getMonth(), 1);
+  const startDow = (first.getDay() + 6) % 7;          // Senin = 0
+  const daysIn = new Date(cur.getFullYear(), cur.getMonth()+1, 0).getDate();
+  const prevDays = new Date(cur.getFullYear(), cur.getMonth(), 0).getDate();
+
+  let cells = DOW.map(x => `<div class="dow">${x}</div>`).join('');
+
+  for (let i = startDow - 1; i >= 0; i--){
+    cells += `<div class="day void"><div class="num">${prevDays - i}</div></div>`;
+  }
+
+  const tKey = key(today());
+
+  for (let day = 1; day <= daysIn; day++){
+    const date = new Date(cur.getFullYear(), cur.getMonth(), day);
+    const k = key(date);
+    const exact = DATA.filter(s => s.deadline === k && visible(s));
+    const inwin = DATA.filter(s => !s.deadline && s.from && s.to && k >= s.from && k <= s.to && visible(s));
+
+    let cls = 'day';
+    if (k === tKey) cls += ' today';
+    if (inwin.length) cls += ' inwin';
+    if (exact.length) cls += ' has';
+
+    const dots = exact.map(s => `<span class="mk ${s.cat}"></span>`).join('');
+    // Jendela perkiraan digambar sebagai pita (latar), bukan titik tiap hari:
+    // titik di 17 hari berturut-turut mengubur tenggat yang benar-benar pasti.
+    const winStart = inwin.filter(s => s.from === k);
+    const tag = exact.length ? (exact[0].name.length > 26 ? exact[0].name.slice(0,24) + '…' : exact[0].name)
+              : winStart.length ? (winStart[0].name.length > 24 ? winStart[0].name.slice(0,22)+'…' : winStart[0].name) + ' ↓'
+              : '';
+    const target = exact.length ? exact[0].id : inwin.length ? inwin[0].id : '';
+    cells += `<div class="${cls}" ${target ? 'data-jump="'+target+'"' : ''}>
+      <div class="num">${day}</div>
+      ${dots ? '<div class="marks">'+dots+'</div>' : ''}
+      ${tag ? '<div class="tag">'+tag+'</div>' : ''}
+    </div>`;
+  }
+
+  const used = startDow + daysIn;
+  const rest = (7 - used % 7) % 7;
+  for (let i = 1; i <= rest; i++){
+    cells += `<div class="day void"><div class="num">${i}</div></div>`;
+  }
+
+  document.getElementById('grid').innerHTML = cells;
+  document.querySelectorAll('.day[data-jump]').forEach(el => el.onclick = () => jumpTo(el.dataset.jump));
+
+  // Kalau bulan ini kosong, tunjukkan tenggat terdekat supaya tidak terasa buntu.
+  const note = document.getElementById('calNote');
+  const mStart = key(new Date(cur.getFullYear(), cur.getMonth(), 1));
+  const mEnd = key(new Date(cur.getFullYear(), cur.getMonth()+1, 0));
+  const hasAny = DATA.some(s => {
+    if (s.deadline) return s.deadline >= mStart && s.deadline <= mEnd;
+    return s.from && s.to && s.from <= mEnd && s.to >= mStart;
+  });
+  if (hasAny){
+    note.className = 'note plain';
+    note.textContent = 'klik tanggal bertanda untuk lompat ke detail';
+    note.onclick = null;
+  } else {
+    const next = DATA.filter(s => sortDate(s) > mEnd).sort((a,b) => d(sortDate(a)) - d(sortDate(b)))[0];
+    if (next){
+      note.className = 'note';
+      note.textContent = 'Tidak ada tenggat bulan ini · terdekat: ' + next.name + ' — ' + next.deadlineLabel + ' →';
+      note.onclick = () => jumpTo(next.id);
+    } else {
+      note.className = 'note plain';
+      note.textContent = 'Tidak ada tenggat di bulan ini.';
+      note.onclick = null;
+    }
+  }
+}
+
+/* ============================================================
+   ICS
+   ============================================================ */
+function downloadIcs(){
+  const pad = (n) => String(n).padStart(2,'0');
+  const stamp = new Date().toISOString().replace(/[-:]/g,'').split('.')[0] + 'Z';
+  const esc = (t) => String(t).replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\n/g,'\\n');
+
+  let ev = '';
+  DATA.filter(s => s.deadline).forEach(s => {
+    const d1 = s.deadline.replace(/-/g,'');
+    const nxt = d(s.deadline); nxt.setDate(nxt.getDate()+1);
+    const d2 = nxt.getFullYear() + pad(nxt.getMonth()+1) + pad(nxt.getDate());
+    ev += [
+      'BEGIN:VEVENT',
+      'UID:' + s.id + '@kalender-beasiswa-dzaky',
+      'DTSTAMP:' + stamp,
+      'DTSTART;VALUE=DATE:' + d1,
+      'DTEND;VALUE=DATE:' + d2,
+      'SUMMARY:' + esc('Deadline ' + s.name),
+      'DESCRIPTION:' + esc(s.benefit + ' — ' + s.link),
+      'URL:' + s.link,
+      'BEGIN:VALARM','TRIGGER:-P14D','ACTION:DISPLAY','DESCRIPTION:' + esc('14 hari lagi: ' + s.name),'END:VALARM',
+      'BEGIN:VALARM','TRIGGER:-P3D','ACTION:DISPLAY','DESCRIPTION:' + esc('3 hari lagi: ' + s.name),'END:VALARM',
+      'END:VEVENT'
+    ].join('\r\n') + '\r\n';
+  });
+
+  const ics = 'BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//dzaky//kalender-beasiswa//ID\r\nCALSCALE:GREGORIAN\r\n'
+            + ev + 'END:VCALENDAR\r\n';
+
+  const blob = new Blob([ics], {type:'text/calendar;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'deadline-beasiswa.ics';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+}
+
+/* ============================================================
+   WIRING
+   ============================================================ */
+document.getElementById('viewSeg').onclick = (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  document.querySelectorAll('#viewSeg button').forEach(x => x.classList.remove('on'));
+  b.classList.add('on');
+  const v = b.dataset.view;
+  document.getElementById('calView').style.display = v === 'cal' ? '' : 'none';
+  document.getElementById('listView').style.display = v === 'list' ? '' : 'none';
+};
+
+document.getElementById('filtSeg').onclick = (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  document.querySelectorAll('#filtSeg button').forEach(x => x.classList.remove('on'));
+  b.classList.add('on');
+  filter = b.dataset.f;
+  renderCal(); renderList(); renderStrip();
+};
+
+document.getElementById('prevM').onclick = () => { cur = new Date(cur.getFullYear(), cur.getMonth()-1, 1); renderCal(); };
+document.getElementById('nextM').onclick = () => { cur = new Date(cur.getFullYear(), cur.getMonth()+1, 1); renderCal(); };
+document.getElementById('todayM').onclick = () => { cur = new Date(today().getFullYear(), today().getMonth(), 1); renderCal(); };
+document.getElementById('btnIcs').onclick = downloadIcs;
+document.getElementById('btnPrint').onclick = () => window.print();
+
+document.getElementById('exclRows').innerHTML = EXCLUDED.map(([n, why]) =>
+  `<div class="row"><b>${n}</b><span>${why}</span></div>`).join('');
+
+renderHero(); renderReco(); renderStrip(); renderCal(); renderList();
+</script>
+</body>
+</html>
