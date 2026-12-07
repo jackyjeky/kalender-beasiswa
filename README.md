@@ -23,7 +23,10 @@ Di dalam satu tingkat, urutannya dari tenggat terdekat. Setiap kartu punya tauta
 | `watch.py` + GitHub Actions | server GitHub | Senin & Kamis 19.00 WIB | membaca 7 halaman resmi, 1 agregator, dan 4 pencarian berita; membuka issue kalau ada yang berubah |
 | `PROTOCOL.md` + OpenCode | laptop | Senin 19.00 WIB | memverifikasi tanggal, menyaring kandidat baru, dan mengedit `index.html` |
 
-Lapis pertama tetap berjalan walau laptop mati dan OpenCode tertutup. Hasilnya masuk ke tab **Issues** repo ini, yang otomatis memicu notifikasi email/aplikasi GitHub. Isinya penanda, bukan penilaian: "halaman ini berubah", "ada berita baru yang menyebut beasiswa". Tanggal resmi tetap hanya dimasukkan lewat lapis kedua.
+Lapis pertama tetap berjalan walau laptop mati dan OpenCode tertutup. Hasilnya masuk ke tab **Issues** repo ini, yang otomatis memicu notifikasi email/aplikasi GitHub. Isinya penanda, bukan penilaian: "halaman ini berubah", "ada nama program baru di berita". Tanggal resmi tetap hanya dimasukkan lewat lapis kedua.
+
+Berita didedupe per nama program dan disimpan permanen, jadi satu program hanya muncul sekali — bukan sekali per portal. Halaman yang gagal dibaca dari server GitHub (Astra1st, agregator, IISMA, kemahasiswaan UB) tidak memicu notifikasi; itu memang diblokir Cloudflare, bukan berarti programnya tutup.
+
 
 Menjalankan manual:
 

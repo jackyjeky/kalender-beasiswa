@@ -2,7 +2,14 @@
 
 Dijalankan otomatis tiap **Senin 19.00 WIB**. Dua pekerjaan: **memverifikasi** yang sudah ada, dan **mencari program baru** yang belum masuk daftar.
 
-Lapis pertama berjalan tanpa laptop: `.github/workflows/watch.yml` + `watch.py` memeriksa sumber tiap **Senin & Kamis 19.00 WIB** dan membuka issue kalau ada halaman berubah atau berita baru. Sebelum mulai, baca issue terbaru — daftar berita di sana sudah tersaring kasar dan bisa menghemat beberapa pencarian.
+Lapis pertama berjalan tanpa laptop: `.github/workflows/watch.yml` + `watch.py` memeriksa sumber tiap **Senin & Kamis 19.00 WIB** dan membuka issue kalau ada halaman berubah atau nama program baru di berita. Sebelum mulai, baca issue terbaru — daftar berita di sana sudah tersaring kasar dan bisa menghemat beberapa pencarian.
+
+Yang perlu diketahui tentang lapis pertama:
+
+- Berita didedupe **per nama program**, bukan per artikel, dan disimpan permanen di `watch/snapshot.json`. Artinya satu program hanya muncul sekali seumur repo. Kalau program yang sama terbit di enam portal, issue tetap satu baris.
+- Kegagalan membaca halaman **tidak** memicu notifikasi (server GitHub sering diblokir Cloudflare). Yang memicu justru kebalikannya: sumber yang tadinya gagal lalu pulih.
+- Sumber yang biasanya buta dari server GitHub: Astra1st, Agregator Pameran Kampus, IISMA, Kemahasiswaan UB. Untuk keempatnya, pemeriksaan dari browser (lapis kedua) tetap wajib.
+
 
 ## Aturan yang tidak boleh dilanggar
 
