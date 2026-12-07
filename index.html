@@ -59,6 +59,7 @@
   .rk .nm{font-size:14.5px;font-weight:650;letter-spacing:-.1px}
   .rk .nm em{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;white-space:nowrap;
              color:var(--blue);background:rgba(77,163,255,.12);padding:2px 7px;border-radius:99px;margin-left:7px;vertical-align:2px}
+  .rk .nm em.new{color:var(--amber);background:rgba(255,198,92,.14)}
   .rk .why{font-size:12.5px;color:var(--muted);margin-top:3px}
   .rk .act{grid-column:2;grid-row:2;display:flex;align-items:baseline;gap:10px;margin-top:5px}
   .rk .act .d{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
@@ -131,6 +132,8 @@
   .card.applied{border-color:#2f4a6b;background:#131a26}
   .top{display:flex;gap:14px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
   .name{font-size:16px;font-weight:680;letter-spacing:-.2px;margin:0}
+.newtag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;white-space:nowrap;
+        color:var(--amber);background:rgba(255,198,92,.14);padding:2px 7px;border-radius:99px;margin-left:7px;vertical-align:2px}
   .org{font-size:12.5px;color:var(--muted);margin-top:2px}
   .right{text-align:right;white-space:nowrap}
   .dl{font-size:13px;font-weight:650;font-variant-numeric:tabular-nums}
@@ -507,6 +510,9 @@ const save = () => localStorage.setItem(STORE, JSON.stringify(state));
 /* tanggal efektif untuk pengurutan: deadline pasti, atau akhir jendela */
 const sortDate = (s) => s.deadline || s.to;
 
+/* Entri yang ditemukan dalam 14 hari terakhir diberi tanda "baru". */
+const addedFresh = (s) => !!s.added && daysTo(s.added) >= -14;
+
 function statusOf(s){
   if (s.deadline){
     const n = daysTo(s.deadline);
@@ -602,7 +608,8 @@ function renderReco(){
 
   document.getElementById('recoList').innerHTML = rows.map((r, i) => {
     const s = r.s;
-    const tag = TAG[s.id] ? '<em>' + TAG[s.id] + '</em>' : '';
+    const tag = (TAG[s.id] ? '<em>' + TAG[s.id] + '</em>' : '')
+              + (addedFresh(s) ? '<em class="new">baru</em>' : '');
     const when = s.deadline ? fmt(s.deadline) : s.deadlineLabel.replace('Perkiraan ', '');
     const dleft = r.days <= 0 ? 'hari ini' : r.days + ' hari';
     const why = WHY[s.id] || s.fit;
@@ -665,7 +672,7 @@ function renderList(){
       <div class="top">
         <div>
           <span class="pill ${st}">${stLabel}${s.confidence === 'perlu-cek' ? ' · perlu dicek' : ''}</span>
-          <h3 class="name">${s.name}</h3>
+          <h3 class="name">${s.name}${addedFresh(s) ? '<span class="newtag">baru</span>' : ''}</h3>
           <div class="org">${s.org}</div>
         </div>
         <div class="right">
