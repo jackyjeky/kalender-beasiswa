@@ -1,4 +1,4 @@
-﻿"""Pengawas beasiswa â€” jalan di GitHub Actions, tanpa laptop dan tanpa OpenCode.
+"""Pengawas beasiswa — jalan di GitHub Actions, tanpa laptop dan tanpa OpenCode.
 
 Tugasnya sempit dan sengaja bodoh: ambil halaman sumber dan hasil pencarian,
 simpan sidik jarinya, lalu bandingkan dengan pemeriksaan sebelumnya. Kalau ada
@@ -143,7 +143,7 @@ def listing_items(html):
 
 
 def norm_title(title):
-    t = re.sub(r"\s+[-â€“|]\s+[^-â€“|]{2,45}$", "", title)      # buang " - detikcom"
+    t = re.sub(r"\s+[-–|]\s+[^-–|]{2,45}$", "", title)      # buang " - detikcom"
     t = re.sub(r"[^a-z0-9 ]+", " ", t.lower())
     return re.sub(r"\s+", " ", t).strip()
 
@@ -212,8 +212,25 @@ def news_sources():
     return out
 
 
+def fetch_via_reader(url):
+    """Cadangan kalau server menolak bot: pembaca pihak ketiga yang merender halaman.
+
+    Hanya untuk halaman publik. Kalau hasilnya masih halaman CAPTCHA, dianggap gagal.
+    """
+    status, body = fetch("https://r.jina.ai/" + url)
+    if "Just a moment" in body[:400] or "CAPTCHA" in body[:400] or len(body) < 300:
+        raise OSError("diblokir Cloudflare")
+    return status, body
+
+
 def read_source(src):
-    status, body = fetch(src["url"])
+    try:
+        status, body = fetch(src["url"])
+    except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError, OSError):
+        if src["kind"] != "page":
+            raise
+        status, body = fetch_via_reader(src["url"])
+
     if src["kind"] == "news":
         found = news_candidates(body)
         return {"status": status, "fps": sorted(found), "found": found}
@@ -266,27 +283,27 @@ def diff(src, old, new):
                 continue
             tag = known_tag(title)
             mark = f"`{tag}` " if tag else ""
-            events.append(("kandidat", f"{mark}**{fp}** â€” [{title}]({link})"))
+            events.append(("kandidat", f"{mark}**{fp}** — [{title}]({link})"))
         return events
 
     if src["kind"] == "listing":
         old_items, new_items = old.get("items", {}), new.get("items", {})
         for k, title in new_items.items():
             if k not in old_items:
-                events.append(("baru", f"**{title}** â€” masuk daftar agregator. https://kampus.codira.id/{k}"))
+                events.append(("baru", f"**{title}** — masuk daftar agregator. https://kampus.codira.id/{k}"))
         for k, title in old_items.items():
             if k not in new_items:
-                events.append(("hilang", f"**{title}** â€” tidak ada lagi di daftar agregator."))
+                events.append(("hilang", f"**{title}** — tidak ada lagi di daftar agregator."))
 
     added = [d for d in new.get("dates", []) if d not in old.get("dates", [])]
     removed = [d for d in old.get("dates", []) if d not in new.get("dates", [])]
     if added:
-        events.append(("tanggal", f"**{label}** â€” tanggal baru: {', '.join(added)} ({url})"))
+        events.append(("tanggal", f"**{label}** — tanggal baru: {', '.join(added)} ({url})"))
     if removed:
-        events.append(("tanggal", f"**{label}** â€” tanggal hilang: {', '.join(removed)} ({url})"))
+        events.append(("tanggal", f"**{label}** — tanggal hilang: {', '.join(removed)} ({url})"))
 
     if new.get("hash") != old.get("hash") and not added and not removed:
-        events.append(("ubah", f"**{label}** â€” isi halaman berubah, tanggal tidak ({url})"))
+        events.append(("ubah", f"**{label}** — isi halaman berubah, tanggal tidak ({url})"))
 
     return events
 
@@ -358,8 +375,8 @@ def main():
             lines += [f"{len(cand) - 25} nama lain tidak ditampilkan.", ""]
 
     if dead:
-        lines += [f"Tidak terbaca dari server GitHub: {', '.join(sorted(set(dead)))}. "
-                  "Biasanya diblokir bot; cek manual dari browser.", ""]
+        lines += [f"Tidak terbaca {len(set(dead))} dari {len(sources)} sumber: "
+                  f"{', '.join(sorted(set(dead)))}. Biasanya diblokir bot; cek manual dari browser.", ""]
 
     if hard or cand:
         lines += ["Kalau ada yang cocok, perbarui `index.html` lalu push. Protokolnya di `PROTOCOL.md`.", ""]
