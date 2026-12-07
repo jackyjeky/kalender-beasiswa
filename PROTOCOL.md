@@ -32,6 +32,8 @@ Lapis pertama berjalan tanpa laptop: `.github/workflows/watch.yml` + `watch.py` 
 
 Bandingkan dengan `DATA`, perbarui field yang berubah.
 
+Kalau sebuah sumber tidak bisa dibuka, jangan hapus entrinya — tulis keadaannya di `note` dan cari sumber pengganti (halaman international office kampus, pengumuman resmi lain). Contoh yang sedang terjadi: domain `iisma.kemdikbud.go.id` tidak menjawab sejak 7 Desember 2026.
+
 ## Fase 2 — cari program baru
 
 Tujuannya menemukan beasiswa yang belum ada di daftar, bukan menambah daftar panjang. Lakukan minimal 5 pencarian web tiap minggu, variasikan:

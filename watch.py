@@ -1,13 +1,17 @@
-"""Pengawas beasiswa — jalan di GitHub Actions, tanpa laptop dan tanpa OpenCode.
+﻿"""Pengawas beasiswa â€” jalan di GitHub Actions, tanpa laptop dan tanpa OpenCode.
 
 Tugasnya sempit dan sengaja bodoh: ambil halaman sumber dan hasil pencarian,
 simpan sidik jarinya, lalu bandingkan dengan pemeriksaan sebelumnya. Kalau ada
-tanggal baru, program baru, atau artikel berita baru, keluar dengan kode 10
-supaya workflow membuka issue (yang memicu notifikasi).
+tanggal baru, program baru, atau nama program baru di berita, keluar dengan
+kode 10 supaya workflow membuka issue (yang memicu notifikasi).
 
 Tidak menilai kelayakan dan tidak mengedit kalender. Itu tugas lapisan kedua
-(pemeriksaan manual/model). Di sini yang dijaga cuma satu: jangan sampai ada
-perubahan yang lewat tanpa jejak.
+(PROTOCOL.md). Di sini yang dijaga cuma satu: jangan sampai ada perubahan yang
+lewat tanpa jejak.
+
+Penting: berita didedupe per NAMA PROGRAM, bukan per artikel. Sebelumnya enam
+portal menulis "Beasiswa Garuda 2027 dibuka" akan jadi enam baris; sekarang
+jadi satu, dan hanya sekali seumur repo.
 
 Jalankan: python watch.py
 """
@@ -17,6 +21,7 @@ import html as htmlmod
 import json
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -27,18 +32,18 @@ ROOT = Path(__file__).resolve().parent
 SNAP = ROOT / "watch" / "snapshot.json"
 REPORT = ROOT / "watch" / "laporan.md"
 
-UA = ("Mozilla/5.0 (compatible; kalender-beasiswa-watch/1.2; "
+UA = ("Mozilla/5.0 (compatible; kalender-beasiswa-watch/2.0; "
       "+https://github.com/jackyjeky/kalender-beasiswa)")
 
 MONTHS_ID = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli",
              "Agustus", "September", "Oktober", "November", "Desember"]
 
-# Pencarian berita. Ini mesin "sisir web"-nya: tiap query jadi RSS, tanpa API key.
+# Pencarian berita: mesin "sisir web"-nya. RSS publik, tanpa API key.
 NEWS_QUERIES = [
-    ("news-buka", "beasiswa 2027 dibuka pendaftaran"),
-    ("news-s1", "beasiswa S1 2027 pendaftaran mahasiswa"),
-    ("news-sem3", "beasiswa mahasiswa semester 3 2027"),
-    ("news-bulan", None),  # diisi otomatis: "pendaftaran beasiswa <bulan> <tahun>"
+    ("news-buka", "beasiswa 2027 dibuka pendaftaran when:7d"),
+    ("news-s1", "beasiswa S1 2027 pendaftaran mahasiswa when:7d"),
+    ("news-sem3", "beasiswa semester 3 2027 dibuka when:7d"),
+    ("news-bulan", None),  # otomatis: "pendaftaran beasiswa <bulan> <tahun> when:7d"
 ]
 
 SOURCES = [
@@ -58,36 +63,57 @@ SOURCES = [
 DATE_RE = re.compile(r"\b\d{1,2}\s*(?:%s)\s*20\d\d\b" % "|".join(MONTHS_ID), re.I)
 ISO_RE = re.compile(r"\b20\d\d-\d\d-\d\d\b")
 
-# Saringan berita: harus soal beasiswa, bukan S2/S3/guru/sekolah, bukan siklus lama.
 NEWS_OK = re.compile(r"beasiswa|scholarship", re.I)
 NEWS_NO = re.compile(
     r"\bS2\b|\bS3\b|pascasarjana|postgraduate|\bSMA\b|\bSMK\b|sekolah menengah|"
-    r"beasiswa guru|beasiswa dosen|mahasiswa baru|maba\b|"
-    r"20(1\d|2[0-5])\b", re.I)
-NEWS_CAP = 400  # jumlah maksimum item yang disimpan per query
+    r"beasiswa guru|beasiswa dosen|20(1\d|2[0-5])\b", re.I)
+NEWS_VERB = re.compile(
+    r"dibuka|dibuka kembali|membuka|pendaftaran|daftar|seleksi|resmi|batch|gelombang", re.I)
+FP_CAP = 3000
 
-# Nama program yang sudah ada di kalender, untuk menandai berita lama vs baru.
+# Kata yang tidak pernah jadi nama program.
+STOP = set("""
+beasiswa scholarship pendaftaran pendaftar dibuka dibuka membuka buka resmi kembali
+ini itu simak cara syarat ketentuan jadwal info informasi segera telah sudah akan
+untuk bagi dari dan di ke pada yang adalah sebagai hingga sampai mulai tanggal
+tahun gratis penuh kuliah program mahasiswa mahasiswi pelajar siswa sarjana
+s1 s2 s3 d3 d4 kampus universitas beasiswanya tersebut berikut ini pula
+hasil pengumuman cek wawancara tahap berikutnya lagi bisa sudah diumumkan
+seleksi administrasi pengumuman lanjut lanjutan kuota pendaftarannya
+""".split())
+MONTH_SET = {m.lower() for m in MONTHS_ID}
+
 KNOWN = [
     ("IISMA", ["iisma"]),
     ("Astra1st", ["astra1st", "astra 1st"]),
     ("KSE", ["kse", "karya salemba"]),
-    ("GenBI", ["genbi", "generasi baru indonesia", "bank indonesia"]),
+    ("GenBI", ["genbi", "generasi baru indonesia"]),
     ("Djarum", ["djarum"]),
     ("Beasiswa Unggulan", ["beasiswa unggulan", "unggulan kemdikbud"]),
-    ("PPA UB", ["ppa", "peningkatan prestasi akademik"]),
+    ("PPA UB", ["ppa ub", "prestasi akademik"]),
 ]
 
 
-def fetch(url):
+def fetch(url, tries=3):
     req = urllib.request.Request(url, headers={
         "User-Agent": UA,
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
         "Accept-Language": "id-ID,id;q=0.9,en;q=0.8",
     })
-    with urllib.request.urlopen(req, timeout=30) as r:
-        raw = r.read()
-        charset = r.headers.get_content_charset() or "utf-8"
-        return r.status, raw.decode(charset, "replace")
+    last = None
+    for attempt in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                raw = r.read()
+                charset = r.headers.get_content_charset() or "utf-8"
+                return r.status, raw.decode(charset, "replace")
+        except urllib.error.HTTPError as e:
+            last = e
+            if e.code in (429, 503) and attempt < tries - 1:
+                time.sleep(4 * (attempt + 1))
+                continue
+            raise
+    raise last
 
 
 def visible_text(html):
@@ -116,15 +142,45 @@ def listing_items(html):
     return dict(sorted(items.items()))
 
 
-def news_key(title):
-    """Kunci dedupe: judul tanpa nama penerbit dan tanda baca."""
-    t = re.sub(r"\s+-\s+[^-]{2,40}$", "", title)          # buang " - detikcom"
+def norm_title(title):
+    t = re.sub(r"\s+[-â€“|]\s+[^-â€“|]{2,45}$", "", title)      # buang " - detikcom"
     t = re.sub(r"[^a-z0-9 ]+", " ", t.lower())
-    return re.sub(r"\s+", " ", t).strip()[:120]
+    return re.sub(r"\s+", " ", t).strip()
 
 
-def news_items(xml):
-    items = {}
+def fingerprint(title):
+    """Nama program, diperkirakan dari kata di sekitar 'beasiswa'/'scholarship'."""
+    words = norm_title(title).split()
+    if not words:
+        return None
+    idx = None
+    for i, w in enumerate(words):
+        if w in ("beasiswa", "scholarship", "beasiswanya"):
+            idx = i
+            break
+
+    def keep(seq):
+        out = []
+        for w in seq:
+            if w in STOP or w in MONTH_SET or re.fullmatch(r"20\d\d|\d+", w):
+                continue
+            out.append(w)
+        return out
+
+    if idx is not None:
+        after = keep(words[idx + 1: idx + 6])
+        if after:
+            return " ".join(after[:2])[:40]
+        before = keep(list(reversed(words[max(0, idx - 4): idx])))
+        if before:
+            return " ".join(list(reversed(before))[:2])[:40]
+    sig = keep(words)
+    return " ".join(sig[:3])[:40] if sig else None
+
+
+def news_candidates(xml):
+    """fp -> (judul, tautan) untuk satu hasil pencarian."""
+    found = {}
     for block in re.findall(r"<item[\s>][\s\S]*?</item>", xml, re.I):
         tm = re.search(r"<title>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?</title>", block, re.I)
         lm = re.search(r"<link>([\s\S]*?)</link>", block, re.I)
@@ -133,9 +189,15 @@ def news_items(xml):
         title = htmlmod.unescape(visible_text(tm.group(1))).strip()
         if not title or not NEWS_OK.search(title) or NEWS_NO.search(title):
             continue
+        if not NEWS_VERB.search(title):
+            continue
+        fp = fingerprint(title)
+        if not fp or len(fp) < 3:
+            continue
         link = htmlmod.unescape((lm.group(1) if lm else "").strip())
-        items[news_key(title)] = {"t": title[:160], "u": link[:300]}
-    return dict(list(sorted(items.items()))[:NEWS_CAP])
+        if fp not in found or len(title) > len(found[fp][0]):
+            found[fp] = (title[:150], link[:400])
+    return found
 
 
 def news_sources():
@@ -143,30 +205,26 @@ def news_sources():
     out = []
     for sid, q in NEWS_QUERIES:
         if q is None:
-            q = f"pendaftaran beasiswa {MONTHS_ID[today.month - 1]} {today.year}"
+            q = f"pendaftaran beasiswa {MONTHS_ID[today.month - 1]} {today.year} when:7d"
         url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(q)
                + "&hl=id&gl=ID&ceid=ID:id")
-        out.append({"id": sid, "kind": "news", "url": url, "query": q, "label": f'Berita: "{q}"'})
+        out.append({"id": sid, "kind": "news", "url": url, "label": f"Berita: {q}"})
     return out
 
 
 def read_source(src):
     status, body = fetch(src["url"])
-    rec = {"status": status}
     if src["kind"] == "news":
-        rec["items"] = news_items(body)
-        rec["count"] = len(rec["items"])
-        rec["hash"] = hashlib.sha256(
-            json.dumps(rec["items"], ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()
-        return rec
+        found = news_candidates(body)
+        return {"status": status, "fps": sorted(found), "found": found}
 
+    rec = {"status": status}
     text = visible_text(body)
     rec["hash"] = hashlib.sha256(text.encode("utf-8")).hexdigest()
     rec["dates"] = dates_in(text)
     rec["chars"] = len(text)
     if src["kind"] == "listing":
         rec["items"] = listing_items(body)
-        rec["count"] = len(rec["items"])
     return rec
 
 
@@ -186,55 +244,58 @@ def known_tag(title):
 
 
 def diff(src, old, new):
-    """Kembalikan daftar (jenis, pesan) untuk satu sumber."""
     label, url = src["label"], src["url"]
     events = []
 
     if new.get("error"):
         if old and not old.get("error"):
-            events.append(("gagal", f"**{label}** tidak bisa dibaca lagi: {new['error']} ({url})"))
+            events.append(("gagal", f"**{label}** tidak bisa dibaca: {new['error']} ({url})"))
         return events
 
     if old is None:
-        unit = new.get("count", new.get("chars"))
-        return [("baseline", f"**{label}** mulai dipantau ({unit} satuan).")]
+        n = len(new.get("fps", [])) if src["kind"] == "news" else new.get("chars")
+        return [("baseline", f"**{label}** mulai dipantau ({n} satuan).")]
 
     if old.get("error"):
         return [("pulih", f"**{label}** bisa dibaca lagi setelah gagal. ({url})")]
 
     if src["kind"] == "news":
-        for k, item in new.get("items", {}).items():
-            if k not in old.get("items", {}):
-                tag = known_tag(item["t"])
-                mark = f"`{tag}` " if tag else ""
-                events.append(("kandidat", f"{mark}[{item['t']}]({item['u']})"))
+        seen = set(old.get("fps", []))
+        for fp, (title, link) in new["found"].items():
+            if fp in seen:
+                continue
+            tag = known_tag(title)
+            mark = f"`{tag}` " if tag else ""
+            events.append(("kandidat", f"{mark}**{fp}** â€” [{title}]({link})"))
         return events
 
     if src["kind"] == "listing":
         old_items, new_items = old.get("items", {}), new.get("items", {})
         for k, title in new_items.items():
             if k not in old_items:
-                events.append(("baru", f"**{title}** — masuk daftar agregator. https://kampus.codira.id/{k}"))
+                events.append(("baru", f"**{title}** â€” masuk daftar agregator. https://kampus.codira.id/{k}"))
         for k, title in old_items.items():
             if k not in new_items:
-                events.append(("hilang", f"**{title}** — tidak ada lagi di daftar agregator."))
+                events.append(("hilang", f"**{title}** â€” tidak ada lagi di daftar agregator."))
 
     added = [d for d in new.get("dates", []) if d not in old.get("dates", [])]
     removed = [d for d in old.get("dates", []) if d not in new.get("dates", [])]
     if added:
-        events.append(("tanggal", f"**{label}** — tanggal baru: {', '.join(added)} ({url})"))
+        events.append(("tanggal", f"**{label}** â€” tanggal baru: {', '.join(added)} ({url})"))
     if removed:
-        events.append(("tanggal", f"**{label}** — tanggal hilang: {', '.join(removed)} ({url})"))
+        events.append(("tanggal", f"**{label}** â€” tanggal hilang: {', '.join(removed)} ({url})"))
 
     if new.get("hash") != old.get("hash") and not added and not removed:
-        events.append(("ubah", f"**{label}** — isi halaman berubah, tanggal tidak ({url})"))
+        events.append(("ubah", f"**{label}** â€” isi halaman berubah, tanggal tidak ({url})"))
 
     return events
 
 
 def main():
     old = load_snapshot()
+    old_sources = old.get("sources", {})
     sources = SOURCES + news_sources()
+
     new = {"generated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "sources": {}}
     events = []
 
@@ -244,67 +305,74 @@ def main():
         except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError, OSError) as e:
             code = getattr(e, "code", None)
             rec = {"error": f"HTTP {code}" if code else type(e).__name__}
+
+        prev = old_sources.get(src["id"])
+        if src["kind"] == "news":
+            if rec.get("error"):
+                new["sources"][src["id"]] = rec
+                events += diff(src, prev, rec)
+                continue
+            merged = list((prev or {}).get("fps", []))
+            known = set(merged)
+            fresh = {}
+            for fp in rec["fps"]:
+                if fp not in known:
+                    merged.append(fp)
+                    known.add(fp)
+                    fresh[fp] = rec["found"][fp]
+            new["sources"][src["id"]] = {"status": rec.get("status"), "fps": merged[-FP_CAP:]}
+            events += diff(src, prev, {"status": rec.get("status"), "fps": rec["fps"], "found": fresh})
+            continue
+
         new["sources"][src["id"]] = rec
-        events += diff(src, old["sources"].get(src["id"]), rec)
+        events += diff(src, prev, rec)
 
     SNAP.parent.mkdir(parents=True, exist_ok=True)
     SNAP.write_text(json.dumps(new, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
 
-    real = [e for e in events if e[0] != "baseline"]
-    dead = [s["label"] for s in sources if new["sources"].get(s["id"], {}).get("error")]
-
-    # Kandidat berita bisa puluhan; buang yang judulnya dobel, batasi 25 teratas.
-    cand, seen = [], set()
-    for k, msg in events:
-        if k != "kandidat":
-            continue
-        norm = news_key(re.sub(r"\*\*|`|\[|\]\([^)]*\)", "", msg).split("](")[0])
-        if norm in seen:
-            continue
-        seen.add(norm)
-        cand.append(msg)
-    cand_extra = max(0, len(cand) - 25)
-    cand = cand[:25]
+    hard = [e for e in events if e[0] in ("baru", "hilang", "tanggal", "ubah", "pulih")]
+    cand = [msg for k, msg in events if k == "kandidat"]
+    fails = [msg for k, msg in events if k == "gagal"]
+    dead = [s["label"] for s in sources
+            if new["sources"].get(s["id"], {}).get("error")]
 
     labels = {"baru": "Program baru di agregator", "hilang": "Program hilang dari agregator",
               "tanggal": "Tanggal berubah", "ubah": "Halaman berubah (tanggal sama)",
-              "gagal": "Sumber tidak terbaca", "pulih": "Sumber pulih", "kandidat": None}
+              "pulih": "Sumber pulih", "gagal": "Sumber tidak terbaca (bukan berarti tutup)"}
 
     today = datetime.now()
-    bulan = MONTHS_ID[today.month - 1]
-    lines = [f"Pemeriksaan otomatis {today.day} {bulan} {today.year}.", ""]
+    lines = [f"Pemeriksaan otomatis {today.day} {MONTHS_ID[today.month - 1]} {today.year}.", ""]
 
-    hard = [e for e in real if e[0] in ("baru", "hilang", "tanggal", "ubah", "gagal", "pulih")]
     if not hard and not cand:
-        lines += ["Tidak ada perubahan pada sumber yang terbaca, dan tidak ada berita baru.", ""]
-    for kind in ["baru", "hilang", "tanggal", "ubah", "gagal", "pulih"]:
-        group = [msg for k, msg in hard if k == kind]
+        lines += ["Tidak ada perubahan dan tidak ada nama program baru di berita.", ""]
+    for kind in ["baru", "hilang", "tanggal", "ubah", "pulih", "gagal"]:
+        group = [msg for k, msg in events if k == kind]
         if group:
             lines += [f"## {labels[kind]}", ""] + [f"- {m}" for m in group] + [""]
 
     if cand:
-        lines += ["## Berita baru yang mungkin beasiswa", "",
-                  "Belum diverifikasi. Buka tautannya dulu; berita bukan sumber resmi.", ""]
-        lines += [f"- {m}" for m in cand] + [""]
-        if cand_extra:
-            lines += [f"{cand_extra} berita lain tidak ditampilkan.", ""]
+        lines += ["## Nama program baru di berita", "",
+                  "Belum diverifikasi, dan berita bukan sumber resmi. Buka dulu tautannya.", ""]
+        lines += [f"- {m}" for m in cand[:25]] + [""]
+        if len(cand) > 25:
+            lines += [f"{len(cand) - 25} nama lain tidak ditampilkan.", ""]
 
     if dead:
-        lines += [f"Tidak terbaca: {', '.join(dead)}. Biasanya diblokir bot, bukan berarti programnya tutup.", ""]
+        lines += [f"Tidak terbaca dari server GitHub: {', '.join(sorted(set(dead)))}. "
+                  "Biasanya diblokir bot; cek manual dari browser.", ""]
 
-    if any(k == "kandidat" for k, _ in real) or hard:
-        lines += ["Kalau ada yang cocok, perbarui `index.html` lalu push. "
-                  "Protokolnya di `PROTOCOL.md`.", ""]
-    lines += ["Sumber: 7 halaman resmi, 1 agregator, 4 pencarian berita.",
-              "Ini penanda, bukan penilaian."]
+    if hard or cand:
+        lines += ["Kalau ada yang cocok, perbarui `index.html` lalu push. Protokolnya di `PROTOCOL.md`.", ""]
+    lines += ["Sumber: 7 halaman resmi, 1 agregator, 4 pencarian berita Google.",
+              "Penanda, bukan penilaian."]
     REPORT.write_text("\n".join(lines), encoding="utf-8")
 
     print("diperiksa:", len(sources), "sumber")
-    print("kejadian:", len(real))
+    print("kejadian:", len(hard) + len(cand))
     for k, m in events:
-        print(" -", k, "|", re.sub(r"\*\*", "", m)[:150])
+        print(" -", k, "|", re.sub(r"\*\*|`", "", m)[:150])
 
-    sys.exit(10 if real else 0)
+    sys.exit(10 if (hard or cand) else 0)
 
 
 if __name__ == "__main__":
