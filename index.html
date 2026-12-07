@@ -203,7 +203,7 @@
   <header>
     <div>
       <h1>Kalender Beasiswa</h1>
-      <div class="sub">Dzaky Afandi Tsaqif · Teknik Informatika UB · data dicek <b>7 Desember 2026</b></div>
+      <div class="sub">Dzaky Afandi Tsaqif · Teknik Informatika UB · data dicek <b id="chk">7 Desember 2026</b></div>
     </div>
     <div class="hero">
       <div class="n" id="heroNum">–</div>
@@ -271,7 +271,8 @@
     <span style="color:var(--blue)">perkiraan</span> berasal dari siklus tahun sebelumnya, bukan janji tahun ini — selalu buka
     tautan resminya sebelum menyiapkan berkas.<br>
     <b>Status tersimpan</b> di browser ini saja (localStorage), tidak dikirim ke mana pun. Kalau ganti browser, centangannya hilang.<br>
-    <b>Terakhir diperbarui:</b> 7 Desember 2026.
+    <b>Diperiksa ulang</b> otomatis tiap Senin malam. Kalau ada tanggal baru, versi online ikut berubah dalam beberapa menit.<br>
+    <b>Terakhir diperbarui:</b> <span id="chk2">7 Desember 2026</span>.
   </footer>
 </div>
 
@@ -284,6 +285,10 @@
    effort    : 1-5, seberapa banyak birokrasi (bukan seberapa sulit diterima)
    english   : 'none' | 'itp' | 'ibt' | 'det'
    ============================================================ */
+/* Tanggal pemeriksaan terakhir. Saat data diperbarui, ganti HANYA baris ini;
+   dua tempat di halaman mengambil nilainya dari sini. */
+const CHECKED = '7 Desember 2026';
+
 const DATA = [
   {
     id: 'ugrad',
@@ -871,6 +876,9 @@ document.getElementById('exclRows').innerHTML = EXCLUDED.map(([n, why]) =>
   `<div class="row"><b>${n}</b><span>${why}</span></div>`).join('');
 
 renderHero(); renderReco(); renderStrip(); renderCal(); renderList();
+
+document.getElementById('chk').textContent = CHECKED;
+document.getElementById('chk2').textContent = CHECKED;
 </script>
 </body>
 </html>
