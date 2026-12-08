@@ -1,11 +1,8 @@
 {
- "generated": "2026-12-07T12:15:19+00:00",
+ "generated": "2026-12-08T01:49:24+00:00",
  "sources": {
   "astra": {
-   "chars": 12,
-   "dates": [],
-   "hash": "b9c62daf8fe3954ddd44498373c8343ef5dcd8b683f5b28de2b2a5a3f5e0b9e5",
-   "status": 200
+   "error": "OSError"
   },
   "bu": {
    "chars": 3704,
@@ -16,36 +13,12 @@
    "status": 200
   },
   "codira": {
-   "chars": 46791,
-   "dates": [
-    "12 November 2026",
-    "13 November 2026",
-    "21 April 2026",
-    "22 November 2026",
-    "30 April 2025",
-    "4 April 2025"
-   ],
-   "hash": "489fecd52b17d0d26e33298f4837965fa500c7a294ce3a8f036f8df625514ab1",
-   "items": {
-    "beasiswa-adik": "ADik",
-    "beasiswa-bank-indonesia": "Beasiswa Bank Indonesia",
-    "beasiswa-baznas": "Beasiswa BAZNAS",
-    "beasiswa-bib": "Beasiswa Indonesia Bangkit (BIB)",
-    "beasiswa-bpi": "Beasiswa Pendidikan Indonesia (BPI)",
-    "beasiswa-bsi": "BSI Scholarship",
-    "beasiswa-djarum": "Djarum Beasiswa Plus",
-    "beasiswa-gratispol": "Gratispol",
-    "beasiswa-kjmu": "KJMU",
-    "beasiswa-kse": "Beasiswa KSE",
-    "beasiswa-pertamina": "Beasiswa Pertamina Sobat Bumi",
-    "beasiswa-unggulan": "Beasiswa Unggulan"
-   },
-   "status": 200
+   "error": "HTTP 403"
   },
   "djarum": {
-   "chars": 271,
+   "chars": 344,
    "dates": [],
-   "hash": "4d833125a1e5eed8503f0ffe2076d667d4cd4cfc4b32fb6045314f58d762a8be",
+   "hash": "bef37d74fbc1d079f509a65702df9d51399b39fa57798cc35c3ec2e02e07cfbd",
    "status": 200
   },
   "genbi": {
@@ -79,7 +52,8 @@
     "project batch",
     "sang surya",
     "santri penggerak",
-    "unggulan"
+    "unggulan",
+    "anak negeri"
    ],
    "status": 200
   },
@@ -101,7 +75,8 @@
     "sahabat terang",
     "sang surya",
     "sleman pintar",
-    "unggulan"
+    "unggulan",
+    "anak negeri"
    ],
    "status": 200
   },
@@ -118,7 +93,8 @@
     "prestasi telkom",
     "santri penggerak",
     "unggulan",
-    "gresik diperluas"
+    "gresik diperluas",
+    "anak negeri"
    ],
    "status": 200
   },
@@ -132,7 +108,8 @@
     "pemprov jateng",
     "prestasi perguruan",
     "prestasi telkom",
-    "sang surya"
+    "sang surya",
+    "anak negeri"
    ],
    "status": 200
   },
