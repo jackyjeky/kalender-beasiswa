@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T01:49:24+00:00",
+ "generated": "2026-12-11T05:32:09+00:00",
  "sources": {
   "astra": {
    "error": "OSError"
@@ -16,9 +16,12 @@
    "error": "HTTP 403"
   },
   "djarum": {
-   "chars": 344,
-   "dates": [],
-   "hash": "bef37d74fbc1d079f509a65702df9d51399b39fa57798cc35c3ec2e02e07cfbd",
+   "chars": 4380,
+   "dates": [
+    "06 November 2026",
+    "11 November 2026"
+   ],
+   "hash": "243c6b1681012f81020c2eb3379595822e816da1348e880ba4a8b12bfe66db13",
    "status": 200
   },
   "genbi": {
@@ -53,7 +56,14 @@
     "sang surya",
     "santri penggerak",
     "unggulan",
-    "anak negeri"
+    "anak negeri",
+    "adik manokwari",
+    "garuda",
+    "indonesia",
+    "luar negeri",
+    "memperluas peluang",
+    "sekolah cendekia",
+    "wni"
    ],
    "status": 200
   },
@@ -76,7 +86,15 @@
     "sang surya",
     "sleman pintar",
     "unggulan",
-    "anak negeri"
+    "anak negeri",
+    "daftar namanya",
+    "esports",
+    "indonesia",
+    "kampar dibagi",
+    "pangkep",
+    "rp juta",
+    "unggulan puslapdik",
+    "wni"
    ],
    "status": 200
   },
@@ -94,7 +112,9 @@
     "santri penggerak",
     "unggulan",
     "gresik diperluas",
-    "anak negeri"
+    "anak negeri",
+    "sekolah cendekia",
+    "wni"
    ],
    "status": 200
   },
@@ -109,7 +129,9 @@
     "prestasi perguruan",
     "prestasi telkom",
     "sang surya",
-    "anak negeri"
+    "anak negeri",
+    "rp5 juta",
+    "sekolah cendekia"
    ],
    "status": 200
   },
