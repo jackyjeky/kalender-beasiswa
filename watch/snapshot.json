@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-11T05:32:09+00:00",
+ "generated": "2026-12-15T09:45:00+00:00",
  "sources": {
   "astra": {
-   "error": "OSError"
+   "error": "HTTP 401"
   },
   "bu": {
    "chars": 3704,
@@ -16,13 +16,7 @@
    "error": "HTTP 403"
   },
   "djarum": {
-   "chars": 4380,
-   "dates": [
-    "06 November 2026",
-    "11 November 2026"
-   ],
-   "hash": "243c6b1681012f81020c2eb3379595822e816da1348e880ba4a8b12bfe66db13",
-   "status": 200
+   "error": "HTTP 401"
   },
   "genbi": {
    "chars": 2811,
@@ -63,7 +57,16 @@
     "luar negeri",
     "memperluas peluang",
     "sekolah cendekia",
-    "wni"
+    "wni",
+    "adik lewat",
+    "adik sekolah",
+    "batch tawarkan",
+    "esports",
+    "ppbp",
+    "ppbp bank",
+    "ppbp bca",
+    "riset belanda",
+    "taiwanicdf jangan"
    ],
    "status": 200
   },
@@ -94,7 +97,13 @@
     "pangkep",
     "rp juta",
     "unggulan puslapdik",
-    "wni"
+    "wni",
+    "adik manokwari",
+    "adik sekolah",
+    "batch tawarkan",
+    "hari jam",
+    "pdip posko",
+    "ppbp bca"
    ],
    "status": 200
   },
@@ -114,7 +123,14 @@
     "gresik diperluas",
     "anak negeri",
     "sekolah cendekia",
-    "wni"
+    "wni",
+    "batch tawarkan",
+    "hari jam",
+    "ppbp",
+    "ppbp bank",
+    "ppbp bca",
+    "riset belanda",
+    "taiwanicdf jangan"
    ],
    "status": 200
   },
@@ -136,7 +152,7 @@
    "status": 200
   },
   "ub": {
-   "error": "OSError"
+   "error": "HTTP 401"
   }
  }
 }
