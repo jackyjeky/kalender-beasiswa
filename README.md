@@ -1,12 +1,12 @@
-# Kalender beasiswa
+# kalender-beasiswa
 
 Kalender pendaftaran beasiswa untuk mahasiswa Teknik Informatika UB (semester 3), disaring berdasarkan yang benar-benar bisa ia daftar.
 
 Satu file HTML, tanpa dependensi. Buka `index.html` di browser mana pun.
 
-**Versi online:** https://jackyjeky.github.io/kalender-beasiswa/
+**Online version:** https://jackyjeky.github.io/kalender-beasiswa/
 
-![Blok rekomendasi](docs/rekomendasi-390.png)
+![Recommendation block](docs/rekomendasi-390.png)
 
 ## Cara membaca
 
