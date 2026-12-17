@@ -1,8 +1,11 @@
 {
- "generated": "2026-12-15T09:45:00+00:00",
+ "generated": "2026-12-17T17:46:47+00:00",
  "sources": {
   "astra": {
-   "error": "HTTP 401"
+   "chars": 20215,
+   "dates": [],
+   "hash": "eee21de04c29e8aebcefbde3c537233ed9bcd44e3507c5eb0be86f5188517517",
+   "status": 200
   },
   "bu": {
    "chars": 3704,
@@ -16,7 +19,13 @@
    "error": "HTTP 403"
   },
   "djarum": {
-   "error": "HTTP 401"
+   "chars": 4319,
+   "dates": [
+    "06 November 2026",
+    "11 November 2026"
+   ],
+   "hash": "df487591e399081aeefbde1632681decc5296e67188e8890a658ab969fa03d39",
+   "status": 200
   },
   "genbi": {
    "chars": 2811,
@@ -66,7 +75,21 @@
     "ppbp bank",
     "ppbp bca",
     "riset belanda",
-    "taiwanicdf jangan"
+    "taiwanicdf jangan",
+    "bca",
+    "bca batch",
+    "bca ditutup",
+    "bca gelombang",
+    "beragam",
+    "jakarta unggul",
+    "juta dapat",
+    "kaist korea",
+    "lpdp jakarta",
+    "mext teacher",
+    "non gelar",
+    "pendidikan bisnis",
+    "ppbp batch",
+    "telkom university"
    ],
    "status": 200
   },
@@ -103,7 +126,18 @@
     "batch tawarkan",
     "hari jam",
     "pdip posko",
-    "ppbp bca"
+    "ppbp bca",
+    "adik lewat",
+    "bca batch",
+    "bca ditutup",
+    "bca gelombang",
+    "beragam",
+    "gema",
+    "lpdp jakarta",
+    "lpdp naist",
+    "pendidikan bisnis",
+    "ppbp batch",
+    "telkom university"
    ],
    "status": 200
   },
@@ -130,7 +164,13 @@
     "ppbp bank",
     "ppbp bca",
     "riset belanda",
-    "taiwanicdf jangan"
+    "taiwanicdf jangan",
+    "bca",
+    "bca batch",
+    "beragam",
+    "kaist korea",
+    "pendidikan bisnis",
+    "telkom university"
    ],
    "status": 200
   },
@@ -147,12 +187,15 @@
     "sang surya",
     "anak negeri",
     "rp5 juta",
-    "sekolah cendekia"
+    "sekolah cendekia",
+    "batch tawarkan",
+    "juta dapat",
+    "telkom university"
    ],
    "status": 200
   },
   "ub": {
-   "error": "HTTP 401"
+   "error": "OSError"
   }
  }
 }
