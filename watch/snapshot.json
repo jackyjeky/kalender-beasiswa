@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-17T17:46:47+00:00",
+ "generated": "2026-12-21T20:54:28+00:00",
  "sources": {
   "astra": {
-   "chars": 20215,
+   "chars": 4538,
    "dates": [],
-   "hash": "eee21de04c29e8aebcefbde3c537233ed9bcd44e3507c5eb0be86f5188517517",
+   "hash": "cc27ef8d68a25ca369528008bab4dca3ed059640f8ab2ffe80079f8095b89147",
    "status": 200
   },
   "bu": {
@@ -89,7 +89,15 @@
     "non gelar",
     "pendidikan bisnis",
     "ppbp batch",
-    "telkom university"
+    "telkom university",
+    "biaya",
+    "bicara network",
+    "gema",
+    "japanese studies",
+    "jepang",
+    "jepang dapat",
+    "lpdp dalam",
+    "unesco tiongkok"
    ],
    "status": 200
   },
@@ -137,7 +145,21 @@
     "lpdp naist",
     "pendidikan bisnis",
     "ppbp batch",
-    "telkom university"
+    "telkom university",
+    "bca ppbp",
+    "bengkalis",
+    "biaya",
+    "bicara network",
+    "dmh academy",
+    "jakarta unggul",
+    "jepang dapat",
+    "lpdp",
+    "lpdp dalam",
+    "lpdp nilainya",
+    "lpdp penerima",
+    "ppbp",
+    "semester pertama",
+    "unesco tiongkok"
    ],
    "status": 200
   },
@@ -170,7 +192,15 @@
     "beragam",
     "kaist korea",
     "pendidikan bisnis",
-    "telkom university"
+    "telkom university",
+    "bca ppbp",
+    "gema",
+    "japanese studies",
+    "jepang",
+    "jepang dapat",
+    "lpdp catat",
+    "ppbp batch",
+    "unesco tiongkok"
    ],
    "status": 200
   },
@@ -190,7 +220,10 @@
     "sekolah cendekia",
     "batch tawarkan",
     "juta dapat",
-    "telkom university"
+    "telkom university",
+    "japanese studies",
+    "jepang dapat",
+    "ppbp bca"
    ],
    "status": 200
   },
