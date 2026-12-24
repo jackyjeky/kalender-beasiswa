@@ -1,11 +1,8 @@
 {
- "generated": "2026-12-21T20:54:28+00:00",
+ "generated": "2026-12-24T18:27:50+00:00",
  "sources": {
   "astra": {
-   "chars": 4538,
-   "dates": [],
-   "hash": "cc27ef8d68a25ca369528008bab4dca3ed059640f8ab2ffe80079f8095b89147",
-   "status": 200
+   "error": "OSError"
   },
   "bu": {
    "chars": 3704,
@@ -19,13 +16,7 @@
    "error": "HTTP 403"
   },
   "djarum": {
-   "chars": 4319,
-   "dates": [
-    "06 November 2026",
-    "11 November 2026"
-   ],
-   "hash": "df487591e399081aeefbde1632681decc5296e67188e8890a658ab969fa03d39",
-   "status": 200
+   "error": "OSError"
   },
   "genbi": {
    "chars": 2811,
@@ -97,7 +88,8 @@
     "jepang",
     "jepang dapat",
     "lpdp dalam",
-    "unesco tiongkok"
+    "unesco tiongkok",
+    "universit paris"
    ],
    "status": 200
   },
@@ -159,7 +151,13 @@
     "lpdp penerima",
     "ppbp",
     "semester pertama",
-    "unesco tiongkok"
+    "unesco tiongkok",
+    "batch",
+    "bengkalis terbit",
+    "berprestasi tahfidz",
+    "jepang",
+    "raya lolos",
+    "universit paris"
    ],
    "status": 200
   },
@@ -200,7 +198,9 @@
     "jepang dapat",
     "lpdp catat",
     "ppbp batch",
-    "unesco tiongkok"
+    "unesco tiongkok",
+    "berprestasi tahfidz",
+    "universit paris"
    ],
    "status": 200
   },
@@ -223,7 +223,9 @@
     "telkom university",
     "japanese studies",
     "jepang dapat",
-    "ppbp bca"
+    "ppbp bca",
+    "berprestasi tahfidz",
+    "jepang"
    ],
    "status": 200
   },
